@@ -2609,6 +2609,16 @@
     "source": "Simon Willison's Weblog",
     "title": "datasette-mcp 0.4"
   },
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": {
+    "pushed_at": "2026-11-29T16:49:29",
+    "source": "Simon Willison's Weblog",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+  },
+  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": {
+    "pushed_at": "2026-11-29T16:49:29",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-charts-pie 0.1a0"
+  },
   "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location": {
     "pushed_at": "2026-11-03T15:59:33",
     "source": "Simon Willison's Weblog",
@@ -3053,6 +3063,11 @@
     "pushed_at": "2026-11-16T18:08:21",
     "source": "少数派",
     "title": "派早报：逾十万人次联署要求黄仁勋复职"
+  },
+  "https://sspai.com/post/119133": {
+    "pushed_at": "2026-11-29T16:49:28",
+    "source": "少数派",
+    "title": "ArcZip：更关心「下一步」的解压工具"
   },
   "https://sspai.com/post/119148": {
     "pushed_at": "2026-11-16T18:08:21",
@@ -4854,6 +4869,31 @@
     "source": "IT之家",
     "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评"
   },
+  "https://www.ithome.com/1/034/241.htm": {
+    "pushed_at": "2026-11-29T16:49:25",
+    "source": "IT之家",
+    "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS"
+  },
+  "https://www.ithome.com/1/034/242.htm": {
+    "pushed_at": "2026-11-29T16:49:25",
+    "source": "IT之家",
+    "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低"
+  },
+  "https://www.ithome.com/1/034/243.htm": {
+    "pushed_at": "2026-11-29T16:49:25",
+    "source": "IT之家",
+    "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存"
+  },
+  "https://www.ithome.com/1/034/244.htm": {
+    "pushed_at": "2026-11-29T16:49:25",
+    "source": "IT之家",
+    "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实"
+  },
+  "https://www.ithome.com/1/034/245.htm": {
+    "pushed_at": "2026-11-29T16:49:25",
+    "source": "IT之家",
+    "title": "神舟二十三号载人飞船顺利撤离空间站组合体"
+  },
   "https://www.qbitai.com/2026/10/506609.html": {
     "pushed_at": "2026-10-30T20:34:18",
     "source": "量子位",
@@ -5683,6 +5723,31 @@
     "pushed_at": "2026-11-28T16:42:46",
     "source": "量子位",
     "title": "200亿美元…史上最贵AI自媒体"
+  },
+  "https://www.qbitai.com/2026/11/513654.html": {
+    "pushed_at": "2026-11-29T16:49:23",
+    "source": "量子位",
+    "title": "机器人也有“三折叠”了！明年量产进家庭"
+  },
+  "https://www.qbitai.com/2026/11/513695.html": {
+    "pushed_at": "2026-11-29T16:49:23",
+    "source": "量子位",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家"
+  },
+  "https://www.qbitai.com/2026/11/513721.html": {
+    "pushed_at": "2026-11-29T16:49:23",
+    "source": "量子位",
+    "title": "腾讯AI赛马：WorkBuddy已立"
+  },
+  "https://www.qbitai.com/2026/11/513753.html": {
+    "pushed_at": "2026-11-29T16:49:23",
+    "source": "量子位",
+    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力"
+  },
+  "https://www.qbitai.com/2026/11/513767.html": {
+    "pushed_at": "2026-11-29T16:49:23",
+    "source": "量子位",
+    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda": {
     "pushed_at": "2026-11-06T07:27:09",
