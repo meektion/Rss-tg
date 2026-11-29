@@ -119,11 +119,6 @@
     "source": "Ars Technica",
     "title": "Once again, NASA is asking for ideas to rescue Hubble from certain death"
   },
-  "https://arstechnica.com/space/2026/10/ulas-vulcan-rocket-is-set-to-return-to-flight-on-friday-the-13th": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "Ars Technica",
-    "title": "ULA's Vulcan rocket is set to return to flight on Friday the 13th"
-  },
   "https://arstechnica.com/space/2026/11/at-home-in-space-opens-caps-air-and-space-museum-renovation": {
     "pushed_at": "2026-11-03T07:19:04",
     "source": "Ars Technica",
@@ -149,15 +144,15 @@
     "source": "Ars Technica",
     "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch"
   },
-  "https://arstechnica.com/tech-policy/2026/10/report-trump-did-nothing-with-intel-that-china-planted-spy-close-to-nvidia-ceo": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "Ars Technica",
-    "title": "Trump ignored intel on China’s Nvidia spy to protect company’s stock, report says"
-  },
   "https://arstechnica.com/tech-policy/2026/11/california-fights-preposterous-trump-admin-demand-to-scrap-state-broadband-laws": {
     "pushed_at": "2026-11-04T07:00:59",
     "source": "Ars Technica",
     "title": "California fights \"preposterous\" Trump admin demand to scrap state broadband laws"
+  },
+  "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "Ars Technica",
+    "title": "Intel faced a choice: Give Trump 10% or face the consequences"
   },
   "https://arstechnica.com/tech-policy/2026/11/man-who-lost-308000-on-sports-bets-sues-kalshi-for-offering-illegal-gambling": {
     "pushed_at": "2026-11-10T07:48:56",
@@ -173,6 +168,11 @@
     "pushed_at": "2026-11-04T20:20:27",
     "source": "Ars Technica",
     "title": "Ted Cruz aims to stack FCC with Republicans before Democrats take Senate control"
+  },
+  "https://arxiv.org/abs/2609.37693": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "Hacker News: Front Page",
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
   },
   "https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets": {
     "pushed_at": "2026-11-11T20:04:02",
@@ -239,11 +239,6 @@
     "source": "Artificial Intelligence",
     "title": "Build memory-aware AI agents with Agentic Retrieve on Amazon Bedrock Managed Knowledge Base"
   },
-  "https://aws.amazon.com/blogs/machine-learning/building-intent-driven-ui-testing-with-amazon-nova-act": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "Artificial Intelligence",
-    "title": "Building intent-driven UI testing with Amazon Nova Act"
-  },
   "https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us": {
     "pushed_at": "2026-11-01T06:55:36",
     "source": "Artificial Intelligence",
@@ -274,15 +269,15 @@
     "source": "Artificial Intelligence",
     "title": "Deploy frontier AI models on AWS Trainium with SGLang-Neuron"
   },
-  "https://aws.amazon.com/blogs/machine-learning/distributed-training-with-ray-train-dlcs-and-efa-on-eks": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "Artificial Intelligence",
-    "title": "Distributed training with Ray Train DLCs and EFA on EKS"
-  },
   "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments": {
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Artificial Intelligence",
     "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "Artificial Intelligence",
+    "title": "From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League"
   },
   "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization": {
     "pushed_at": "2026-11-19T08:02:06",
@@ -594,11 +589,6 @@
     "source": "Cloudflare Blog",
     "title": "Choosing QuePaxa, an unusual consensus algorithm"
   },
-  "https://blog.cloudflare.com/ddos-threat-report-2026-q3": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "Cloudflare Blog",
-    "title": "Cloudflare DDoS Threat Report 2026 Q3: More swarms, fewer giants"
-  },
   "https://blog.cloudflare.com/dns-targeted-zone-builds": {
     "pushed_at": "2026-11-02T22:13:47",
     "source": "Cloudflare Blog",
@@ -824,6 +814,11 @@
     "source": "The Mozilla Blog",
     "title": "An open letter to every family’s designated IT support"
   },
+  "https://blog.mozilla.org/en/firefox/skip-the-busywork-with-smart-window": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "The Mozilla Blog",
+    "title": "Skip the busywork with Smart Window"
+  },
   "https://blog.mozilla.org/en/mozilla/has-microsoft-wronged-you": {
     "pushed_at": "2026-11-28T08:30:28",
     "source": "The Mozilla Blog",
@@ -924,11 +919,6 @@
     "source": "NVIDIA Blog",
     "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery"
   },
-  "https://blogs.nvidia.com/blog/cudss-generally-available-engineering-scientific-simulation": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "NVIDIA Blog",
-    "title": "NVIDIA cuDSS Now Generally Available to Accelerate Engineering and Scientific Simulations"
-  },
   "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
     "pushed_at": "2026-11-20T07:50:18",
     "source": "NVIDIA Blog",
@@ -953,11 +943,6 @@
     "pushed_at": "2026-11-07T17:58:10",
     "source": "NVIDIA Blog",
     "title": "‘Hogwarts Legacy’ Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW"
-  },
-  "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "NVIDIA Blog",
-    "title": "Slice Into GFN Thursday: ‘Phantom Blade Zero’ Launches on GeForce NOW"
   },
   "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming": {
     "pushed_at": "2026-11-12T20:41:55",
@@ -1184,6 +1169,11 @@
     "source": "Dropbox Tech Blog",
     "title": "Introducing our new Dropbox API documentation"
   },
+  "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "Dropbox Tech Blog",
+    "title": "Improving infrastructure efficiency for growing demand in the age of AI"
+  },
   "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native": {
     "pushed_at": "2026-11-27T09:10:20",
     "source": "Dropbox Tech Blog",
@@ -1233,11 +1223,6 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "ElevenLabs Blog",
     "title": "How to choose the best speech to text API for your use case"
-  },
-  "https://elevenlabs.io/blog/conversational-ai-in-banking": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "ElevenLabs Blog",
-    "title": "Conversational AI in banking: Use cases, benefits, examples"
   },
   "https://elevenlabs.io/blog/cue-aligner": {
     "pushed_at": "2026-11-01T18:18:39",
@@ -1313,11 +1298,6 @@
     "pushed_at": "2026-11-13T20:23:41",
     "source": "ElevenLabs Blog",
     "title": "Oxford spent years studying how women build companies. Now this research can speak."
-  },
-  "https://elevenlabs.io/blog/internal-ops-agents": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "ElevenLabs Blog",
-    "title": "How we use ElevenAgents to save 1,200 hours a month in daily operations"
   },
   "https://elevenlabs.io/blog/introducing-forward-deployed-creatives": {
     "pushed_at": "2026-11-14T18:40:45",
@@ -1529,11 +1509,6 @@
     "source": "Spotify Engineering",
     "title": "When Can You Ship on Offline Evals Alone?"
   },
-  "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "Engineering at Meta",
-    "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale"
-  },
   "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production": {
     "pushed_at": "2026-11-03T19:59:38",
     "source": "Engineering at Meta",
@@ -1613,11 +1588,6 @@
     "pushed_at": "2026-11-24T22:56:48",
     "source": "The GitHub Blog",
     "title": "These are the gifts developers will actually want"
-  },
-  "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "The GitHub Blog",
-    "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents"
   },
   "https://github.blog/open-source/gaming/game-off-2026-the-theme-is-shift": {
     "pushed_at": "2026-11-02T06:56:32",
@@ -2114,11 +2084,6 @@
     "source": "OpenAI News",
     "title": "Merge builds product and business tools with OpenAI technology"
   },
-  "https://openai.com/index/openai-servicenow-partnership-expansion": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "OpenAI News",
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows"
-  },
   "https://openai.com/index/openai-to-acquire-pierre": {
     "pushed_at": "2026-11-04T20:20:27",
     "source": "OpenAI News",
@@ -2173,11 +2138,6 @@
     "pushed_at": "2026-11-19T08:02:06",
     "source": "OpenAI News",
     "title": "The Silent Consensus"
-  },
-  "https://openai.com/index/updated-model-spec": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "OpenAI News",
-    "title": "An updated Model Spec for more capable and beneficial AI"
   },
   "https://qwenlm.github.io/blog/global-load-balance": {
     "pushed_at": "2026-11-25T22:12:28",
@@ -2308,6 +2268,11 @@
     "pushed_at": "2026-11-26T22:10:39",
     "source": "Shopify Engineering",
     "title": "Gisting: Compressing LLM Agent context to ↑ throughput and ↓ cost"
+  },
+  "https://shopify.engineering/hack-days": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "Shopify Engineering",
+    "title": "Inside Shopify Hack Days: Building a prototype for music-playing pages"
   },
   "https://shopify.engineering/helix": {
     "pushed_at": "2026-11-24T22:56:48",
@@ -2729,25 +2694,10 @@
     "source": "Simon Willison's Weblog",
     "title": "Locating the source of a mysterious beep with Claude"
   },
-  "https://simonwillison.net/2026/Oct/28/ted-sanders": {
-    "pushed_at": "2026-10-29T15:02:45",
-    "source": "Simon Willison's Weblog",
-    "title": "Quoting Ted Sanders"
-  },
   "https://simonwillison.net/2026/Oct/29/api-credits": {
     "pushed_at": "2026-10-30T14:55:56",
     "source": "Simon Willison's Weblog",
     "title": "API credits benefit for eligible ChatGPT subscriptions"
-  },
-  "https://simonwillison.net/2026/Oct/29/ben-hylak": {
-    "pushed_at": "2026-10-29T15:02:45",
-    "source": "Simon Willison's Weblog",
-    "title": "Quoting Ben Hylak"
-  },
-  "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world": {
-    "pushed_at": "2026-10-29T20:57:23",
-    "source": "Simon Willison's Weblog",
-    "title": "Building a multiplayer game world with autonomous Fable-class models"
   },
   "https://simonwillison.net/2026/Oct/30/nesformer": {
     "pushed_at": "2026-10-31T14:25:25",
@@ -2794,11 +2744,6 @@
     "source": "少数派",
     "title": "精确到秒的时间记录是怎样的？我的柳比歇夫法半年实践"
   },
-  "https://sspai.com/post/116686": {
-    "pushed_at": "2026-10-29T15:02:43",
-    "source": "少数派",
-    "title": "一日一技｜iPhone 恶意被锁，线上移除流程拆招"
-  },
   "https://sspai.com/post/116750": {
     "pushed_at": "2026-11-07T14:46:26",
     "source": "少数派",
@@ -2814,11 +2759,6 @@
     "source": "少数派",
     "title": "怀旧手记｜夏普 Telios：20 多年前，Handheld PC 中的「少数派」"
   },
-  "https://sspai.com/post/117244": {
-    "pushed_at": "2026-10-29T15:02:43",
-    "source": "少数派",
-    "title": "如何成为不吃压力的「大心脏」？"
-  },
   "https://sspai.com/post/117510": {
     "pushed_at": "2026-11-26T18:14:30",
     "source": "少数派",
@@ -2828,16 +2768,6 @@
     "pushed_at": "2026-11-04T16:04:02",
     "source": "少数派",
     "title": "你不知道的客户端开发：AI 时代下的选型、原生与借力"
-  },
-  "https://sspai.com/post/117750": {
-    "pushed_at": "2026-10-29T15:02:43",
-    "source": "少数派",
-    "title": "派早报：Apple 推出触控款 MacBook Pro、华为发布多款新品等"
-  },
-  "https://sspai.com/post/117791": {
-    "pushed_at": "2026-10-29T15:02:43",
-    "source": "少数派",
-    "title": "新玩意 254｜少数派的编辑们最近买了啥？"
   },
   "https://sspai.com/post/117827": {
     "pushed_at": "2026-10-30T14:55:53",
@@ -3274,11 +3204,6 @@
     "source": "少数派",
     "title": "不用困在厨房也能做出好饭：三十道省事家常蒸菜"
   },
-  "https://sspai.com/prime/story/how-to-analyze-health-data-with-agent": {
-    "pushed_at": "2026-10-29T15:02:43",
-    "source": "少数派",
-    "title": "让 Agent 读懂你的身体：数据处理篇"
-  },
   "https://sspai.com/prime/story/system-app-protection-override-macos-27-3": {
     "pushed_at": "2026-11-19T17:11:37",
     "source": "少数派",
@@ -3293,16 +3218,6 @@
     "pushed_at": "2026-10-30T14:55:53",
     "source": "少数派",
     "title": "《久坐健康指南》作者、运动健康领域创作者阿帅装了啥？"
-  },
-  "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "Microsoft just shared Azure’s actual revenue in dollars: $33.2 billion"
-  },
-  "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "Granola crunches up a dictation feature to compete with Wispr"
   },
   "https://techcrunch.com/2026/10/29/you-dont-need-to-believe-in-a-god-to-get-a-religious-exemption-from-using-ai-at-work": {
     "pushed_at": "2026-10-30T06:33:33",
@@ -3554,6 +3469,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
   },
+  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3583,6 +3503,11 @@
     "pushed_at": "2026-11-19T08:02:06",
     "source": "Vercel News",
     "title": "Introducing Vercel Board"
+  },
+  "https://vercel.com/blog/ja-kazunari-hanao-joins-vercel-as-country-manager-japan": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "Vercel News",
+    "title": "Vercel日本法人の代表に花尾和成が就任いたしました"
   },
   "https://vercel.com/blog/kazunari-hanao-joins-vercel-as-country-manager-japan": {
     "pushed_at": "2026-11-24T10:29:40",
@@ -3704,11 +3629,6 @@
     "source": "Vercel News",
     "title": "Hy4 Flash now available on AI Gateway for 50% off"
   },
-  "https://vercel.com/changelog/improved-ip-geolocation-data": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "Vercel News",
-    "title": "IP geolocation now covers more visitors at higher resolution"
-  },
   "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Vercel News",
@@ -3804,11 +3724,6 @@
     "source": "Vercel News",
     "title": "Vercel Blob now supports TTLs for automatic deletion"
   },
-  "https://vercel.com/changelog/vercel-ci-is-now-in-beta": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "Vercel News",
-    "title": "Vercel CI is now in beta"
-  },
   "https://vercel.com/changelog/vercel-ci-no-longer-requires-a-linked-vercel-project": {
     "pushed_at": "2026-11-03T19:59:38",
     "source": "Vercel News",
@@ -3888,56 +3803,6 @@
     "pushed_at": "2026-11-08T18:15:42",
     "source": "Hacker News: Front Page",
     "title": "Ads in Popular Apps Give Police a Powerful Tool to Spy on Users"
-  },
-  "https://www.ithome.com/1/019/784.htm": {
-    "pushed_at": "2026-10-29T15:02:40",
-    "source": "IT之家",
-    "title": "系列唯一：华为 Pura 90 Plus 手机确认支持 USB 3.1 Gen 1 功能"
-  },
-  "https://www.ithome.com/1/019/785.htm": {
-    "pushed_at": "2026-10-29T15:02:40",
-    "source": "IT之家",
-    "title": "EA 裁员后办公室现状曝光：员工士气跌至谷底，管理层热衷于生成式 AI"
-  },
-  "https://www.ithome.com/1/019/786.htm": {
-    "pushed_at": "2026-10-29T15:02:40",
-    "source": "IT之家",
-    "title": "映泰推出无风扇边缘 AI 系统 MS-U320：酷睿 5 处理器 320，四 COM 口"
-  },
-  "https://www.ithome.com/1/019/787.htm": {
-    "pushed_at": "2026-10-29T15:02:40",
-    "source": "IT之家",
-    "title": "酷狗音乐 22 周年 · 鸿蒙特别版 App 官宣“即将上线”，为 HarmonyOS 7 全新设计"
-  },
-  "https://www.ithome.com/1/019/788.htm": {
-    "pushed_at": "2026-10-29T15:02:40",
-    "source": "IT之家",
-    "title": "FS 社旗下 Switch 2 独占游戏《黄昏血族》跳票，2027 年发售"
-  },
-  "https://www.ithome.com/1/019/794.htm": {
-    "pushed_at": "2026-10-29T20:57:21",
-    "source": "IT之家",
-    "title": "盖洛普研究：美国员工的工作投入度降至历史新低，远程办公者降幅最大"
-  },
-  "https://www.ithome.com/1/019/795.htm": {
-    "pushed_at": "2026-10-29T20:57:21",
-    "source": "IT之家",
-    "title": "NearLink E2.0：华为 Pura 90 Plus 手机上市即支持星闪音频功能"
-  },
-  "https://www.ithome.com/1/019/796.htm": {
-    "pushed_at": "2026-10-29T20:57:21",
-    "source": "IT之家",
-    "title": "星闪 SLE 2.0 核心升级高清音频、高精测距功能，恒玄、华为海思等厂商发布 20+ 款芯片"
-  },
-  "https://www.ithome.com/1/019/797.htm": {
-    "pushed_at": "2026-10-29T20:57:21",
-    "source": "IT之家",
-    "title": "为 XR 设备无线音频铺路：星闪 SLE 3.0 计划链路峰值速率提至 16Mbps+，真正做到 Hi-Res 无损音质"
-  },
-  "https://www.ithome.com/1/019/798.htm": {
-    "pushed_at": "2026-10-29T20:57:21",
-    "source": "IT之家",
-    "title": "59.9 万元梅赛德斯 AMG GLC 53 4MATIC+ 车型上市，3.0T 六缸回归"
   },
   "https://www.ithome.com/1/020/174.htm": {
     "pushed_at": "2026-10-30T14:55:50",
@@ -4989,56 +4854,6 @@
     "source": "IT之家",
     "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评"
   },
-  "https://www.qbitai.com/2026/10/505934.html": {
-    "pushed_at": "2026-10-29T15:02:39",
-    "source": "量子位",
-    "title": "刚刚，扩散模型杀进Agent主场！350亿参数，速度比Jev快一倍"
-  },
-  "https://www.qbitai.com/2026/10/506042.html": {
-    "pushed_at": "2026-10-29T20:57:19",
-    "source": "量子位",
-    "title": "0营收估值200亿美元，具身版OpenAI又融10亿美元"
-  },
-  "https://www.qbitai.com/2026/10/506055.html": {
-    "pushed_at": "2026-10-29T20:57:19",
-    "source": "量子位",
-    "title": "19个项目18个成功，6个GPCR靶点全获命中！国产AI制药再破技术天花板"
-  },
-  "https://www.qbitai.com/2026/10/506063.html": {
-    "pushed_at": "2026-10-29T20:57:19",
-    "source": "量子位",
-    "title": "威卡：用数据集链接具身智能和工程机械"
-  },
-  "https://www.qbitai.com/2026/10/506098.html": {
-    "pushed_at": "2026-10-29T20:57:19",
-    "source": "量子位",
-    "title": "工程能力一键复用，专心卷新能力！轮子造一次就够了｜详解FluxVLA Engine技术报告"
-  },
-  "https://www.qbitai.com/2026/10/506194.html": {
-    "pushed_at": "2026-10-29T20:57:19",
-    "source": "量子位",
-    "title": "【图片中转测试，未发布】工程能力一键复用，专心卷新能力！轮子造一次就够了｜详解FluxVLA Engine技术报告"
-  },
-  "https://www.qbitai.com/2026/10/506227.html": {
-    "pushed_at": "2026-10-29T15:02:39",
-    "source": "量子位",
-    "title": "刚刚，Gemini 4 Carbon全面超越Opus 5.5！首发Token半价"
-  },
-  "https://www.qbitai.com/2026/10/506246.html": {
-    "pushed_at": "2026-10-29T15:02:39",
-    "source": "量子位",
-    "title": "24万开卖！理想重造i6，李想：目标全球畅销"
-  },
-  "https://www.qbitai.com/2026/10/506273.html": {
-    "pushed_at": "2026-10-29T15:02:39",
-    "source": "量子位",
-    "title": "小雨智造与国家钢结构质检中心共建实验室，乔忠良：具身智能新质生产力已成事实"
-  },
-  "https://www.qbitai.com/2026/10/506281.html": {
-    "pushed_at": "2026-10-29T15:02:39",
-    "source": "量子位",
-    "title": "文远知行001号员工带队，景烁科技首轮融资数千万美元"
-  },
   "https://www.qbitai.com/2026/10/506609.html": {
     "pushed_at": "2026-10-30T20:34:18",
     "source": "量子位",
@@ -5869,11 +5684,6 @@
     "source": "量子位",
     "title": "200亿美元…史上最贵AI自媒体"
   },
-  "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "The Verge",
-    "title": "You can generate and edit Google Docs files directly in Gemini chats now"
-  },
   "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda": {
     "pushed_at": "2026-11-06T07:27:09",
     "source": "The Verge",
@@ -5959,6 +5769,11 @@
     "source": "The Verge",
     "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price"
   },
+  "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "The Verge",
+    "title": "Almost every great Black Friday deal is still available"
+  },
   "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "The Verge",
@@ -5973,11 +5788,6 @@
     "pushed_at": "2026-11-14T07:06:08",
     "source": "The Verge",
     "title": "FAA lifts nationwide ground stop that blocked takeoffs for hours"
-  },
-  "https://www.theverge.com/policy/1021554/anduril-bluechip-65-percent-domestic-buy-american": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "The Verge",
-    "title": "Anduril now says its BlueChip laptop will meet Buy American standards at launch"
   },
   "https://www.theverge.com/science/1033930/spacex-chopstick-starship-catch": {
     "pushed_at": "2026-11-15T07:17:26",
@@ -6094,11 +5904,6 @@
     "source": "WIRED",
     "title": "Best Wi-Fi Routers (2026): My Honest Picks After Testing 50+"
   },
-  "https://www.wired.com/story/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system": {
-    "pushed_at": "2026-10-29T18:50:59",
-    "source": "WIRED",
-    "title": "A Defense Contractor Gave Their Personal AI Agent Access to a Secure Pentagon System"
-  },
   "https://www.wired.com/story/a-new-uk-ban-sparks-fears-of-unprecedented-sex-censorship": {
     "pushed_at": "2026-11-05T07:27:46",
     "source": "WIRED",
@@ -6159,6 +5964,11 @@
     "source": "WIRED",
     "title": "Govee Christmas Lights 2 Deal: Save $25 on These Smart String Lights"
   },
+  "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026": {
+    "pushed_at": "2026-11-29T08:00:27",
+    "source": "WIRED",
+    "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More"
+  },
   "https://www.wired.com/story/kernel-panic-refrigeration-hacks-internet-of-things": {
     "pushed_at": "2026-11-07T17:58:10",
     "source": "WIRED",
@@ -6168,11 +5978,6 @@
     "pushed_at": "2026-10-31T17:33:23",
     "source": "WIRED",
     "title": "Spooky New Infostealer Malware Uses AI to ‘Autodox’ Victims"
-  },
-  "https://www.wired.com/story/norton-coupon-code": {
-    "pushed_at": "2026-10-29T06:34:04",
-    "source": "WIRED",
-    "title": "Norton Coupon Codes: Up to 58% Off"
   },
   "https://www.wired.com/story/outlook-went-down-microsoft-may-owe-you-money": {
     "pushed_at": "2026-11-14T07:06:08",
