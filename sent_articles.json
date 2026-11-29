@@ -9,6 +9,11 @@
     "source": "Ars Technica",
     "title": "DCU shake-up: James Gunn and Peter Safran out post-merger"
   },
+  "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "Ars Technica",
+    "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy"
+  },
   "https://arstechnica.com/gadgets/2026/10/reddit-will-require-you-to-log-in-eventually-ceo-confirms": {
     "pushed_at": "2026-10-30T06:33:33",
     "source": "Ars Technica",
@@ -799,6 +804,11 @@
     "source": "The Mozilla Blog",
     "title": "Firefox’s free built-in VPN uncaps data limit through January 2027"
   },
+  "https://blog.mozilla.org/en/firefox/come-back-to-firefox": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "The Mozilla Blog",
+    "title": "Firefox reunites meme royalty to remind you what the internet used to feel like"
+  },
   "https://blog.mozilla.org/en/firefox/firefox-161-updates": {
     "pushed_at": "2026-11-27T09:10:20",
     "source": "The Mozilla Blog",
@@ -1169,6 +1179,11 @@
     "source": "Dropbox Tech Blog",
     "title": "Introducing our new Dropbox API documentation"
   },
+  "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "Dropbox Tech Blog",
+    "title": "How our universal content processing platform Riviera evolved for AI and beyond"
+  },
   "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai": {
     "pushed_at": "2026-11-29T08:00:27",
     "source": "Dropbox Tech Blog",
@@ -1193,6 +1208,11 @@
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Dropbox Tech Blog",
     "title": "Testing cookie behavior across hundreds of web surfaces with our in-house auditor"
+  },
+  "https://economy.fogpier.com": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "Hacker News: Front Page",
+    "title": "How the US Economy Works – an interactive map"
   },
   "https://elevenlabs.io/blog/ads-engine-human-review": {
     "pushed_at": "2026-11-07T17:58:10",
@@ -1508,6 +1528,11 @@
     "pushed_at": "2026-11-26T08:57:20",
     "source": "Spotify Engineering",
     "title": "When Can You Ship on Offline Evals Alone?"
+  },
+  "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "Engineering at Meta",
+    "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale"
   },
   "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production": {
     "pushed_at": "2026-11-03T19:59:38",
@@ -3489,6 +3514,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
   },
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3508,6 +3538,11 @@
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Vercel News",
     "title": "How Cozey turns its operators into software builders on Vercel"
+  },
+  "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "Vercel News",
+    "title": "Introducing Audited ZDR on AI Gateway"
   },
   "https://vercel.com/blog/introducing-geist-serif": {
     "pushed_at": "2026-10-30T18:29:01",
@@ -5789,6 +5824,11 @@
     "source": "The Verge",
     "title": "David Ellison says AI could be the ‘biggest creative unlock in modern history’"
   },
+  "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "The Verge",
+    "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk"
+  },
   "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code": {
     "pushed_at": "2026-10-31T17:33:23",
     "source": "The Verge",
@@ -5978,6 +6018,11 @@
     "pushed_at": "2026-11-16T07:22:42",
     "source": "WIRED",
     "title": "AI DJs Completely Kill My Groove"
+  },
+  "https://www.wired.com/story/best-black-friday-deals-11-29-2026": {
+    "pushed_at": "2026-11-29T21:11:43",
+    "source": "WIRED",
+    "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs"
   },
   "https://www.wired.com/story/best-paper-planners": {
     "pushed_at": "2026-11-15T19:17:55",
