@@ -14,11 +14,6 @@
     "source": "Ars Technica",
     "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy"
   },
-  "https://arstechnica.com/gadgets/2026/10/reddit-will-require-you-to-log-in-eventually-ceo-confirms": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "Ars Technica",
-    "title": "Reddit is moving to “a logged-in-only experience,” CEO says"
-  },
   "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Ars Technica",
@@ -69,11 +64,6 @@
     "source": "Ars Technica",
     "title": "Third person dies of bird flu since virus started jumping to livestock"
   },
-  "https://arstechnica.com/science/2026/10/rare-meteorite-from-mars-gives-us-a-view-into-its-ancient-crust": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "Ars Technica",
-    "title": "Rare meteorite from Mars gives us a view into its ancient crust"
-  },
   "https://arstechnica.com/science/2026/10/seabirds-racing-home-over-the-ocean-can-get-jet-lagged": {
     "pushed_at": "2026-10-31T17:33:23",
     "source": "Ars Technica",
@@ -113,6 +103,11 @@
     "pushed_at": "2026-11-08T06:45:47",
     "source": "Ars Technica",
     "title": "British soldier ignored order to pull his SIM card, then got blackmailed"
+  },
+  "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "Ars Technica",
+    "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026"
   },
   "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find": {
     "pushed_at": "2026-11-28T08:30:28",
@@ -333,16 +328,6 @@
     "pushed_at": "2026-11-26T08:57:20",
     "source": "Artificial Intelligence",
     "title": "How the BMW Group governs hundreds of agents across thousands of developers"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-the-uk-amazon-quick-user-group-grew-in-2026": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "Artificial Intelligence",
-    "title": "How the UK Amazon Quick User Group grew in 2026"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/how-worldwide-express-automated-freight-exceptions-with-amazon-bedrock": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "Artificial Intelligence",
-    "title": "How Worldwide Express automated freight exceptions with Amazon Bedrock"
   },
   "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews": {
     "pushed_at": "2026-11-27T21:51:49",
@@ -599,11 +584,6 @@
     "source": "Cloudflare Blog",
     "title": "How we halved DNS build delay and cut memory use by 85%"
   },
-  "https://blog.cloudflare.com/emudhra-patching": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "Cloudflare Blog",
-    "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys"
-  },
   "https://blog.cloudflare.com/internet-traffic-2026-us-election": {
     "pushed_at": "2026-11-19T21:14:22",
     "source": "Cloudflare Blog",
@@ -799,6 +779,11 @@
     "source": "AI",
     "title": "A more tailored Google Search that’s uniquely yours"
   },
+  "https://blog.mozilla.org/en/firefox/5-reasons-to-choose-firefox": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "The Mozilla Blog",
+    "title": "Still here, still yours: 5 reasons to choose Firefox"
+  },
   "https://blog.mozilla.org/en/firefox/built-in-vpn-unlimited-data": {
     "pushed_at": "2026-11-10T20:20:31",
     "source": "The Mozilla Blog",
@@ -903,11 +888,6 @@
     "pushed_at": "2026-11-16T22:47:00",
     "source": "NVIDIA Blog",
     "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future"
-  },
-  "https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "NVIDIA Blog",
-    "title": "Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals"
   },
   "https://blogs.nvidia.com/blog/ai-recycling-startups": {
     "pushed_at": "2026-11-11T07:17:41",
@@ -1204,6 +1184,11 @@
     "source": "Dropbox Tech Blog",
     "title": "How two engineer side projects became the agent taking action inside Dropbox"
   },
+  "https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "Dropbox Tech Blog",
+    "title": "How we used DSPy to turn AI evaluations into better responses in Dash chat"
+  },
   "https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Dropbox Tech Blog",
@@ -1399,11 +1384,6 @@
     "source": "ElevenLabs Blog",
     "title": "How are synthetic voices created for natural speech?"
   },
-  "https://elevenlabs.io/blog/telus-digital-early-cancellations": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "ElevenLabs Blog",
-    "title": "TELUS Digital cut early cancellations by more than half with ElevenAgents"
-  },
   "https://elevenlabs.io/blog/unity-sdk-release": {
     "pushed_at": "2026-11-08T06:45:47",
     "source": "ElevenLabs Blog",
@@ -1488,11 +1468,6 @@
     "pushed_at": "2026-11-24T22:56:48",
     "source": "ElevenLabs Blog",
     "title": "What is SIP trunking? A business guide to modern calls"
-  },
-  "https://elevenlabs.io/blog/what-is-turn-taking": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "ElevenLabs Blog",
-    "title": "What is turn taking in conversational AI: A guide to natural flow"
   },
   "https://elevenlabs.io/blog/what-is-webrtc": {
     "pushed_at": "2026-11-22T20:12:32",
@@ -2039,20 +2014,10 @@
     "source": "OpenAI News",
     "title": "Helping caregivers use AI in everyday life"
   },
-  "https://openai.com/index/helping-websites-express-ai-training-preferences": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "OpenAI News",
-    "title": "Making it easier for websites to express AI training preferences"
-  },
   "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
     "pushed_at": "2026-11-19T21:14:22",
     "source": "OpenAI News",
     "title": "How OpenAI’s Performance Factory keeps ChatGPT fast"
-  },
-  "https://openai.com/index/how-we-detect-frontier-model-misalignment": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "OpenAI News",
-    "title": "How we detect frontier model misalignment"
   },
   "https://openai.com/index/inside-the-codex-sandbox": {
     "pushed_at": "2026-11-18T21:10:54",
@@ -2729,11 +2694,6 @@
     "source": "Simon Willison's Weblog",
     "title": "Locating the source of a mysterious beep with Claude"
   },
-  "https://simonwillison.net/2026/Oct/29/api-credits": {
-    "pushed_at": "2026-10-30T14:55:56",
-    "source": "Simon Willison's Weblog",
-    "title": "API credits benefit for eligible ChatGPT subscriptions"
-  },
   "https://simonwillison.net/2026/Oct/30/nesformer": {
     "pushed_at": "2026-10-31T14:25:25",
     "source": "Simon Willison's Weblog",
@@ -2769,16 +2729,6 @@
     "source": "少数派",
     "title": "微诗：从诗入画、且唱且行，这款免费 app 把诗装进手机"
   },
-  "https://sspai.com/post/116047": {
-    "pushed_at": "2026-10-30T14:55:53",
-    "source": "少数派",
-    "title": "App+1｜该吃药了：一片小药板，让吃药提醒变得轻松有趣"
-  },
-  "https://sspai.com/post/116435": {
-    "pushed_at": "2026-10-30T14:55:53",
-    "source": "少数派",
-    "title": "精确到秒的时间记录是怎样的？我的柳比歇夫法半年实践"
-  },
   "https://sspai.com/post/116750": {
     "pushed_at": "2026-11-07T14:46:26",
     "source": "少数派",
@@ -2803,16 +2753,6 @@
     "pushed_at": "2026-11-04T16:04:02",
     "source": "少数派",
     "title": "你不知道的客户端开发：AI 时代下的选型、原生与借力"
-  },
-  "https://sspai.com/post/117827": {
-    "pushed_at": "2026-10-30T14:55:53",
-    "source": "少数派",
-    "title": "派早报：全球首款 Android XR 有线眼镜 XREAL AURA 发售等"
-  },
-  "https://sspai.com/post/117867": {
-    "pushed_at": "2026-10-30T14:55:53",
-    "source": "少数派",
-    "title": "本周看什么 | 最近值得一看的 9 部作品"
   },
   "https://sspai.com/post/117953": {
     "pushed_at": "2026-10-31T14:25:23",
@@ -3254,25 +3194,10 @@
     "source": "少数派",
     "title": "怪手机们要回来了吗？"
   },
-  "https://sspai.com/prime/story/zhuanglesha-261030": {
-    "pushed_at": "2026-10-30T14:55:53",
-    "source": "少数派",
-    "title": "《久坐健康指南》作者、运动健康领域创作者阿帅装了啥？"
-  },
-  "https://techcrunch.com/2026/10/29/you-dont-need-to-believe-in-a-god-to-get-a-religious-exemption-from-using-ai-at-work": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "You don’t need to believe in a god to get a religious exemption from using AI at work"
-  },
   "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia": {
     "pushed_at": "2026-10-31T06:23:01",
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia"
-  },
-  "https://techcrunch.com/2026/10/30/zests-new-ai-agent-finds-restaurants-and-books-reservations-over-text": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "Zest’s new AI agent finds restaurants and books reservations over text"
   },
   "https://techcrunch.com/2026/10/31/4-days-left-how-techcrunch-founder-summit-helps-you-make-more-useful-connections-to-scale": {
     "pushed_at": "2026-11-01T18:18:39",
@@ -3514,6 +3439,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
   },
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+  },
   "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
     "pushed_at": "2026-11-29T21:11:43",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3529,6 +3459,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Open source AI is booming. Hugging Face explains who profits."
   },
+  "https://unya.github.io/xl1200-emu": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "Hacker News: Front Page",
+    "title": "Emulator for Symbolics XL-1200 Lisp machine"
+  },
   "https://vercel.com/blog/ai-gateway-production-index-november-2026": {
     "pushed_at": "2026-11-10T07:48:56",
     "source": "Vercel News",
@@ -3543,11 +3478,6 @@
     "pushed_at": "2026-11-29T21:11:43",
     "source": "Vercel News",
     "title": "Introducing Audited ZDR on AI Gateway"
-  },
-  "https://vercel.com/blog/introducing-geist-serif": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "Vercel News",
-    "title": "Introducing Geist Serif"
   },
   "https://vercel.com/blog/introducing-vercel-board": {
     "pushed_at": "2026-11-19T08:02:06",
@@ -3603,6 +3533,11 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "Vercel News",
     "title": "AI Gateway now runs canary ZDR audits"
+  },
+  "https://vercel.com/changelog/ai-gateway-now-supports-extraction-models": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "Vercel News",
+    "title": "AI Gateway now supports extraction models"
   },
   "https://vercel.com/changelog/ai-gateway-now-supports-private-inference": {
     "pushed_at": "2026-11-17T08:36:00",
@@ -3754,11 +3689,6 @@
     "source": "Vercel News",
     "title": "Standard builds for existing Pro teams have moved to usage-based billing"
   },
-  "https://vercel.com/changelog/strix-now-supports-vercel-ai-gateway": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "Vercel News",
-    "title": "Strix now supports Vercel AI Gateway"
-  },
   "https://vercel.com/changelog/token-pass-credit-now-applies-automatically-across-ai-gateway": {
     "pushed_at": "2026-11-06T07:27:09",
     "source": "Vercel News",
@@ -3853,56 +3783,6 @@
     "pushed_at": "2026-11-08T18:15:42",
     "source": "Hacker News: Front Page",
     "title": "Ads in Popular Apps Give Police a Powerful Tool to Spy on Users"
-  },
-  "https://www.ithome.com/1/020/174.htm": {
-    "pushed_at": "2026-10-30T14:55:50",
-    "source": "IT之家",
-    "title": "3299 → 759 元享 25000Pa 大吸力：石头 A30 Max 智能洗地机直降，支持 180° 超薄躺平"
-  },
-  "https://www.ithome.com/1/020/372.htm": {
-    "pushed_at": "2026-10-30T14:55:50",
-    "source": "IT之家",
-    "title": "华为 Mate 60 Pro 处理器型号官方首次“揭秘”，搭载麒麟 9000S 与 30、40、50、90“同台竞技”"
-  },
-  "https://www.ithome.com/1/020/373.htm": {
-    "pushed_at": "2026-10-30T14:55:50",
-    "source": "IT之家",
-    "title": "雷柏 VT4 V2 系列中尺寸抓握鼠标发售：4 版本可选，199 元起"
-  },
-  "https://www.ithome.com/1/020/375.htm": {
-    "pushed_at": "2026-10-30T14:55:50",
-    "source": "IT之家",
-    "title": "丰田携手 Waymo，2027 年在日本启动 bZ4X Robotaxi 车队测试"
-  },
-  "https://www.ithome.com/1/020/376.htm": {
-    "pushed_at": "2026-10-30T14:55:50",
-    "source": "IT之家",
-    "title": "黑鲨 HGK 04 分体式电竞手游肩键发布：物理触发方案、导电硅胶触点，首发 49 元"
-  },
-  "https://www.ithome.com/1/020/382.htm": {
-    "pushed_at": "2026-10-30T20:34:20",
-    "source": "IT之家",
-    "title": "OPPO Watch 5 智能手表开启预约：方表造型设计回归，右上角配备旋钮功能键"
-  },
-  "https://www.ithome.com/1/020/383.htm": {
-    "pushed_at": "2026-10-30T20:34:20",
-    "source": "IT之家",
-    "title": "索尼 PS5 联名女星 Lisa 限量款 DualSense 手柄控制器国行开售，639 元"
-  },
-  "https://www.ithome.com/1/020/384.htm": {
-    "pushed_at": "2026-10-30T20:34:20",
-    "source": "IT之家",
-    "title": "《影之刃零》开发成本 3~4 亿元，媒体评分超《黑神话：悟空》"
-  },
-  "https://www.ithome.com/1/020/385.htm": {
-    "pushed_at": "2026-10-30T20:34:20",
-    "source": "IT之家",
-    "title": "英特尔：以色列 Fab 28 爆炸事故已致工厂停产约两周，预计 Q3 和 Q4 两个季度损失 6 亿美元营收"
-  },
-  "https://www.ithome.com/1/020/386.htm": {
-    "pushed_at": "2026-10-30T20:34:20",
-    "source": "IT之家",
-    "title": "华为官网公开鸿蒙智行享界 V8 选配：标配 ±12° 后轮转向、Ultra 采用 L3 自动驾驶架构，32.98 万元起"
   },
   "https://www.ithome.com/1/020/619.htm": {
     "pushed_at": "2026-10-31T14:25:20",
@@ -4929,56 +4809,6 @@
     "source": "IT之家",
     "title": "神舟二十三号载人飞船顺利撤离空间站组合体"
   },
-  "https://www.qbitai.com/2026/10/506609.html": {
-    "pushed_at": "2026-10-30T20:34:18",
-    "source": "量子位",
-    "title": "前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位"
-  },
-  "https://www.qbitai.com/2026/10/506662.html": {
-    "pushed_at": "2026-10-30T20:34:18",
-    "source": "量子位",
-    "title": "从学习人类到学习机器人同伴，清华大学联合无问芯穹、智元提出具身智能规模化落地新路径"
-  },
-  "https://www.qbitai.com/2026/10/506674.html": {
-    "pushed_at": "2026-10-30T20:34:18",
-    "source": "量子位",
-    "title": "Claude新模型曝光：新Fable，新Opus…"
-  },
-  "https://www.qbitai.com/2026/10/506686.html": {
-    "pushed_at": "2026-10-30T20:34:18",
-    "source": "量子位",
-    "title": "RSI立大功！国产开源登顶全球第一，1.3B OXR重塑OCR"
-  },
-  "https://www.qbitai.com/2026/10/506743.html": {
-    "pushed_at": "2026-10-30T20:34:18",
-    "source": "量子位",
-    "title": "英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成"
-  },
-  "https://www.qbitai.com/2026/10/506747.html": {
-    "pushed_at": "2026-10-30T14:55:44",
-    "source": "量子位",
-    "title": "好莱坞最缺的答案，被这家 10 亿美元估值的 AI 影视独角兽写进了片单"
-  },
-  "https://www.qbitai.com/2026/10/506771.html": {
-    "pushed_at": "2026-10-30T14:55:44",
-    "source": "量子位",
-    "title": "百度 APP 发布四大 AI 升级，搜索已实现递归自我进化"
-  },
-  "https://www.qbitai.com/2026/10/506779.html": {
-    "pushed_at": "2026-10-30T14:55:44",
-    "source": "量子位",
-    "title": "“超能模式”重磅登场！联想天禧AI 4.5全端升级，三大场景打造“职场超能搭档”"
-  },
-  "https://www.qbitai.com/2026/10/506785.html": {
-    "pushed_at": "2026-10-30T14:55:44",
-    "source": "量子位",
-    "title": "AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！"
-  },
-  "https://www.qbitai.com/2026/10/506819.html": {
-    "pushed_at": "2026-10-30T14:55:44",
-    "source": "量子位",
-    "title": "榜一，拿来吧你！智元这波双模型杀穿多榜榜单"
-  },
   "https://www.qbitai.com/2026/10/506855.html": {
     "pushed_at": "2026-10-31T14:25:17",
     "source": "量子位",
@@ -5884,6 +5714,11 @@
     "source": "The Verge",
     "title": "A tech girlie’s Black Friday guide to fabulous nails"
   },
+  "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "The Verge",
+    "title": "The best Cyber Monday deals you can already shop"
+  },
   "https://www.theverge.com/games/1026380/zelda-ocarina-of-time-interview-eiji-aonuma-hidemaro-fujibayashi": {
     "pushed_at": "2026-11-05T07:27:46",
     "source": "The Verge",
@@ -5899,11 +5734,6 @@
     "source": "The Verge",
     "title": "Watch SpaceX successfully execute the first ‘chopstick’ catch of Starship"
   },
-  "https://www.theverge.com/streaming/1022934/curry-barker-obsession-horror-short-youtube-mama-bear": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "The Verge",
-    "title": "The director of Obsession put a new horror short on YouTube"
-  },
   "https://www.theverge.com/tech/1023173/jackery-explorer-100d-portable-power-station-battery-lithium-iron-phosphate": {
     "pushed_at": "2026-11-02T06:56:32",
     "source": "The Verge",
@@ -5913,11 +5743,6 @@
     "pushed_at": "2026-11-07T17:58:10",
     "source": "The Verge",
     "title": "The UV-tracking Gem made me rethink how sunlight affects my health, not just my appearance"
-  },
-  "https://www.theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "The Verge",
-    "title": "Google’s satellite AI server transmits its first response to Earth"
   },
   "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3": {
     "pushed_at": "2026-10-31T06:23:01",
@@ -6024,6 +5849,11 @@
     "source": "WIRED",
     "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs"
   },
+  "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026": {
+    "pushed_at": "2026-11-30T09:08:17",
+    "source": "WIRED",
+    "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear"
+  },
   "https://www.wired.com/story/best-paper-planners": {
     "pushed_at": "2026-11-15T19:17:55",
     "source": "WIRED",
@@ -6094,11 +5924,6 @@
     "source": "WIRED",
     "title": "Outlook Went Down? Microsoft May Owe You Money"
   },
-  "https://www.wired.com/story/people-are-creating-survival-guides-to-cope-with-the-ao3-apocalypse": {
-    "pushed_at": "2026-10-30T18:29:01",
-    "source": "WIRED",
-    "title": "People Are Creating ‘Survival Guides’ to Cope With the ‘AO3 Apocalypse’"
-  },
   "https://www.wired.com/story/rocco-black-friday-sale-2026": {
     "pushed_at": "2026-11-06T19:53:32",
     "source": "WIRED",
@@ -6118,10 +5943,5 @@
     "pushed_at": "2026-11-09T07:16:51",
     "source": "WIRED",
     "title": "Welcome to Weed Island"
-  },
-  "https://www.wired.com/story/what-to-know-about-chinas-top-secret-spaceplane": {
-    "pushed_at": "2026-10-30T06:33:33",
-    "source": "WIRED",
-    "title": "What to Know About China’s Top-Secret Spaceplane"
   }
 }
