@@ -2604,10 +2604,25 @@
     "source": "Simon Willison's Weblog",
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
   },
+  "https://simonwillison.net/2026/Nov/28/datasette-charts": {
+    "pushed_at": "2026-11-30T20:58:15",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-charts 0.5a0"
+  },
   "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": {
     "pushed_at": "2026-11-29T16:49:29",
     "source": "Simon Willison's Weblog",
     "title": "datasette-charts-pie 0.1a0"
+  },
+  "https://simonwillison.net/2026/Nov/29/lennys-podcast": {
+    "pushed_at": "2026-11-30T20:58:15",
+    "source": "Simon Willison's Weblog",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison"
+  },
+  "https://simonwillison.net/2026/Nov/29/sqlite-utils": {
+    "pushed_at": "2026-11-30T20:58:15",
+    "source": "Simon Willison's Weblog",
+    "title": "sqlite-utils 4.2.2"
   },
   "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location": {
     "pushed_at": "2026-11-03T15:59:33",
@@ -3139,6 +3154,11 @@
     "source": "少数派",
     "title": "派早报：华为发布 Mate X8 与 MateBook Fold S、微软将推出自研驱动等"
   },
+  "https://sspai.com/post/119533": {
+    "pushed_at": "2026-11-30T20:58:13",
+    "source": "少数派",
+    "title": "思维导图：要自己「画」，不要「读」别人的"
+  },
   "https://sspai.com/post/119560": {
     "pushed_at": "2026-11-26T18:14:30",
     "source": "少数派",
@@ -3169,10 +3189,25 @@
     "source": "少数派",
     "title": "本周看什么 | 最近值得一看的 8 部作品"
   },
+  "https://sspai.com/post/119669": {
+    "pushed_at": "2026-11-30T20:58:13",
+    "source": "少数派",
+    "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？"
+  },
   "https://sspai.com/post/119686": {
     "pushed_at": "2026-11-28T16:42:51",
     "source": "少数派",
     "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限"
+  },
+  "https://sspai.com/post/119766": {
+    "pushed_at": "2026-11-30T20:58:13",
+    "source": "少数派",
+    "title": "派早报：Anthropic 否认 Claude 故意破坏行为"
+  },
+  "https://sspai.com/post/119811": {
+    "pushed_at": "2026-11-30T20:58:13",
+    "source": "少数派",
+    "title": "派评 | 近期值得关注的 App"
   },
   "https://sspai.com/post/85735": {
     "pushed_at": "2026-11-12T16:40:58",
@@ -3183,6 +3218,11 @@
     "pushed_at": "2026-11-05T16:18:19",
     "source": "少数派",
     "title": "不用困在厨房也能做出好饭：三十道省事家常蒸菜"
+  },
+  "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days": {
+    "pushed_at": "2026-11-30T20:58:13",
+    "source": "少数派",
+    "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱"
   },
   "https://sspai.com/prime/story/system-app-protection-override-macos-27-3": {
     "pushed_at": "2026-11-19T17:11:37",
@@ -4809,6 +4849,31 @@
     "source": "IT之家",
     "title": "神舟二十三号载人飞船顺利撤离空间站组合体"
   },
+  "https://www.ithome.com/1/034/730.htm": {
+    "pushed_at": "2026-11-30T20:58:11",
+    "source": "IT之家",
+    "title": "逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网"
+  },
+  "https://www.ithome.com/1/034/731.htm": {
+    "pushed_at": "2026-11-30T20:58:11",
+    "source": "IT之家",
+    "title": "联想拯救者游戏台式机现身，搭载 Z990“Nova Lake”主板"
+  },
+  "https://www.ithome.com/1/034/732.htm": {
+    "pushed_at": "2026-11-30T20:58:11",
+    "source": "IT之家",
+    "title": "第 96 条蔚来加电风景线“云南茶马古道”贯通，今年目标 100 条"
+  },
+  "https://www.ithome.com/1/034/733.htm": {
+    "pushed_at": "2026-11-30T20:58:11",
+    "source": "IT之家",
+    "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元"
+  },
+  "https://www.ithome.com/1/034/752.htm": {
+    "pushed_at": "2026-11-30T20:58:11",
+    "source": "IT之家",
+    "title": "6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售"
+  },
   "https://www.qbitai.com/2026/10/506855.html": {
     "pushed_at": "2026-10-31T14:25:17",
     "source": "量子位",
@@ -5613,6 +5678,31 @@
     "pushed_at": "2026-11-29T16:49:23",
     "source": "量子位",
     "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”"
+  },
+  "https://www.qbitai.com/2026/11/513872.html": {
+    "pushed_at": "2026-11-30T20:58:09",
+    "source": "量子位",
+    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座"
+  },
+  "https://www.qbitai.com/2026/11/513878.html": {
+    "pushed_at": "2026-11-30T20:58:09",
+    "source": "量子位",
+    "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径"
+  },
+  "https://www.qbitai.com/2026/11/513915.html": {
+    "pushed_at": "2026-11-30T20:58:09",
+    "source": "量子位",
+    "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级"
+  },
+  "https://www.qbitai.com/2026/11/513919.html": {
+    "pushed_at": "2026-11-30T20:58:09",
+    "source": "量子位",
+    "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时"
+  },
+  "https://www.qbitai.com/2026/11/513962.html": {
+    "pushed_at": "2026-11-30T20:58:09",
+    "source": "量子位",
+    "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda": {
     "pushed_at": "2026-11-06T07:27:09",
