@@ -99,6 +99,11 @@
     "source": "Ars Technica",
     "title": "The Bantu expansion changed Africa. Scientists are still tracing how."
   },
+  "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "Ars Technica",
+    "title": "Is accountability coming for Trump administration's war on science?"
+  },
   "https://arstechnica.com/security/2026/11/british-soldier-ignored-order-to-pull-his-sim-card-then-got-blackmailed": {
     "pushed_at": "2026-11-08T06:45:47",
     "source": "Ars Technica",
@@ -774,6 +779,11 @@
     "source": "AI",
     "title": "A more tailored Google Search that’s uniquely yours"
   },
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "AI",
+    "title": "We're rolling out a new model training control for Search Services History."
+  },
   "https://blog.mozilla.org/en/firefox/5-reasons-to-choose-firefox": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "The Mozilla Blog",
@@ -823,6 +833,11 @@
     "pushed_at": "2026-11-27T21:51:49",
     "source": "The Mozilla Blog",
     "title": "Why there are still no non-WebKit browsers on iOS"
+  },
+  "https://blog.mozilla.org/en/mozilla/internet-policy/uk-cma-browser-choice-screens": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "The Mozilla Blog",
+    "title": "Why is the CMA asking us to choose the furniture before the house? The UK’s search choice screens need browser choice screens alongside them"
   },
   "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update": {
     "pushed_at": "2026-11-18T21:10:54",
@@ -1039,6 +1054,11 @@
     "source": "NVIDIA Blog",
     "title": "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents"
   },
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
+  },
   "https://deepmind.google/blog/accelerating-antimicrobial-discovery": {
     "pushed_at": "2026-11-16T22:47:00",
     "source": "Google DeepMind News",
@@ -1248,6 +1268,11 @@
     "pushed_at": "2026-11-13T07:25:17",
     "source": "ElevenLabs Blog",
     "title": "7 customer service skills every human and AI agent needs (with examples)"
+  },
+  "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "ElevenLabs Blog",
+    "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic"
   },
   "https://elevenlabs.io/blog/elevenagents-campaign-manager": {
     "pushed_at": "2026-11-10T07:48:56",
@@ -1623,6 +1648,11 @@
     "pushed_at": "2026-11-19T21:14:22",
     "source": "The GitHub Blog",
     "title": "The best things in open source are built together"
+  },
+  "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "The GitHub Blog",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub"
   },
   "https://imagesco.com/articles/kirlian/kirlian-photography.html": {
     "pushed_at": "2026-11-08T06:45:47",
@@ -2093,6 +2123,11 @@
     "pushed_at": "2026-11-06T19:53:32",
     "source": "OpenAI News",
     "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems"
+  },
+  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "OpenAI News",
+    "title": "People must remain in control of the future"
   },
   "https://openai.com/index/perplexity-and-intelligence": {
     "pushed_at": "2026-11-22T20:12:32",
@@ -3479,6 +3514,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details"
   },
+  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Google expands its tools for publishers as search traffic dries up"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3543,6 +3583,11 @@
     "pushed_at": "2026-11-21T19:59:11",
     "source": "Vercel News",
     "title": "Agents can now find Vercel CLI commands by describing the task"
+  },
+  "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "Vercel News",
+    "title": "Agents can now investigate and manage Vercel Firewall from the CLI"
   },
   "https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp": {
     "pushed_at": "2026-11-27T21:51:49",
@@ -5799,6 +5844,11 @@
     "source": "The Verge",
     "title": "Apple’s new study looks to improve the effectiveness of AI health tools"
   },
+  "https://www.theverge.com/tech/1048128/threads-vote-new-communities": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "The Verge",
+    "title": "Threads will let you suggest and vote for new communities"
+  },
   "https://www.theverge.com/transportation/1033898/faa-ground-stop-sean-duffy-faa-copper-wire": {
     "pushed_at": "2026-11-14T18:40:45",
     "source": "The Verge",
@@ -5918,6 +5968,11 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "WIRED",
     "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm"
+  },
+  "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai": {
+    "pushed_at": "2026-12-01T16:43:58",
+    "source": "WIRED",
+    "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI"
   },
   "https://www.wired.com/story/outlook-went-down-microsoft-may-owe-you-money": {
     "pushed_at": "2026-11-14T07:06:08",
