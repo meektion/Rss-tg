@@ -39,6 +39,11 @@
     "source": "Ars Technica",
     "title": "Ships loiter near subsea cables amid Iran's warnings to Trump"
   },
+  "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "Ars Technica",
+    "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem"
+  },
   "https://arstechnica.com/gaming/2026/11/the-tech-memory-shortage-comes-for-nintendos-cartridge-supply-chain": {
     "pushed_at": "2026-11-05T07:27:46",
     "source": "Ars Technica",
@@ -644,6 +649,11 @@
     "source": "Cloudflare Blog",
     "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities"
   },
+  "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "The GitHub Blog",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+  },
   "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026": {
     "pushed_at": "2026-11-21T19:59:11",
     "source": "AI",
@@ -799,6 +809,11 @@
     "source": "The Mozilla Blog",
     "title": "Skip the busywork with Smart Window"
   },
+  "https://blog.mozilla.org/en/mozilla/ai/trustworthy-ai-map": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "The Mozilla Blog",
+    "title": "This map shows the most important asset that VC-backed companies need right now"
+  },
   "https://blog.mozilla.org/en/mozilla/ams-card-template": {
     "pushed_at": "2026-12-01T03:39:04",
     "source": "The Mozilla Blog",
@@ -934,6 +949,11 @@
     "source": "NVIDIA Blog",
     "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW"
   },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+  },
   "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams": {
     "pushed_at": "2026-11-13T20:23:41",
     "source": "NVIDIA Blog",
@@ -1058,6 +1078,11 @@
     "pushed_at": "2026-11-22T20:12:32",
     "source": "Google DeepMind News",
     "title": "Beyond tree cover: mapping the world’s forest types"
+  },
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "Google DeepMind News",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
   },
   "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely": {
     "pushed_at": "2026-11-17T21:34:16",
@@ -1428,6 +1453,11 @@
     "pushed_at": "2026-11-27T21:51:49",
     "source": "ElevenLabs Blog",
     "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative"
+  },
+  "https://elevenlabs.io/blog/what-is-a-knowledge-base": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "ElevenLabs Blog",
+    "title": "What is a knowledge base?"
   },
   "https://elevenlabs.io/blog/what-is-agent-to-agent-communication": {
     "pushed_at": "2026-11-28T08:30:28",
@@ -2074,6 +2104,11 @@
     "source": "OpenAI News",
     "title": "Merge builds product and business tools with OpenAI technology"
   },
+  "https://openai.com/index/openai-aws-reinvent-2026": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "OpenAI News",
+    "title": "OpenAI and AWS expand partnership at re:Invent"
+  },
   "https://openai.com/index/openai-to-acquire-pierre": {
     "pushed_at": "2026-11-04T20:20:27",
     "source": "OpenAI News",
@@ -2328,6 +2363,11 @@
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Shopify Engineering",
     "title": "Upgrading Checkout Blocks app to Polaris web components"
+  },
+  "https://shopify.engineering/webmcp": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "Shopify Engineering",
+    "title": "Shipping WebMCP tools in storefronts and Checkout"
   },
   "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
     "pushed_at": "2026-12-02T05:12:07",
@@ -3509,6 +3549,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Google expands its tools for publishers as search traffic dries up"
   },
+  "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "The unfolding Jensen Huang scandal: a timeline"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3763,6 +3808,11 @@
     "pushed_at": "2026-11-03T19:59:38",
     "source": "Vercel News",
     "title": "Vercel CI no longer requires a linked Vercel project"
+  },
+  "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "Vercel News",
+    "title": "Vercel CI now supports public GitHub repositories"
   },
   "https://vercel.com/changelog/vercel-cli-can-now-set-new-projects-to-expire": {
     "pushed_at": "2026-11-06T19:53:32",
@@ -5843,6 +5893,11 @@
     "pushed_at": "2026-12-01T16:43:58",
     "source": "The Verge",
     "title": "Threads will let you suggest and vote for new communities"
+  },
+  "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor": {
+    "pushed_at": "2026-12-02T11:39:13",
+    "source": "The Verge",
+    "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus"
   },
   "https://www.theverge.com/transportation/1033898/faa-ground-stop-sean-duffy-faa-copper-wire": {
     "pushed_at": "2026-11-14T18:40:45",
