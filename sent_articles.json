@@ -2334,6 +2334,11 @@
     "source": "Simon Willison's Weblog",
     "title": "AT Protocol: The Spaces Public Beta is Now Live"
   },
+  "https://simonwillison.net/2026/Dec/1/datasette": {
+    "pushed_at": "2026-12-02T05:33:34",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette 1.0a45"
+  },
   "https://simonwillison.net/2026/Dec/1/datasette-2": {
     "pushed_at": "2026-12-02T05:12:07",
     "source": "Simon Willison's Weblog",
@@ -2673,6 +2678,11 @@
     "pushed_at": "2026-11-03T21:38:58",
     "source": "Simon Willison's Weblog",
     "title": "Qwen 3.8 27B on my laptop can interpret model weights, too"
+  },
+  "https://simonwillison.net/2026/Nov/30/week-progress": {
+    "pushed_at": "2026-12-02T05:33:34",
+    "source": "Simon Willison's Weblog",
+    "title": "Week Progress"
   },
   "https://simonwillison.net/2026/Nov/4/datasette-apps": {
     "pushed_at": "2026-11-05T16:18:21",
@@ -3203,6 +3213,11 @@
     "pushed_at": "2026-11-30T20:58:13",
     "source": "少数派",
     "title": "派评 | 近期值得关注的 App"
+  },
+  "https://sspai.com/post/119840": {
+    "pushed_at": "2026-12-02T05:33:32",
+    "source": "少数派",
+    "title": "派早报：英伟达扩大国家安全与出口管制合规措施等"
   },
   "https://sspai.com/post/119848": {
     "pushed_at": "2026-12-02T05:12:05",
@@ -4769,6 +4784,31 @@
     "source": "IT之家",
     "title": "6899 元起，华为擎云 HM650/g 商用办公鸿蒙台式电脑正式开售"
   },
+  "https://www.ithome.com/1/035/584.htm": {
+    "pushed_at": "2026-12-02T05:33:30",
+    "source": "IT之家",
+    "title": "微软上月 Outlook 服务持续中断近一天，或造成近 5 亿美元营收损失"
+  },
+  "https://www.ithome.com/1/035/592.htm": {
+    "pushed_at": "2026-12-02T05:33:30",
+    "source": "IT之家",
+    "title": "施乐紧急更换英国打印机标签，旧域名过期后被用于成人内容"
+  },
+  "https://www.ithome.com/1/035/602.htm": {
+    "pushed_at": "2026-12-02T05:33:30",
+    "source": "IT之家",
+    "title": "R 星设计副总裁谈《GTA 6》：地图几乎无边无际，每一次互动都精心雕琢"
+  },
+  "https://www.ithome.com/1/035/621.htm": {
+    "pushed_at": "2026-12-02T05:33:30",
+    "source": "IT之家",
+    "title": "比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力"
+  },
+  "https://www.ithome.com/1/035/622.htm": {
+    "pushed_at": "2026-12-02T05:33:30",
+    "source": "IT之家",
+    "title": "披着双重身份验证器、AI 图像编辑器的外皮，多款恶意应用一度现身微软商店"
+  },
   "https://www.ithome.com/1/035/624.htm": {
     "pushed_at": "2026-12-02T05:12:03",
     "source": "IT之家",
@@ -5578,6 +5618,31 @@
     "pushed_at": "2026-11-30T20:58:09",
     "source": "量子位",
     "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕"
+  },
+  "https://www.qbitai.com/2026/12/514115.html": {
+    "pushed_at": "2026-12-02T05:33:28",
+    "source": "量子位",
+    "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证"
+  },
+  "https://www.qbitai.com/2026/12/514127.html": {
+    "pushed_at": "2026-12-02T05:33:28",
+    "source": "量子位",
+    "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者"
+  },
+  "https://www.qbitai.com/2026/12/514133.html": {
+    "pushed_at": "2026-12-02T05:33:28",
+    "source": "量子位",
+    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了"
+  },
+  "https://www.qbitai.com/2026/12/514193.html": {
+    "pushed_at": "2026-12-02T05:33:28",
+    "source": "量子位",
+    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片"
+  },
+  "https://www.qbitai.com/2026/12/514239.html": {
+    "pushed_at": "2026-12-02T05:33:28",
+    "source": "量子位",
+    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry"
   },
   "https://www.qbitai.com/2026/12/514272.html": {
     "pushed_at": "2026-12-02T05:12:00",
