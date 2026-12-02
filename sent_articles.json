@@ -639,6 +639,11 @@
     "source": "Cloudflare Blog",
     "title": "Agents aren’t humans (but they kinda are)"
   },
+  "https://blog.cloudflare.com/varlock-joins-cloudflare": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "Cloudflare Blog",
+    "title": "Varlock is joining Cloudflare"
+  },
   "https://blog.cloudflare.com/vole-mole": {
     "pushed_at": "2026-11-06T19:53:32",
     "source": "Cloudflare Blog",
@@ -653,6 +658,11 @@
     "pushed_at": "2026-12-02T11:39:13",
     "source": "The GitHub Blog",
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+  },
+  "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "The GitHub Blog",
+    "title": "How do you build securely when AI is writing more of the code?"
   },
   "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026": {
     "pushed_at": "2026-11-21T19:59:11",
@@ -949,6 +959,11 @@
     "source": "NVIDIA Blog",
     "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW"
   },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
+  },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "NVIDIA Blog",
@@ -1168,6 +1183,11 @@
     "pushed_at": "2026-11-13T20:23:41",
     "source": "Google DeepMind News",
     "title": "Opening the datasets behind our AI weather models"
+  },
+  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "Google DeepMind News",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity"
   },
   "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai": {
     "pushed_at": "2026-11-02T22:13:47",
@@ -1454,6 +1474,11 @@
     "source": "ElevenLabs Blog",
     "title": "Webinar recap: Refresh your Black Friday ads with ElevenCreative"
   },
+  "https://elevenlabs.io/blog/what-is-a-grapheme": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "ElevenLabs Blog",
+    "title": "What is a grapheme? Definition, examples, and how they work"
+  },
   "https://elevenlabs.io/blog/what-is-a-knowledge-base": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "ElevenLabs Blog",
@@ -1673,6 +1698,11 @@
     "pushed_at": "2026-11-19T21:14:22",
     "source": "Apple Machine Learning Research",
     "title": "Complexity of Differentially Private Selection via Federated APIs"
+  },
+  "https://machinelearning.apple.com/research/efficiency-structured-pruning": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "Apple Machine Learning Research",
+    "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining"
   },
   "https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges": {
     "pushed_at": "2026-11-11T20:04:02",
@@ -2159,6 +2189,11 @@
     "source": "OpenAI News",
     "title": "Strengthening NATO and allied cyber defenses with AI"
   },
+  "https://openai.com/index/the-demand-for-frontier-intelligence": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "OpenAI News",
+    "title": "The demand for frontier intelligence"
+  },
   "https://openai.com/index/the-silent-consensus": {
     "pushed_at": "2026-11-19T08:02:06",
     "source": "OpenAI News",
@@ -2268,6 +2303,11 @@
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Shopify Engineering",
     "title": "Native is now the future of mobile at Shopify"
+  },
+  "https://shopify.engineering/bfcm-skate-game": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "Shopify Engineering",
+    "title": "Inside Shopify’s 2026 BFCM skate game"
   },
   "https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model": {
     "pushed_at": "2026-11-28T08:30:28",
@@ -3554,6 +3594,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "The unfolding Jensen Huang scandal: a timeline"
   },
+  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3829,6 +3874,11 @@
     "source": "Vercel News",
     "title": "Vercel Functions now support request bodies up to 20MiB"
   },
+  "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "Vercel News",
+    "title": "Vercel MCP can now run AI Gateway models"
+  },
   "https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster": {
     "pushed_at": "2026-11-09T22:54:50",
     "source": "Vercel News",
@@ -3883,6 +3933,11 @@
     "pushed_at": "2026-11-08T18:15:42",
     "source": "Hacker News: Front Page",
     "title": "Ads in Popular Apps Give Police a Powerful Tool to Spy on Users"
+  },
+  "https://www.firefox.com/en-US/blog": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "The Mozilla Blog",
+    "title": "Firefox posts have moved to firefox.com"
   },
   "https://www.ithome.com/1/021/275.htm": {
     "pushed_at": "2026-11-02T18:01:21",
@@ -5898,6 +5953,11 @@
     "pushed_at": "2026-12-02T11:39:13",
     "source": "The Verge",
     "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus"
+  },
+  "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed": {
+    "pushed_at": "2026-12-02T22:08:38",
+    "source": "The Verge",
+    "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded"
   },
   "https://www.theverge.com/transportation/1033898/faa-ground-stop-sean-duffy-faa-copper-wire": {
     "pushed_at": "2026-11-14T18:40:45",
