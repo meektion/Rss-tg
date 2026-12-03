@@ -1,4 +1,9 @@
 {
+  "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "Ars Technica",
+    "title": "Ford issues massive recall after exhaust leaks kill two"
+  },
   "https://arstechnica.com/culture/2026/11/dcu-shake-up-james-gunn-and-peter-safran-out-post-merger": {
     "pushed_at": "2026-11-09T22:54:50",
     "source": "Ars Technica",
@@ -639,6 +644,11 @@
     "source": "The GitHub Blog",
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
   },
+  "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "The GitHub Blog",
+    "title": "Art of play in the age of AI"
+  },
   "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
     "pushed_at": "2026-12-02T22:08:38",
     "source": "The GitHub Blog",
@@ -793,6 +803,11 @@
     "pushed_at": "2026-11-28T20:47:46",
     "source": "The Mozilla Blog",
     "title": "Five Firefox updates you might have missed, and a look ahead"
+  },
+  "https://blog.mozilla.org/en/firefox/new-firefox-sounds": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "The Mozilla Blog",
+    "title": "What does the (Fire)fox say?"
   },
   "https://blog.mozilla.org/en/firefox/set-firefox-default-mobile-browser": {
     "pushed_at": "2026-11-12T20:41:55",
@@ -953,6 +968,11 @@
     "pushed_at": "2026-11-12T20:41:55",
     "source": "NVIDIA Blog",
     "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
     "pushed_at": "2026-12-02T22:08:38",
@@ -1189,6 +1209,11 @@
     "source": "Google DeepMind News",
     "title": "Accurate scientific data curation and citation verification with Google Antigravity"
   },
+  "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "Google DeepMind News",
+    "title": "Speeding up planning decisions with AI"
+  },
   "https://dropbox.tech/culture/learnings-from-deploying-ai-at-company-scale": {
     "pushed_at": "2026-11-27T21:51:49",
     "source": "Dropbox Tech Blog",
@@ -1373,6 +1398,11 @@
     "pushed_at": "2026-11-15T19:17:55",
     "source": "ElevenLabs Blog",
     "title": "McKinsey and ElevenLabs collaborate to take natural AI conversations to enterprise scale"
+  },
+  "https://elevenlabs.io/blog/nothing-ear-note": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "ElevenLabs Blog",
+    "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings"
   },
   "https://elevenlabs.io/blog/open-source-tts-vs-paid-apis": {
     "pushed_at": "2026-11-14T07:06:08",
@@ -1739,6 +1769,11 @@
     "source": "Apple Machine Learning Research",
     "title": "Toward a Theory of Evaluability"
   },
+  "https://machinelearning.apple.com/research/tide-token-embedding": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "Apple Machine Learning Research",
+    "title": "TIDE: Every Layer Knows the Token Beneath the Context"
+  },
   "https://machinelearning.apple.com/research/weighted-state-souping": {
     "pushed_at": "2026-11-13T07:25:17",
     "source": "Apple Machine Learning Research",
@@ -1943,6 +1978,11 @@
     "pushed_at": "2026-12-03T15:42:32",
     "source": "OpenAI News",
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+  },
+  "https://openai.com/business/customer-stories/leave-a-nest": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "OpenAI News",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot"
   },
   "https://openai.com/business/customer-stories/netomi-2026": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -3589,6 +3629,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Dew’s new web browser is an Arc alternative with AI agents"
   },
+  "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3783,6 +3828,11 @@
     "pushed_at": "2026-11-11T07:17:41",
     "source": "Vercel News",
     "title": "MiniMax H3 Image and Highspeed now available on AI Gateway"
+  },
+  "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "Vercel News",
+    "title": "MiniMax M4 now available on AI Gateway"
   },
   "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31": {
     "pushed_at": "2026-11-18T21:10:54",
@@ -5853,6 +5903,11 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "The Verge",
     "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday"
+  },
+  "https://www.theverge.com/gadgets/1049312/metroid-prime-4-switch-2-controller-eufy-security-cam-deal-sale": {
+    "pushed_at": "2026-12-03T16:04:49",
+    "source": "The Verge",
+    "title": "Metroid Prime 4: Beyond is over half off for Switch 2"
   },
   "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping": {
     "pushed_at": "2026-12-03T15:42:32",
