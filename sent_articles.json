@@ -589,6 +589,11 @@
     "source": "Cloudflare Blog",
     "title": "Probing DNS at Cloudflare"
   },
+  "https://blog.cloudflare.com/project-quantum-leap": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "Cloudflare Blog",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027"
+  },
   "https://blog.cloudflare.com/quad9-withdrawal-from-france": {
     "pushed_at": "2026-11-17T21:34:16",
     "source": "Cloudflare Blog",
@@ -639,6 +644,11 @@
     "source": "The GitHub Blog",
     "title": "How do you build securely when AI is writing more of the code?"
   },
+  "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "The GitHub Blog",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub"
+  },
   "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026": {
     "pushed_at": "2026-11-21T19:59:11",
     "source": "AI",
@@ -683,6 +693,11 @@
     "pushed_at": "2026-11-20T07:50:18",
     "source": "AI",
     "title": "Walter Isaacson on curiosity and creativity in the AI age."
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "AI",
+    "title": "The latest AI news we announced in October 2026"
   },
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026": {
     "pushed_at": "2026-11-19T08:02:06",
@@ -814,6 +829,11 @@
     "source": "The Mozilla Blog",
     "title": "Why is the CMA asking us to choose the furniture before the house? The UK’s search choice screens need browser choice screens alongside them"
   },
+  "https://blog.mozilla.org/en/mozilla/post-quantum-transition": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "The Mozilla Blog",
+    "title": "Accelerating our post-quantum transition"
+  },
   "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update": {
     "pushed_at": "2026-11-18T21:10:54",
     "source": "The Official Microsoft Blog",
@@ -908,6 +928,11 @@
     "pushed_at": "2026-11-17T08:36:00",
     "source": "NVIDIA Blog",
     "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab"
+  },
+  "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "NVIDIA Blog",
+    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year"
   },
   "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026": {
     "pushed_at": "2026-11-20T21:17:23",
@@ -1139,6 +1164,11 @@
     "source": "Google DeepMind News",
     "title": "Introducing Gemini 4 Hydrogen"
   },
+  "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "Google DeepMind News",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate"
+  },
   "https://deepmind.google/blog/introducing-gemini-4-neon": {
     "pushed_at": "2026-11-19T08:02:06",
     "source": "Google DeepMind News",
@@ -1248,6 +1278,11 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "ElevenLabs Blog",
     "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call"
+  },
+  "https://elevenlabs.io/blog/cretan-language": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "ElevenLabs Blog",
+    "title": "Making AI fluent in Cretan"
   },
   "https://elevenlabs.io/blog/customer-service-skills": {
     "pushed_at": "2026-11-13T07:25:17",
@@ -1669,6 +1704,11 @@
     "source": "Apple Machine Learning Research",
     "title": "On the Importance of Gating: Memorization vs. In-Context Learning in State Space Models"
   },
+  "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "Apple Machine Learning Research",
+    "title": "HyperTransport: Amortized Conditioning of T2I Generative Models"
+  },
   "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep": {
     "pushed_at": "2026-12-01T03:39:04",
     "source": "Apple Machine Learning Research",
@@ -1898,6 +1938,11 @@
     "pushed_at": "2026-11-25T22:12:28",
     "source": "OpenAI News",
     "title": "How Intentful uses dots to make more time for growth"
+  },
+  "https://openai.com/business/customer-stories/intuit": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "OpenAI News",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
   },
   "https://openai.com/business/customer-stories/netomi-2026": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -2338,6 +2383,11 @@
     "pushed_at": "2026-11-27T21:51:49",
     "source": "Shopify Engineering",
     "title": "Sidekick's continual learning loop"
+  },
+  "https://shopify.engineering/treewalker": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "Shopify Engineering",
+    "title": "TreeWalker: Avoiding redundant work across rows and trees"
   },
   "https://shopify.engineering/upgrading-checkout-blocks-app-to-polaris-web-components": {
     "pushed_at": "2026-11-28T20:47:46",
@@ -3534,6 +3584,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
   },
+  "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3648,6 +3703,11 @@
     "pushed_at": "2026-11-15T19:17:55",
     "source": "Vercel News",
     "title": "Build cache size limit on Vercel increased to 5 GB"
+  },
+  "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "Vercel News",
+    "title": "Builds now initialize up to 14s faster"
   },
   "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production": {
     "pushed_at": "2026-11-23T08:20:37",
@@ -5793,6 +5853,11 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "The Verge",
     "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday"
+  },
+  "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping": {
+    "pushed_at": "2026-12-03T15:42:32",
+    "source": "The Verge",
+    "title": "Snap’s $2,195 augmented reality glasses are here, who wants some Specs?"
   },
   "https://www.theverge.com/games/1026380/zelda-ocarina-of-time-interview-eiji-aonuma-hidemaro-fujibayashi": {
     "pushed_at": "2026-11-05T07:27:46",
