@@ -334,6 +334,11 @@
     "source": "Artificial Intelligence",
     "title": "Meta ads is now available in AWS Quick"
   },
+  "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "Artificial Intelligence",
+    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization"
+  },
   "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": {
     "pushed_at": "2026-12-01T03:39:04",
     "source": "Artificial Intelligence",
@@ -629,6 +634,11 @@
     "source": "The GitHub Blog",
     "title": "Art of play in the age of AI"
   },
+  "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "The GitHub Blog",
+    "title": "These are the gifts developers will actually want"
+  },
   "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
     "pushed_at": "2026-12-02T22:08:38",
     "source": "The GitHub Blog",
@@ -683,6 +693,11 @@
     "pushed_at": "2026-11-20T07:50:18",
     "source": "AI",
     "title": "Walter Isaacson on curiosity and creativity in the AI age."
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "AI",
+    "title": "The latest AI news we announced in November 2026"
   },
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026": {
     "pushed_at": "2026-12-03T15:42:32",
@@ -783,6 +798,11 @@
     "pushed_at": "2026-11-27T09:10:20",
     "source": "The Mozilla Blog",
     "title": "Lighten the holiday load with these four Firefox 161 updates"
+  },
+  "https://blog.mozilla.org/en/firefox/firefox-aeg-uber-arena-partnership": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "The Mozilla Blog",
+    "title": "Firefox partners with Anschutz Entertainment Group at the Uber Arena and Uber Eats Music Hall in Berlin"
   },
   "https://blog.mozilla.org/en/firefox/firefox-roadmap": {
     "pushed_at": "2026-11-28T20:47:46",
@@ -949,6 +969,11 @@
     "source": "NVIDIA Blog",
     "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW"
   },
+  "https://blogs.nvidia.com/blog/grid-data-centers": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "NVIDIA Blog",
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
+  },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
     "pushed_at": "2026-12-04T01:32:37",
     "source": "NVIDIA Blog",
@@ -1078,6 +1103,11 @@
     "pushed_at": "2026-11-16T22:47:00",
     "source": "Google DeepMind News",
     "title": "Accelerating the search for antimicrobial peptides with Google Antigravity"
+  },
+  "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "Google DeepMind News",
+    "title": "Agentic cheminformatics with Google Antigravity"
   },
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease": {
     "pushed_at": "2026-11-11T20:04:02",
@@ -1313,6 +1343,11 @@
     "pushed_at": "2026-11-18T21:10:54",
     "source": "ElevenLabs Blog",
     "title": "ElevenAgents for Healthcare: agents patients and medical teams trust in clinical settings"
+  },
+  "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "ElevenLabs Blog",
+    "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector"
   },
   "https://elevenlabs.io/blog/elevenmusic-vs-elevencreative": {
     "pushed_at": "2026-11-24T10:29:40",
@@ -1594,6 +1629,11 @@
     "source": "Engineering at Meta",
     "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L"
   },
+  "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "Engineering at Meta",
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling"
+  },
   "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering": {
     "pushed_at": "2026-11-07T06:40:29",
     "source": "The GitHub Blog",
@@ -1718,6 +1758,11 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "Apple Machine Learning Research",
     "title": "Do Multimodal Models Imagine Electric Sheep?"
+  },
+  "https://machinelearning.apple.com/research/optimal-hypothesis-selection": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "Apple Machine Learning Research",
+    "title": "Statistically Optimal and Near Linear Time Hypothesis Selection"
   },
   "https://machinelearning.apple.com/research/pixels-tokens-active-learning": {
     "pushed_at": "2026-11-11T07:17:41",
@@ -2054,6 +2099,11 @@
     "source": "OpenAI News",
     "title": "Daybreak Red is now available in AWS GovCloud (US-East)"
   },
+  "https://openai.com/index/expanding-ai-access-california-government": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "OpenAI News",
+    "title": "Expanding AI access for California’s public servants"
+  },
   "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
     "pushed_at": "2026-11-16T22:47:00",
     "source": "OpenAI News",
@@ -2303,6 +2353,11 @@
     "pushed_at": "2026-12-02T22:08:38",
     "source": "Shopify Engineering",
     "title": "Inside Shopify’s 2026 BFCM skate game"
+  },
+  "https://shopify.engineering/bfcm-war-room": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "Shopify Engineering",
+    "title": "Inside Shopify's BFCM war room"
   },
   "https://shopify.engineering/building-an-agentic-harness-that-outlasts-the-model": {
     "pushed_at": "2026-11-28T08:30:28",
@@ -3594,6 +3649,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
   },
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3728,6 +3788,11 @@
     "pushed_at": "2026-11-28T08:30:28",
     "source": "Vercel News",
     "title": "Delete a run's data on demand in Workflow SDK"
+  },
+  "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine": {
+    "pushed_at": "2026-12-04T21:24:56",
+    "source": "Vercel News",
+    "title": "Elastic build machines can now select a 14 vCPU machine"
   },
   "https://vercel.com/changelog/flags-sdk-now-works-on-vercel-without-flags-secret": {
     "pushed_at": "2026-11-27T09:10:20",
