@@ -2449,6 +2449,16 @@
     "source": "Simon Willison's Weblog",
     "title": "Datasette Charts: Datasette Advent Day 2"
   },
+  "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
+    "pushed_at": "2026-12-04T08:54:27",
+    "source": "Simon Willison's Weblog",
+    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+  },
+  "https://simonwillison.net/2026/Dec/3/datasette-graphql": {
+    "pushed_at": "2026-12-04T08:54:27",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-graphql 3.1a0"
+  },
   "https://simonwillison.net/2026/Dec/3/matthew-prince": {
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
@@ -3079,6 +3089,11 @@
     "source": "少数派",
     "title": "ArcZip：更关心「下一步」的解压工具"
   },
+  "https://sspai.com/post/119145": {
+    "pushed_at": "2026-12-04T08:54:24",
+    "source": "少数派",
+    "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本"
+  },
   "https://sspai.com/post/119148": {
     "pushed_at": "2026-11-16T18:08:21",
     "source": "少数派",
@@ -3274,10 +3289,30 @@
     "source": "少数派",
     "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等"
   },
+  "https://sspai.com/post/119956": {
+    "pushed_at": "2026-12-04T08:54:24",
+    "source": "少数派",
+    "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器"
+  },
   "https://sspai.com/post/119957": {
     "pushed_at": "2026-12-03T09:59:06",
     "source": "少数派",
     "title": "Oura Ring 5 体验：一枚替代不了手表的戒指"
+  },
+  "https://sspai.com/post/119984": {
+    "pushed_at": "2026-12-04T08:54:24",
+    "source": "少数派",
+    "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
+  },
+  "https://sspai.com/post/119988": {
+    "pushed_at": "2026-12-04T08:54:24",
+    "source": "少数派",
+    "title": "新玩意 257｜少数派的编辑们最近买了啥？"
+  },
+  "https://sspai.com/post/119998": {
+    "pushed_at": "2026-12-04T08:54:24",
+    "source": "少数派",
+    "title": "派早报：微信适配液态玻璃和 iPhone Duo 等"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -4839,6 +4874,31 @@
     "source": "IT之家",
     "title": "SemiAnalysis：Claude 和谷歌 AI Ultra 订阅额度价值均超 1 万美元，为 ChatGPT 五倍以上"
   },
+  "https://www.ithome.com/1/037/075.htm": {
+    "pushed_at": "2026-12-04T08:54:22",
+    "source": "IT之家",
+    "title": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作"
+  },
+  "https://www.ithome.com/1/037/082.htm": {
+    "pushed_at": "2026-12-04T08:54:22",
+    "source": "IT之家",
+    "title": "36.99 万元起：别克全新至境世家上市，首款搭载 Momenta R7 世界模型的 MPV"
+  },
+  "https://www.ithome.com/1/037/083.htm": {
+    "pushed_at": "2026-12-04T08:54:22",
+    "source": "IT之家",
+    "title": "中国电信柯瑞文：内部打造了 300 余个 AI 应用、12 类数字员工，今年以来降本增效超 30 亿元"
+  },
+  "https://www.ithome.com/1/037/084.htm": {
+    "pushed_at": "2026-12-04T08:54:22",
+    "source": "IT之家",
+    "title": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热"
+  },
+  "https://www.ithome.com/1/037/085.htm": {
+    "pushed_at": "2026-12-04T08:54:22",
+    "source": "IT之家",
+    "title": "上汽大众：帕萨特家族入华 26 周年，销量突破 400 万辆"
+  },
   "https://www.qbitai.com/2026/11/507533.html": {
     "pushed_at": "2026-11-04T16:03:53",
     "source": "量子位",
@@ -5598,6 +5658,31 @@
     "pushed_at": "2026-12-02T05:12:00",
     "source": "量子位",
     "title": "倒计时7天！一年一度的AI年度大戏，不要错过！"
+  },
+  "https://www.qbitai.com/2026/12/514400.html": {
+    "pushed_at": "2026-12-04T08:54:19",
+    "source": "量子位",
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型"
+  },
+  "https://www.qbitai.com/2026/12/514404.html": {
+    "pushed_at": "2026-12-04T08:54:19",
+    "source": "量子位",
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了"
+  },
+  "https://www.qbitai.com/2026/12/514476.html": {
+    "pushed_at": "2026-12-04T08:54:19",
+    "source": "量子位",
+    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0"
+  },
+  "https://www.qbitai.com/2026/12/514496.html": {
+    "pushed_at": "2026-12-04T08:54:19",
+    "source": "量子位",
+    "title": "啥？连影视飓风也开始做benchmark了？"
+  },
+  "https://www.qbitai.com/2026/12/514512.html": {
+    "pushed_at": "2026-12-04T08:54:19",
+    "source": "量子位",
+    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌"
   },
   "https://www.qbitai.com/2026/12/514522.html": {
     "pushed_at": "2026-12-03T09:59:01",
