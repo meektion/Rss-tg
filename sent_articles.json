@@ -2519,6 +2519,11 @@
     "source": "Simon Willison's Weblog",
     "title": "Quoting Matthew Prince"
   },
+  "https://simonwillison.net/2026/Dec/4/november": {
+    "pushed_at": "2026-12-04T23:03:31",
+    "source": "Simon Willison's Weblog",
+    "title": "November sponsors-only newsletter"
+  },
   "https://simonwillison.net/2026/Nov/10/llm-gemini": {
     "pushed_at": "2026-11-11T15:57:36",
     "source": "Simon Willison's Weblog",
@@ -3368,6 +3373,11 @@
     "pushed_at": "2026-12-04T08:54:24",
     "source": "少数派",
     "title": "派早报：微信适配液态玻璃和 iPhone Duo 等"
+  },
+  "https://sspai.com/post/120038": {
+    "pushed_at": "2026-12-04T23:03:29",
+    "source": "少数派",
+    "title": "本周看什么 | 最近值得一看的 9 部作品"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -4964,6 +4974,31 @@
     "source": "IT之家",
     "title": "上汽大众：帕萨特家族入华 26 周年，销量突破 400 万辆"
   },
+  "https://www.ithome.com/1/037/315.htm": {
+    "pushed_at": "2026-12-04T23:03:26",
+    "source": "IT之家",
+    "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏"
+  },
+  "https://www.ithome.com/1/037/316.htm": {
+    "pushed_at": "2026-12-04T23:03:26",
+    "source": "IT之家",
+    "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用"
+  },
+  "https://www.ithome.com/1/037/318.htm": {
+    "pushed_at": "2026-12-04T23:03:26",
+    "source": "IT之家",
+    "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能"
+  },
+  "https://www.ithome.com/1/037/319.htm": {
+    "pushed_at": "2026-12-04T23:03:26",
+    "source": "IT之家",
+    "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具"
+  },
+  "https://www.ithome.com/1/037/321.htm": {
+    "pushed_at": "2026-12-04T23:03:26",
+    "source": "IT之家",
+    "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼"
+  },
   "https://www.qbitai.com/2026/11/507533.html": {
     "pushed_at": "2026-11-04T16:03:53",
     "source": "量子位",
@@ -5773,6 +5808,31 @@
     "pushed_at": "2026-12-03T09:59:01",
     "source": "量子位",
     "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”"
+  },
+  "https://www.qbitai.com/2026/12/514932.html": {
+    "pushed_at": "2026-12-04T23:03:25",
+    "source": "量子位",
+    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座"
+  },
+  "https://www.qbitai.com/2026/12/514935.html": {
+    "pushed_at": "2026-12-04T23:03:25",
+    "source": "量子位",
+    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧"
+  },
+  "https://www.qbitai.com/2026/12/514970.html": {
+    "pushed_at": "2026-12-04T23:03:25",
+    "source": "量子位",
+    "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇"
+  },
+  "https://www.qbitai.com/2026/12/514978.html": {
+    "pushed_at": "2026-12-04T23:03:25",
+    "source": "量子位",
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样"
+  },
+  "https://www.qbitai.com/2026/12/515018.html": {
+    "pushed_at": "2026-12-04T23:03:25",
+    "source": "量子位",
+    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda": {
     "pushed_at": "2026-11-06T07:27:09",
