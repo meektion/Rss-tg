@@ -129,6 +129,11 @@
     "source": "Ars Technica",
     "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch"
   },
+  "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "Ars Technica",
+    "title": "US official: China tested a new kind of space weapon nobody else has"
+  },
   "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences": {
     "pushed_at": "2026-11-29T08:00:27",
     "source": "Ars Technica",
@@ -539,6 +544,11 @@
     "source": "Cloudflare Blog",
     "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team"
   },
+  "https://blog.cloudflare.com/personal-agents-visibility-control": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "Cloudflare Blog",
+    "title": "See the agents, set the terms: New visibility and control for personal agents"
+  },
   "https://blog.cloudflare.com/phpaftershell-waf-protection": {
     "pushed_at": "2026-11-21T07:46:34",
     "source": "Cloudflare Blog",
@@ -613,6 +623,11 @@
     "pushed_at": "2026-12-04T21:24:56",
     "source": "The GitHub Blog",
     "title": "These are the gifts developers will actually want"
+  },
+  "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "The GitHub Blog",
+    "title": "Maintainers don’t need more AI bug reports. They need fixes."
   },
   "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together": {
     "pushed_at": "2026-12-05T08:32:12",
@@ -839,6 +854,11 @@
     "source": "The Mozilla Blog",
     "title": "Why is the CMA asking us to choose the furniture before the house? The UK’s search choice screens need browser choice screens alongside them"
   },
+  "https://blog.mozilla.org/en/mozilla/over-the-edge-2-100-days-later": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "The Mozilla Blog",
+    "title": "100 days later: Microsoft still steers Windows and Copilot users to Edge, everywhere the law lets it"
+  },
   "https://blog.mozilla.org/en/mozilla/palaniappan-parry-jones": {
     "pushed_at": "2026-12-05T08:32:12",
     "source": "The Mozilla Blog",
@@ -963,6 +983,11 @@
     "pushed_at": "2026-12-04T21:24:56",
     "source": "NVIDIA Blog",
     "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": {
     "pushed_at": "2026-12-05T08:32:12",
@@ -1404,6 +1429,11 @@
     "source": "ElevenLabs Blog",
     "title": "Introducing the ElevenLabs Marketplace for enterprise-ready AI applications"
   },
+  "https://elevenlabs.io/blog/matrixcloud-ai-contact-center": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "ElevenLabs Blog",
+    "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents"
+  },
   "https://elevenlabs.io/blog/mckinsey": {
     "pushed_at": "2026-11-15T19:17:55",
     "source": "ElevenLabs Blog",
@@ -1703,6 +1733,11 @@
     "pushed_at": "2026-11-10T20:20:31",
     "source": "Apple Machine Learning Research",
     "title": "Attention to Mamba: A Recipe for Cross-Architecture Distillation"
+  },
+  "https://machinelearning.apple.com/research/core-contextual-representations": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "Apple Machine Learning Research",
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation"
   },
   "https://machinelearning.apple.com/research/depth-pro-2-monocular": {
     "pushed_at": "2026-11-20T21:17:23",
@@ -2168,6 +2203,11 @@
     "pushed_at": "2026-11-11T20:04:02",
     "source": "OpenAI News",
     "title": "JioStar’s chief architect on AI discovery at 500M-user scale"
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "OpenAI News",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
   },
   "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
     "pushed_at": "2026-11-07T06:40:29",
@@ -3664,6 +3704,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
   },
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3928,6 +3973,11 @@
     "pushed_at": "2026-11-14T07:06:08",
     "source": "Vercel News",
     "title": "Daemons can now send traces to Vercel Tracing"
+  },
+  "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "Vercel News",
+    "title": "Vercel Drives now supports named snapshots"
   },
   "https://vercel.com/changelog/vercel-functions-now-support-request-bodies-up-to-20mib": {
     "pushed_at": "2026-11-20T21:17:23",
@@ -5998,6 +6048,11 @@
     "pushed_at": "2026-12-05T08:32:12",
     "source": "The Verge",
     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI"
+  },
+  "https://www.theverge.com/tech/1050940/yo-social-app-back": {
+    "pushed_at": "2026-12-05T21:11:19",
+    "source": "The Verge",
+    "title": "Yo, one of the most pointless apps ever, is back"
   },
   "https://www.theverge.com/transportation/1033898/faa-ground-stop-sean-duffy-faa-copper-wire": {
     "pushed_at": "2026-11-14T18:40:45",
