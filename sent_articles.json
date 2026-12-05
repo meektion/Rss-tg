@@ -2514,10 +2514,25 @@
     "source": "Simon Willison's Weblog",
     "title": "Quoting Matthew Prince"
   },
+  "https://simonwillison.net/2026/Dec/4/datasette-lite": {
+    "pushed_at": "2026-12-05T16:54:53",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)"
+  },
   "https://simonwillison.net/2026/Dec/4/november": {
     "pushed_at": "2026-12-04T23:03:31",
     "source": "Simon Willison's Weblog",
     "title": "November sponsors-only newsletter"
+  },
+  "https://simonwillison.net/2026/Dec/4/talk-python": {
+    "pushed_at": "2026-12-05T16:54:53",
+    "source": "Simon Willison's Weblog",
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11"
+  },
+  "https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
+    "pushed_at": "2026-12-05T16:54:53",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Lawrence Lessig"
   },
   "https://simonwillison.net/2026/Nov/10/llm-gemini": {
     "pushed_at": "2026-11-11T15:57:36",
@@ -3354,6 +3369,11 @@
     "source": "少数派",
     "title": "本周看什么 | 最近值得一看的 9 部作品"
   },
+  "https://sspai.com/post/120053": {
+    "pushed_at": "2026-12-05T16:54:50",
+    "source": "少数派",
+    "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款"
+  },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
     "source": "少数派",
@@ -3368,6 +3388,11 @@
     "pushed_at": "2026-11-05T16:18:19",
     "source": "少数派",
     "title": "不用困在厨房也能做出好饭：三十道省事家常蒸菜"
+  },
+  "https://sspai.com/prime/story/inside-release-notes-261205": {
+    "pushed_at": "2026-12-05T16:54:50",
+    "source": "少数派",
+    "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证"
   },
   "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days": {
     "pushed_at": "2026-11-30T20:58:13",
@@ -4939,6 +4964,31 @@
     "source": "IT之家",
     "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼"
   },
+  "https://www.ithome.com/1/037/554.htm": {
+    "pushed_at": "2026-12-05T16:54:48",
+    "source": "IT之家",
+    "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰"
+  },
+  "https://www.ithome.com/1/037/555.htm": {
+    "pushed_at": "2026-12-05T16:54:48",
+    "source": "IT之家",
+    "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年"
+  },
+  "https://www.ithome.com/1/037/556.htm": {
+    "pushed_at": "2026-12-05T16:54:48",
+    "source": "IT之家",
+    "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民"
+  },
+  "https://www.ithome.com/1/037/557.htm": {
+    "pushed_at": "2026-12-05T16:54:48",
+    "source": "IT之家",
+    "title": "华为何刚：鸿蒙终端设备数突破一亿是全新起点，将持续加码鸿蒙投入"
+  },
+  "https://www.ithome.com/1/037/558.htm": {
+    "pushed_at": "2026-12-05T16:54:48",
+    "source": "IT之家",
+    "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展"
+  },
   "https://www.qbitai.com/2026/11/507696.html": {
     "pushed_at": "2026-11-05T16:18:14",
     "source": "量子位",
@@ -5753,6 +5803,31 @@
     "pushed_at": "2026-12-04T23:03:25",
     "source": "量子位",
     "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6"
+  },
+  "https://www.qbitai.com/2026/12/515458.html": {
+    "pushed_at": "2026-12-05T16:54:46",
+    "source": "量子位",
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑"
+  },
+  "https://www.qbitai.com/2026/12/515507.html": {
+    "pushed_at": "2026-12-05T16:54:46",
+    "source": "量子位",
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！"
+  },
+  "https://www.qbitai.com/2026/12/515519.html": {
+    "pushed_at": "2026-12-05T16:54:46",
+    "source": "量子位",
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品"
+  },
+  "https://www.qbitai.com/2026/12/515539.html": {
+    "pushed_at": "2026-12-05T16:54:46",
+    "source": "量子位",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期"
+  },
+  "https://www.qbitai.com/2026/12/515552.html": {
+    "pushed_at": "2026-12-05T16:54:46",
+    "source": "量子位",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda": {
     "pushed_at": "2026-11-06T07:27:09",
