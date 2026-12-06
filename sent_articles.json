@@ -2524,6 +2524,21 @@
     "source": "Simon Willison's Weblog",
     "title": "Talk Python: Hello Python 3.15, now we can use 3.11"
   },
+  "https://simonwillison.net/2026/Dec/5/datasette-agent": {
+    "pushed_at": "2026-12-06T16:54:14",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)"
+  },
+  "https://simonwillison.net/2026/Dec/5/datasette-llm": {
+    "pushed_at": "2026-12-06T16:54:14",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-llm 0.2a0"
+  },
+  "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
+    "pushed_at": "2026-12-06T16:54:14",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Joint statement from OpenAI and Anthropic"
+  },
   "https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
     "pushed_at": "2026-12-05T16:54:53",
     "source": "Simon Willison's Weblog",
@@ -3168,6 +3183,11 @@
     "pushed_at": "2026-11-20T16:49:44",
     "source": "少数派",
     "title": "游戏史最高分，不负 13 年的等待：《GTA 6》游玩体验"
+  },
+  "https://sspai.com/post/119330": {
+    "pushed_at": "2026-12-06T16:54:10",
+    "source": "少数派",
+    "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求"
   },
   "https://sspai.com/post/119337": {
     "pushed_at": "2026-11-20T16:49:44",
@@ -4909,6 +4929,31 @@
     "source": "IT之家",
     "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展"
   },
+  "https://www.ithome.com/1/037/790.htm": {
+    "pushed_at": "2026-12-06T16:54:03",
+    "source": "IT之家",
+    "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放"
+  },
+  "https://www.ithome.com/1/037/791.htm": {
+    "pushed_at": "2026-12-06T16:54:03",
+    "source": "IT之家",
+    "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物"
+  },
+  "https://www.ithome.com/1/037/792.htm": {
+    "pushed_at": "2026-12-06T16:54:03",
+    "source": "IT之家",
+    "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列"
+  },
+  "https://www.ithome.com/1/037/793.htm": {
+    "pushed_at": "2026-12-06T16:54:03",
+    "source": "IT之家",
+    "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店"
+  },
+  "https://www.ithome.com/1/037/794.htm": {
+    "pushed_at": "2026-12-06T16:54:03",
+    "source": "IT之家",
+    "title": "今日大雪：雪纷飞，仲冬始"
+  },
   "https://www.qbitai.com/2026/11/507823.html": {
     "pushed_at": "2026-11-06T21:22:56",
     "source": "量子位",
@@ -5699,6 +5744,21 @@
     "source": "量子位",
     "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6"
   },
+  "https://www.qbitai.com/2026/12/515122.html": {
+    "pushed_at": "2026-12-06T16:54:00",
+    "source": "量子位",
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了"
+  },
+  "https://www.qbitai.com/2026/12/515393.html": {
+    "pushed_at": "2026-12-06T16:54:00",
+    "source": "量子位",
+    "title": "Claude之父：黄仁勋是个贪婪的人"
+  },
+  "https://www.qbitai.com/2026/12/515422.html": {
+    "pushed_at": "2026-12-06T16:54:00",
+    "source": "量子位",
+    "title": "最新研究：失眠怕不是缺维D了"
+  },
   "https://www.qbitai.com/2026/12/515458.html": {
     "pushed_at": "2026-12-05T16:54:46",
     "source": "量子位",
@@ -5723,6 +5783,16 @@
     "pushed_at": "2026-12-05T16:54:46",
     "source": "量子位",
     "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮"
+  },
+  "https://www.qbitai.com/2026/12/515585.html": {
+    "pushed_at": "2026-12-06T16:54:00",
+    "source": "量子位",
+    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口"
+  },
+  "https://www.qbitai.com/2026/12/515599.html": {
+    "pushed_at": "2026-12-06T16:54:00",
+    "source": "量子位",
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda": {
     "pushed_at": "2026-11-06T07:27:09",
