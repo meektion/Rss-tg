@@ -14,6 +14,11 @@
     "source": "Ars Technica",
     "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy"
   },
+  "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "Ars Technica",
+    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil"
+  },
   "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Ars Technica",
@@ -579,6 +584,11 @@
     "source": "Cloudflare Blog",
     "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare"
   },
+  "https://blog.cloudflare.com/trusted-agent-delegation": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "Cloudflare Blog",
+    "title": "Agents aren’t humans (but they kinda are)"
+  },
   "https://blog.cloudflare.com/varlock-joins-cloudflare": {
     "pushed_at": "2026-12-02T22:08:38",
     "source": "Cloudflare Blog",
@@ -608,6 +618,11 @@
     "pushed_at": "2026-12-03T16:04:49",
     "source": "The GitHub Blog",
     "title": "Art of play in the age of AI"
+  },
+  "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "The GitHub Blog",
+    "title": "GitHub availability report: October 2026"
   },
   "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want": {
     "pushed_at": "2026-12-04T21:24:56",
@@ -728,6 +743,11 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "AI",
     "title": "How agents are reshaping software engineering"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "AI",
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips"
   },
   "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices": {
     "pushed_at": "2026-11-10T20:20:31",
@@ -928,6 +948,11 @@
     "pushed_at": "2026-11-11T07:17:41",
     "source": "NVIDIA Blog",
     "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material"
+  },
+  "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
   },
   "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery": {
     "pushed_at": "2026-11-21T19:59:11",
@@ -1164,6 +1189,11 @@
     "source": "Google DeepMind News",
     "title": "Gemini 4 Carbon: Our next frontier model"
   },
+  "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "Google DeepMind News",
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips"
+  },
   "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence": {
     "pushed_at": "2026-11-12T07:48:46",
     "source": "Google DeepMind News",
@@ -1258,6 +1288,11 @@
     "pushed_at": "2026-11-06T07:27:09",
     "source": "Dropbox Tech Blog",
     "title": "How AI-assisted development helped us build the new Dropbox experience"
+  },
+  "https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "Dropbox Tech Blog",
+    "title": "How two engineer side projects became the agent taking action inside Dropbox"
   },
   "https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat": {
     "pushed_at": "2026-11-30T09:08:17",
@@ -1378,6 +1413,11 @@
     "pushed_at": "2026-11-20T07:50:18",
     "source": "ElevenLabs Blog",
     "title": "How many calls can an AI voice agent handle at scale?"
+  },
+  "https://elevenlabs.io/blog/image-video-api": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "ElevenLabs Blog",
+    "title": "Get more from the image and video API by running full content pipelines"
   },
   "https://elevenlabs.io/blog/impact-nyc-summit": {
     "pushed_at": "2026-11-12T20:41:55",
@@ -2104,6 +2144,11 @@
     "source": "OpenAI News",
     "title": "Broadening access to AI for scientists"
   },
+  "https://openai.com/index/expanding-our-salesforce-partnership": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "OpenAI News",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+  },
   "https://openai.com/index/gilbert-tobin-sam-nickless": {
     "pushed_at": "2026-11-12T07:48:46",
     "source": "OpenAI News",
@@ -2403,6 +2448,11 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "Shopify Engineering",
     "title": "Building Overexposed: understanding application exposure"
+  },
+  "https://shopify.engineering/reflex": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "Shopify Engineering",
+    "title": "Reflex: an architecture for building mobile apps with agents"
   },
   "https://shopify.engineering/remote-dev": {
     "pushed_at": "2026-11-22T20:12:32",
@@ -3634,6 +3684,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
   },
+  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3858,6 +3913,11 @@
     "pushed_at": "2026-11-25T09:18:04",
     "source": "Vercel News",
     "title": "Standard builds for existing Pro teams have moved to usage-based billing"
+  },
+  "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "Vercel News",
+    "title": "Tinsel Alpha is now available in stealth for free on AI Gateway"
   },
   "https://vercel.com/changelog/token-pass-credit-now-applies-automatically-across-ai-gateway": {
     "pushed_at": "2026-11-06T07:27:09",
@@ -5824,6 +5884,11 @@
     "source": "The Verge",
     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party"
   },
+  "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "The Verge",
+    "title": "Apple could build an App Store for AI agents"
+  },
   "https://www.theverge.com/column/1032243/peptides-american-manufacturing-maha": {
     "pushed_at": "2026-11-12T20:41:55",
     "source": "The Verge",
@@ -6068,6 +6133,11 @@
     "pushed_at": "2026-11-10T07:48:56",
     "source": "WIRED",
     "title": "Security Flaws Across UK Government Sites Exposed ‘God-Tier’ Information"
+  },
+  "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop": {
+    "pushed_at": "2026-12-06T21:08:46",
+    "source": "WIRED",
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop"
   },
   "https://www.wired.com/story/welcome-to-weed-island-jersey": {
     "pushed_at": "2026-11-09T07:16:51",
