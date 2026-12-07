@@ -2554,6 +2554,16 @@
     "source": "Simon Willison's Weblog",
     "title": "Quoting Lawrence Lessig"
   },
+  "https://simonwillison.net/2026/Dec/6/datasette-apps": {
+    "pushed_at": "2026-12-07T21:33:38",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)"
+  },
+  "https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
+    "pushed_at": "2026-12-07T21:33:38",
+    "source": "Simon Willison's Weblog",
+    "title": "LLM UI Smells & How to Avoid Them"
+  },
   "https://simonwillison.net/2026/Nov/10/llm-gemini": {
     "pushed_at": "2026-11-11T15:57:36",
     "source": "Simon Willison's Weblog",
@@ -2873,6 +2883,11 @@
     "pushed_at": "2026-11-10T16:16:01",
     "source": "Simon Willison's Weblog",
     "title": "Locating the source of a mysterious beep with Claude"
+  },
+  "https://sspai.com/post/103701": {
+    "pushed_at": "2026-12-07T21:33:36",
+    "source": "少数派",
+    "title": "LaunchOS：原生的启动台，给念旧的你"
   },
   "https://sspai.com/post/111065": {
     "pushed_at": "2026-11-10T16:15:59",
@@ -3328,6 +3343,21 @@
     "pushed_at": "2026-12-05T16:54:50",
     "source": "少数派",
     "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款"
+  },
+  "https://sspai.com/post/120108": {
+    "pushed_at": "2026-12-07T21:33:36",
+    "source": "少数派",
+    "title": "派早报：特斯拉 FSD 在中国落地"
+  },
+  "https://sspai.com/post/120120": {
+    "pushed_at": "2026-12-07T21:33:36",
+    "source": "少数派",
+    "title": "工作多年后，还有必要再读一个硕士吗？"
+  },
+  "https://sspai.com/post/120157": {
+    "pushed_at": "2026-12-07T21:33:36",
+    "source": "少数派",
+    "title": "派评 | 近期值得关注的 App"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -4884,6 +4914,31 @@
     "source": "IT之家",
     "title": "今日大雪：雪纷飞，仲冬始"
   },
+  "https://www.ithome.com/1/038/308.htm": {
+    "pushed_at": "2026-12-07T21:33:34",
+    "source": "IT之家",
+    "title": "苹果 iPadOS 26.7.4 正式版发布"
+  },
+  "https://www.ithome.com/1/038/309.htm": {
+    "pushed_at": "2026-12-07T21:33:34",
+    "source": "IT之家",
+    "title": "苹果 iOS/iPadOS 27.3 RC 发布"
+  },
+  "https://www.ithome.com/1/038/310.htm": {
+    "pushed_at": "2026-12-07T21:33:34",
+    "source": "IT之家",
+    "title": "苹果 macOS 27.3 RC 发布"
+  },
+  "https://www.ithome.com/1/038/311.htm": {
+    "pushed_at": "2026-12-07T21:33:34",
+    "source": "IT之家",
+    "title": "苹果 visionOS 27.3 RC 发布"
+  },
+  "https://www.ithome.com/1/038/312.htm": {
+    "pushed_at": "2026-12-07T21:33:34",
+    "source": "IT之家",
+    "title": "苹果 watchOS 27.3 RC 发布"
+  },
   "https://www.qbitai.com/2026/11/507843.html": {
     "pushed_at": "2026-11-09T18:30:38",
     "source": "量子位",
@@ -5673,6 +5728,31 @@
     "pushed_at": "2026-12-06T16:54:00",
     "source": "量子位",
     "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness"
+  },
+  "https://www.qbitai.com/2026/12/515731.html": {
+    "pushed_at": "2026-12-07T21:33:32",
+    "source": "量子位",
+    "title": "就在周三！MEET2027就要来了！"
+  },
+  "https://www.qbitai.com/2026/12/515803.html": {
+    "pushed_at": "2026-12-07T21:33:32",
+    "source": "量子位",
+    "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化"
+  },
+  "https://www.qbitai.com/2026/12/515814.html": {
+    "pushed_at": "2026-12-07T21:33:32",
+    "source": "量子位",
+    "title": "评测，正在成为端侧AI的“最后一公里”"
+  },
+  "https://www.qbitai.com/2026/12/515845.html": {
+    "pushed_at": "2026-12-07T21:33:32",
+    "source": "量子位",
+    "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机"
+  },
+  "https://www.qbitai.com/2026/12/515849.html": {
+    "pushed_at": "2026-12-07T21:33:32",
+    "source": "量子位",
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation": {
     "pushed_at": "2026-11-07T06:40:29",
