@@ -2589,10 +2589,30 @@
     "source": "Simon Willison's Weblog",
     "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)"
   },
+  "https://simonwillison.net/2026/Dec/7/datasette-llm-2": {
+    "pushed_at": "2026-12-08T20:08:12",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-llm 0.3a0"
+  },
+  "https://simonwillison.net/2026/Dec/7/llm": {
+    "pushed_at": "2026-12-08T20:08:12",
+    "source": "Simon Willison's Weblog",
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
+  },
   "https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
     "pushed_at": "2026-12-07T21:33:38",
     "source": "Simon Willison's Weblog",
     "title": "LLM UI Smells & How to Avoid Them"
+  },
+  "https://simonwillison.net/2026/Dec/7/transcribe-2": {
+    "pushed_at": "2026-12-08T20:08:12",
+    "source": "Simon Willison's Weblog",
+    "title": "A web app for running live transcription through Cohere Transcribe 2"
+  },
+  "https://simonwillison.net/2026/Dec/8/anthropic": {
+    "pushed_at": "2026-12-08T20:08:12",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Anthropic"
   },
   "https://simonwillison.net/2026/Nov/10/llm-gemini": {
     "pushed_at": "2026-11-11T15:57:36",
@@ -3369,6 +3389,11 @@
     "source": "少数派",
     "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款"
   },
+  "https://sspai.com/post/120065": {
+    "pushed_at": "2026-12-08T20:08:07",
+    "source": "少数派",
+    "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南"
+  },
   "https://sspai.com/post/120108": {
     "pushed_at": "2026-12-07T21:33:36",
     "source": "少数派",
@@ -3383,6 +3408,21 @@
     "pushed_at": "2026-12-07T21:33:36",
     "source": "少数派",
     "title": "派评 | 近期值得关注的 App"
+  },
+  "https://sspai.com/post/120162": {
+    "pushed_at": "2026-12-08T20:08:07",
+    "source": "少数派",
+    "title": "我的 2026 年度好物"
+  },
+  "https://sspai.com/post/120177": {
+    "pushed_at": "2026-12-08T20:08:07",
+    "source": "少数派",
+    "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等"
+  },
+  "https://sspai.com/post/120201": {
+    "pushed_at": "2026-12-08T20:08:07",
+    "source": "少数派",
+    "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -4914,6 +4954,31 @@
     "source": "IT之家",
     "title": "苹果 watchOS 27.3 RC 发布"
   },
+  "https://www.ithome.com/1/038/924.htm": {
+    "pushed_at": "2026-12-08T20:08:04",
+    "source": "IT之家",
+    "title": "Steam 周销榜：《战锤 40K：战争黎明 4》登顶，《GTA 5》依然在榜"
+  },
+  "https://www.ithome.com/1/038/943.htm": {
+    "pushed_at": "2026-12-08T20:08:04",
+    "source": "IT之家",
+    "title": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元"
+  },
+  "https://www.ithome.com/1/038/944.htm": {
+    "pushed_at": "2026-12-08T20:08:04",
+    "source": "IT之家",
+    "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周"
+  },
+  "https://www.ithome.com/1/038/945.htm": {
+    "pushed_at": "2026-12-08T20:08:04",
+    "source": "IT之家",
+    "title": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满"
+  },
+  "https://www.ithome.com/1/038/946.htm": {
+    "pushed_at": "2026-12-08T20:08:04",
+    "source": "IT之家",
+    "title": "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能"
+  },
   "https://www.qbitai.com/2026/11/507843.html": {
     "pushed_at": "2026-11-09T18:30:38",
     "source": "量子位",
@@ -5688,6 +5753,31 @@
     "pushed_at": "2026-12-07T21:33:32",
     "source": "量子位",
     "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？"
+  },
+  "https://www.qbitai.com/2026/12/515954.html": {
+    "pushed_at": "2026-12-08T20:08:02",
+    "source": "量子位",
+    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了"
+  },
+  "https://www.qbitai.com/2026/12/515980.html": {
+    "pushed_at": "2026-12-08T20:08:02",
+    "source": "量子位",
+    "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件"
+  },
+  "https://www.qbitai.com/2026/12/515992.html": {
+    "pushed_at": "2026-12-08T20:08:02",
+    "source": "量子位",
+    "title": "倒计时1天！明天一起MEET2027！"
+  },
+  "https://www.qbitai.com/2026/12/516032.html": {
+    "pushed_at": "2026-12-08T20:08:02",
+    "source": "量子位",
+    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版"
+  },
+  "https://www.qbitai.com/2026/12/516051.html": {
+    "pushed_at": "2026-12-08T20:08:02",
+    "source": "量子位",
+    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit": {
     "pushed_at": "2026-11-08T18:15:42",
