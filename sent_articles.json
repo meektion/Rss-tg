@@ -119,6 +119,11 @@
     "source": "Ars Technica",
     "title": "US official: China tested a new kind of space weapon nobody else has"
   },
+  "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "Ars Technica",
+    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders"
+  },
   "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences": {
     "pushed_at": "2026-11-29T08:00:27",
     "source": "Ars Technica",
@@ -238,6 +243,11 @@
     "pushed_at": "2026-11-08T06:45:47",
     "source": "Artificial Intelligence",
     "title": "Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore – Part 2"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "Artificial Intelligence",
+    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache"
   },
   "https://aws.amazon.com/blogs/machine-learning/how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore": {
     "pushed_at": "2026-11-17T08:36:00",
@@ -1059,6 +1069,11 @@
     "source": "NVIDIA Blog",
     "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance"
   },
+  "https://blogs.nvidia.com/blog/neurips-open-models-research": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+  },
   "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models": {
     "pushed_at": "2026-11-13T07:25:17",
     "source": "NVIDIA Blog",
@@ -1404,6 +1419,11 @@
     "source": "ElevenLabs Blog",
     "title": "Oxford spent years studying how women build companies. Now this research can speak."
   },
+  "https://elevenlabs.io/blog/introducing-audio-effects": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "ElevenLabs Blog",
+    "title": "Introducing Audio Effects in ElevenCreative"
+  },
   "https://elevenlabs.io/blog/introducing-forward-deployed-creatives": {
     "pushed_at": "2026-11-14T18:40:45",
     "source": "ElevenLabs Blog",
@@ -1633,6 +1653,11 @@
     "pushed_at": "2026-12-04T21:24:56",
     "source": "Engineering at Meta",
     "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling"
+  },
+  "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "Engineering at Meta",
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta"
   },
   "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation": {
     "pushed_at": "2026-12-08T02:50:09",
@@ -2013,6 +2038,11 @@
     "pushed_at": "2026-12-03T16:04:49",
     "source": "OpenAI News",
     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot"
+  },
+  "https://openai.com/business/customer-stories/momentic": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "OpenAI News",
+    "title": "Momentic builds software tests that adapt as products change"
   },
   "https://openai.com/business/customer-stories/netomi-2026": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -3634,6 +3664,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Instinct and DoorDash team up for agent-led deliveries"
   },
+  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3848,6 +3883,11 @@
     "pushed_at": "2026-11-25T09:18:04",
     "source": "Vercel News",
     "title": "Standard builds for existing Pro teams have moved to usage-based billing"
+  },
+  "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "Vercel News",
+    "title": "Stream a Vercel Sandbox desktop to your browser or chat client"
   },
   "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway": {
     "pushed_at": "2026-12-06T21:08:46",
@@ -5754,6 +5794,11 @@
     "source": "The Verge",
     "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox"
   },
+  "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "The Verge",
+    "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true"
+  },
   "https://www.theverge.com/news/1033489/faa-ground-stop": {
     "pushed_at": "2026-11-14T07:06:08",
     "source": "The Verge",
@@ -5843,6 +5888,11 @@
     "pushed_at": "2026-12-07T09:06:13",
     "source": "WIRED",
     "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
+  },
+  "https://www.wired.com/review/yoto-player-mini-4th-gen": {
+    "pushed_at": "2026-12-08T11:22:54",
+    "source": "WIRED",
+    "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever"
   },
   "https://www.wired.com/story/ai-djs-completely-kill-my-groove": {
     "pushed_at": "2026-11-16T07:22:42",
