@@ -339,6 +339,11 @@
     "source": "Artificial Intelligence",
     "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together"
   },
+  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "Artificial Intelligence",
+    "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
+  },
   "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures": {
     "pushed_at": "2026-11-15T19:17:55",
     "source": "Artificial Intelligence",
@@ -483,6 +488,11 @@
     "pushed_at": "2026-11-14T07:06:08",
     "source": "Cloudflare Blog",
     "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model"
+  },
+  "https://blog.cloudflare.com/ai-discovery": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "Cloudflare Blog",
+    "title": "Making sites using Cloudflare easier to find"
   },
   "https://blog.cloudflare.com/choosing-quepaxa": {
     "pushed_at": "2026-11-11T20:04:02",
@@ -629,6 +639,11 @@
     "source": "The GitHub Blog",
     "title": "How do you build securely when AI is writing more of the code?"
   },
+  "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "The GitHub Blog",
+    "title": "Secure your repository in two minutes with gh secure"
+  },
   "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
     "pushed_at": "2026-12-03T15:42:32",
     "source": "The GitHub Blog",
@@ -768,6 +783,11 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "AI",
     "title": "A more tailored Google Search that’s uniquely yours"
+  },
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "AI",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet."
   },
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
     "pushed_at": "2026-12-01T16:43:58",
@@ -918,6 +938,11 @@
     "pushed_at": "2026-11-17T21:34:16",
     "source": "The Official Microsoft Blog",
     "title": "Ignite 2026: Building the frontier ecosystem"
+  },
+  "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "The Official Microsoft Blog",
+    "title": "AI safety can’t wait—We need bold action now to protect the public"
   },
   "https://blogs.nvidia.com/blog/20-years-cuda": {
     "pushed_at": "2026-11-22T07:33:18",
@@ -1089,6 +1114,11 @@
     "source": "NVIDIA Blog",
     "title": "NVIDIA Expands Open Source Commitment With OpenShell Donation and New AI Infrastructure"
   },
+  "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "NVIDIA Blog",
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+  },
   "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": {
     "pushed_at": "2026-12-08T02:50:09",
     "source": "NVIDIA Blog",
@@ -1223,6 +1253,11 @@
     "pushed_at": "2026-11-19T08:02:06",
     "source": "Google DeepMind News",
     "title": "Introducing Gemini 4 Neon"
+  },
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "Google DeepMind News",
+    "title": "Nano Banana 3 brings precise creative control to your images"
   },
   "https://deepmind.google/blog/on-device-ai-scam-detection-mddi": {
     "pushed_at": "2026-11-17T08:36:00",
@@ -1428,6 +1463,11 @@
     "pushed_at": "2026-11-14T18:40:45",
     "source": "ElevenLabs Blog",
     "title": "Introducing Forward Deployed Creatives in ElevenCreative"
+  },
+  "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "ElevenLabs Blog",
+    "title": "Knowmad Institut brings audio to open science research"
   },
   "https://elevenlabs.io/blog/kotoba": {
     "pushed_at": "2026-11-16T22:47:00",
@@ -2269,6 +2309,11 @@
     "source": "OpenAI News",
     "title": "The Silent Consensus"
   },
+  "https://openai.com/index/vulnerability-response-with-ai": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "OpenAI News",
+    "title": "Scaling a coordinated response to critical vulnerabilities"
+  },
   "https://qwenlm.github.io/blog/global-load-balance": {
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Blog on Qwen",
@@ -2453,6 +2498,11 @@
     "pushed_at": "2026-11-26T08:57:20",
     "source": "Shopify Engineering",
     "title": "How River takes security work from a fix to merge"
+  },
+  "https://shopify.engineering/rust": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "Shopify Engineering",
+    "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust"
   },
   "https://shopify.engineering/secure-agentic-apps": {
     "pushed_at": "2026-11-21T19:59:11",
@@ -3709,6 +3759,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
   },
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3723,6 +3778,11 @@
     "pushed_at": "2026-11-10T07:48:56",
     "source": "Vercel News",
     "title": "Decision models take 26% of requests; Anthropic now wins new teams 2:1"
+  },
+  "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "Vercel News",
+    "title": "Giving new grads tokens to build the future"
   },
   "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel": {
     "pushed_at": "2026-11-25T22:12:28",
@@ -5898,6 +5958,11 @@
     "pushed_at": "2026-11-15T07:17:26",
     "source": "The Verge",
     "title": "Watch SpaceX successfully execute the first ‘chopstick’ catch of Starship"
+  },
+  "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube": {
+    "pushed_at": "2026-12-08T23:57:48",
+    "source": "The Verge",
+    "title": "Skydance’s co-CEO thinks it could be as big as YouTube"
   },
   "https://www.theverge.com/tech/1031028/spacex-starlink-mini-2-satellite-internet-terminal-hot-swap-battery": {
     "pushed_at": "2026-11-10T20:20:31",
