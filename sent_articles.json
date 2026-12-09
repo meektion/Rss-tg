@@ -74,20 +74,10 @@
     "source": "Ars Technica",
     "title": "James Webb telescope finds ice older than the star it orbits"
   },
-  "https://arstechnica.com/science/2026/11/physicists-listened-to-electrical-noise-to-crack-a-superconductor-mystery": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "Ars Technica",
-    "title": "Physicists listened to electrical noise to crack a superconductor mystery"
-  },
   "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science": {
     "pushed_at": "2026-12-01T16:43:58",
     "source": "Ars Technica",
     "title": "Is accountability coming for Trump administration's war on science?"
-  },
-  "https://arstechnica.com/security/2026/11/british-soldier-ignored-order-to-pull-his-sim-card-then-got-blackmailed": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "Ars Technica",
-    "title": "British soldier ignored order to pull his SIM card, then got blackmailed"
   },
   "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026": {
     "pushed_at": "2026-11-30T09:08:17",
@@ -233,16 +223,6 @@
     "pushed_at": "2026-11-19T08:02:06",
     "source": "Artificial Intelligence",
     "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-1": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "Artificial Intelligence",
-    "title": "Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore – Part 1"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "Artificial Intelligence",
-    "title": "Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore – Part 2"
   },
   "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": {
     "pushed_at": "2026-12-08T11:22:54",
@@ -1524,16 +1504,6 @@
     "source": "ElevenLabs Blog",
     "title": "Scribe v3 Live Medical helps conversational agents get clinical details right"
   },
-  "https://elevenlabs.io/blog/sfx-v3-for-developers": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "ElevenLabs Blog",
-    "title": "Introducing SFX v3 for developers"
-  },
-  "https://elevenlabs.io/blog/unity-sdk-release": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "ElevenLabs Blog",
-    "title": "Give your Unity NPCs a voice with ElevenAgents"
-  },
   "https://elevenlabs.io/blog/vector-database": {
     "pushed_at": "2026-11-19T08:02:06",
     "source": "ElevenLabs Blog",
@@ -1758,11 +1728,6 @@
     "pushed_at": "2026-12-01T16:43:58",
     "source": "The GitHub Blog",
     "title": "Private vulnerability reporting is reshaping open source security on GitHub"
-  },
-  "https://imagesco.com/articles/kirlian/kirlian-photography.html": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "Hacker News: Front Page",
-    "title": "Kirlian Photography: Building Your Own Equipment"
   },
   "https://machinelearning.apple.com/research/attention-mamba-distillation": {
     "pushed_at": "2026-11-10T20:20:31",
@@ -2254,11 +2219,6 @@
     "source": "OpenAI News",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
   },
-  "https://openai.com/index/merge-builds-with-openai": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "OpenAI News",
-    "title": "Merge builds product and business tools with OpenAI technology"
-  },
   "https://openai.com/index/openai-aws-reinvent-2026": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "OpenAI News",
@@ -2283,11 +2243,6 @@
     "pushed_at": "2026-11-25T09:18:04",
     "source": "OpenAI News",
     "title": "Searching for distant planets with Astra"
-  },
-  "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "OpenAI News",
-    "title": "Setting a new standard for responsible AI infrastructure"
   },
   "https://openai.com/index/step-toward-defining-the-standard-model": {
     "pushed_at": "2026-11-16T07:22:42",
@@ -2954,11 +2909,6 @@
     "source": "Simon Willison's Weblog",
     "title": "Terry Pratchett's Study"
   },
-  "https://simonwillison.net/2026/Nov/7/link-rel-next": {
-    "pushed_at": "2026-11-08T14:53:33",
-    "source": "Simon Willison's Weblog",
-    "title": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages"
-  },
   "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust": {
     "pushed_at": "2026-11-09T18:30:45",
     "source": "Simon Willison's Weblog",
@@ -3013,11 +2963,6 @@
     "pushed_at": "2026-11-16T18:08:21",
     "source": "少数派",
     "title": "Rosetta 2 即将退役，Mac 老应用何去何从？"
-  },
-  "https://sspai.com/post/118114": {
-    "pushed_at": "2026-11-08T14:53:31",
-    "source": "少数派",
-    "title": "苹果产品那些不够颠覆，却值得被学习的细节"
   },
   "https://sspai.com/post/118153": {
     "pushed_at": "2026-11-13T16:00:10",
@@ -3504,16 +3449,6 @@
     "source": "少数派",
     "title": "怪手机们要回来了吗？"
   },
-  "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "After the midterms, things are looking rocky for Elon Musk and data centers"
-  },
-  "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "Megaspeed exec was recruited to spy on Nvidia CEO, according to US intelligence memo"
-  },
   "https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50": {
     "pushed_at": "2026-11-09T07:16:51",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3834,11 +3769,6 @@
     "source": "Vercel News",
     "title": "Agents can now manage AI Gateway through Vercel MCP"
   },
-  "https://vercel.com/changelog/ai-gateway-adds-deepseek-search-and-fetch-tools": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "Vercel News",
-    "title": "AI Gateway adds DeepSeek Search and Fetch tools"
-  },
   "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits": {
     "pushed_at": "2026-11-24T00:38:39",
     "source": "Vercel News",
@@ -4064,11 +3994,6 @@
     "source": "Vercel News",
     "title": "Token Pass now includes $150 in tokens for $30/month"
   },
-  "https://vercel.com/changelog/vercel-tracing-is-now-generally-available": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "Vercel News",
-    "title": "Vercel Tracing is now generally available"
-  },
   "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits": {
     "pushed_at": "2026-12-08T02:50:09",
     "source": "Vercel News",
@@ -4079,65 +4004,10 @@
     "source": "Vercel News",
     "title": "Workflow is 10x faster, again"
   },
-  "https://www.bloomberg.com/features/2026-police-phone-tracking-advertising-tech": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "Hacker News: Front Page",
-    "title": "Ads in Popular Apps Give Police a Powerful Tool to Spy on Users"
-  },
   "https://www.firefox.com/en-US/blog": {
     "pushed_at": "2026-12-02T22:08:38",
     "source": "The Mozilla Blog",
     "title": "Firefox posts have moved to firefox.com"
-  },
-  "https://www.ithome.com/1/024/004.htm": {
-    "pushed_at": "2026-11-08T20:17:15",
-    "source": "IT之家",
-    "title": "保时捷多款车型车机性能升级：新一代通讯管理系统算力达前代 5 倍"
-  },
-  "https://www.ithome.com/1/024/005.htm": {
-    "pushed_at": "2026-11-08T14:53:28",
-    "source": "IT之家",
-    "title": "李书福称吉利完全认同换电模式，“车电不同寿”的矛盾还没集中爆发"
-  },
-  "https://www.ithome.com/1/024/007.htm": {
-    "pushed_at": "2026-11-08T14:53:28",
-    "source": "IT之家",
-    "title": "李云飞：比亚迪今年全年销量预计略有增长，海外增长更高"
-  },
-  "https://www.ithome.com/1/024/008.htm": {
-    "pushed_at": "2026-11-08T14:53:28",
-    "source": "IT之家",
-    "title": "博世吴永桥：汽车不该拿来订咖啡、订机票，建议手机和车机划清边界"
-  },
-  "https://www.ithome.com/1/024/009.htm": {
-    "pushed_at": "2026-11-08T14:53:28",
-    "source": "IT之家",
-    "title": "当贝推出 H5 第二代电视盒子：升级全志 H626 处理器，469 元"
-  },
-  "https://www.ithome.com/1/024/010.htm": {
-    "pushed_at": "2026-11-08T14:53:28",
-    "source": "IT之家",
-    "title": "蚂蚁集团：旗下 AI 助手灵光用户数量已突破 2000 万，2.0 版本上线一周已帮助用户管理超 116 万项事务"
-  },
-  "https://www.ithome.com/1/024/011.htm": {
-    "pushed_at": "2026-11-08T20:17:15",
-    "source": "IT之家",
-    "title": "马斯克：特斯拉将进一步改进 Cybercab，提升能效、新增配色"
-  },
-  "https://www.ithome.com/1/024/012.htm": {
-    "pushed_at": "2026-11-08T20:17:15",
-    "source": "IT之家",
-    "title": "亚马逊成立新团队专攻家用机器人，剑指“前所未有”的新产品"
-  },
-  "https://www.ithome.com/1/024/013.htm": {
-    "pushed_at": "2026-11-08T20:17:15",
-    "source": "IT之家",
-    "title": "古尔曼称苹果 CEO 特努斯“上任三把火”，敦促软件主管费德里吉大胆搞 AI"
-  },
-  "https://www.ithome.com/1/024/014.htm": {
-    "pushed_at": "2026-11-08T20:17:15",
-    "source": "IT之家",
-    "title": "古尔曼称苹果 Siri AI 团队或迎大调整，工程副总裁罗克韦尔考虑明年走人"
   },
   "https://www.ithome.com/1/024/561.htm": {
     "pushed_at": "2026-11-09T18:30:40",
@@ -5044,26 +4914,6 @@
     "source": "量子位",
     "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满"
   },
-  "https://www.qbitai.com/2026/11/508330.html": {
-    "pushed_at": "2026-11-08T14:53:27",
-    "source": "量子位",
-    "title": "为了去AI味，人类开始主动写烂文章了……"
-  },
-  "https://www.qbitai.com/2026/11/508344.html": {
-    "pushed_at": "2026-11-08T14:53:27",
-    "source": "量子位",
-    "title": "OpenAI新融资到账110亿美元，不及原计划一半"
-  },
-  "https://www.qbitai.com/2026/11/508449.html": {
-    "pushed_at": "2026-11-08T14:53:27",
-    "source": "量子位",
-    "title": "GitHub不堪重负！OpenAI收购替代品，A社原地自研，马斯克也要搞"
-  },
-  "https://www.qbitai.com/2026/11/508466.html": {
-    "pushed_at": "2026-11-08T14:53:27",
-    "source": "量子位",
-    "title": "资本正在撤离“世界模型”"
-  },
   "https://www.qbitai.com/2026/11/508629.html": {
     "pushed_at": "2026-11-09T18:30:38",
     "source": "量子位",
@@ -5839,11 +5689,6 @@
     "source": "量子位",
     "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜"
   },
-  "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "The Verge",
-    "title": "Elvis and Eminem rights holders are suing Suno"
-  },
   "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia": {
     "pushed_at": "2026-11-09T07:16:51",
     "source": "The Verge",
@@ -5883,11 +5728,6 @@
     "pushed_at": "2026-12-07T09:06:13",
     "source": "The Verge",
     "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero"
-  },
-  "https://www.theverge.com/gadgets/1028917/legend-of-zelda-ocarina-of-time-remake-switch-2-costco-deal-sale": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "The Verge",
-    "title": "Costco members can get $5 off the reimagined Ocarina of Time"
   },
   "https://www.theverge.com/gadgets/1030262/msi-mag-272qp-qd-oled-x24-monitor-woot-deal-sale": {
     "pushed_at": "2026-11-09T22:54:50",
@@ -6024,20 +5864,10 @@
     "source": "The Verge",
     "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks"
   },
-  "https://www.wired.com/gallery/best-computer-speakers": {
-    "pushed_at": "2026-11-08T18:15:42",
-    "source": "WIRED",
-    "title": "8 Best Computer Speakers (2026) After Testing 30 Pairs"
-  },
   "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens": {
     "pushed_at": "2026-11-15T07:17:26",
     "source": "WIRED",
     "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)"
-  },
-  "https://www.wired.com/gallery/best-wifi-routers": {
-    "pushed_at": "2026-11-08T06:45:47",
-    "source": "WIRED",
-    "title": "Best Wi-Fi Routers (2026): My Honest Picks After Testing 50+"
   },
   "https://www.wired.com/gallery/the-best-space-heaters": {
     "pushed_at": "2026-12-07T09:06:13",
