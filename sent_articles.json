@@ -54,6 +54,11 @@
     "source": "Ars Technica",
     "title": "In reversal, American Cancer Society urges routine prostate cancer screening"
   },
+  "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "Ars Technica",
+    "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms"
+  },
   "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent": {
     "pushed_at": "2026-12-01T03:39:04",
     "source": "Ars Technica",
@@ -223,6 +228,11 @@
     "pushed_at": "2026-11-19T08:02:06",
     "source": "Artificial Intelligence",
     "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "Artificial Intelligence",
+    "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
   },
   "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": {
     "pushed_at": "2026-12-08T11:22:54",
@@ -774,6 +784,11 @@
     "source": "AI",
     "title": "We're rolling out a new model training control for Search Services History."
   },
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "AI",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+  },
   "https://blog.mozilla.org/en/firefox/5-reasons-to-choose-firefox": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "The Mozilla Blog",
@@ -983,6 +998,11 @@
     "pushed_at": "2026-11-12T20:41:55",
     "source": "NVIDIA Blog",
     "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW"
+  },
+  "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources"
   },
   "https://blogs.nvidia.com/blog/geonemo-open-toolkit": {
     "pushed_at": "2026-12-07T09:06:13",
@@ -1564,6 +1584,11 @@
     "source": "ElevenLabs Blog",
     "title": "What is an LLM? A practical guide to language models"
   },
+  "https://elevenlabs.io/blog/what-is-an-sdk": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "ElevenLabs Blog",
+    "title": "What is an SDK? A practical guide to faster development"
+  },
   "https://elevenlabs.io/blog/what-is-graphrag": {
     "pushed_at": "2026-11-26T08:57:20",
     "source": "ElevenLabs Blog",
@@ -2053,6 +2078,11 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "OpenAI News",
     "title": "Netomi unlocks the agentic web for the enterprise"
+  },
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "OpenAI News",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak"
   },
   "https://openai.com/business/customer-stories/pillsbury": {
     "pushed_at": "2026-12-06T08:19:01",
@@ -3699,6 +3729,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
   },
+  "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3818,6 +3853,11 @@
     "pushed_at": "2026-11-23T08:20:37",
     "source": "Vercel News",
     "title": "Catch missing feature flags before they reach production"
+  },
+  "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "Vercel News",
+    "title": "Create custom monitors for Speed Insights and Web Analytics"
   },
   "https://vercel.com/changelog/delete-run-data-workflow-sdk": {
     "pushed_at": "2026-11-28T08:30:28",
@@ -5844,6 +5884,11 @@
     "source": "The Verge",
     "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded"
   },
+  "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "The Verge",
+    "title": "Oof, tech really got expensive this year"
+  },
   "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license": {
     "pushed_at": "2026-12-05T08:32:12",
     "source": "The Verge",
@@ -5913,6 +5958,11 @@
     "pushed_at": "2026-11-28T20:47:46",
     "source": "WIRED",
     "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)"
+  },
+  "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter": {
+    "pushed_at": "2026-12-09T12:05:06",
+    "source": "WIRED",
+    "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter"
   },
   "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026": {
     "pushed_at": "2026-11-29T08:00:27",
