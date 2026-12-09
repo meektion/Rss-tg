@@ -2649,6 +2649,31 @@
     "source": "Simon Willison's Weblog",
     "title": "Quoting Anthropic"
   },
+  "https://simonwillison.net/2026/Dec/8/datasette": {
+    "pushed_at": "2026-12-09T23:14:00",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette 0.65.7"
+  },
+  "https://simonwillison.net/2026/Dec/8/earshot": {
+    "pushed_at": "2026-12-09T23:14:00",
+    "source": "Simon Willison's Weblog",
+    "title": "Earshot: speech to text that stays on your device"
+  },
+  "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": {
+    "pushed_at": "2026-12-09T23:14:00",
+    "source": "Simon Willison's Weblog",
+    "title": "The Datasette JSON API (Datasette Advent Day 8)"
+  },
+  "https://simonwillison.net/2026/Dec/9/datasette": {
+    "pushed_at": "2026-12-09T23:14:00",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette 1.0a48"
+  },
+  "https://simonwillison.net/2026/Dec/9/dbshare-town": {
+    "pushed_at": "2026-12-09T23:14:00",
+    "source": "Simon Willison's Weblog",
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+  },
   "https://simonwillison.net/2026/Nov/10/llm-gemini": {
     "pushed_at": "2026-11-11T15:57:36",
     "source": "Simon Willison's Weblog",
@@ -3419,6 +3444,11 @@
     "source": "少数派",
     "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南"
   },
+  "https://sspai.com/post/120073": {
+    "pushed_at": "2026-12-09T23:13:58",
+    "source": "少数派",
+    "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋"
+  },
   "https://sspai.com/post/120108": {
     "pushed_at": "2026-12-07T21:33:36",
     "source": "少数派",
@@ -3448,6 +3478,21 @@
     "pushed_at": "2026-12-08T20:08:07",
     "source": "少数派",
     "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票"
+  },
+  "https://sspai.com/post/120224": {
+    "pushed_at": "2026-12-09T23:13:58",
+    "source": "少数派",
+    "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事"
+  },
+  "https://sspai.com/post/120244": {
+    "pushed_at": "2026-12-09T23:13:58",
+    "source": "少数派",
+    "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法"
+  },
+  "https://sspai.com/post/120249": {
+    "pushed_at": "2026-12-09T23:13:58",
+    "source": "少数派",
+    "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -4949,6 +4994,31 @@
     "source": "IT之家",
     "title": "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能"
   },
+  "https://www.ithome.com/1/039/575.htm": {
+    "pushed_at": "2026-12-09T23:13:56",
+    "source": "IT之家",
+    "title": "Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%"
+  },
+  "https://www.ithome.com/1/039/576.htm": {
+    "pushed_at": "2026-12-09T23:13:56",
+    "source": "IT之家",
+    "title": "博通 2026 财年全年归母净利润 454.66 亿美元，同比增长 97%"
+  },
+  "https://www.ithome.com/1/039/577.htm": {
+    "pushed_at": "2026-12-09T23:13:56",
+    "source": "IT之家",
+    "title": "一年就“缩水”？三星 Galaxy S27 标准版手机恐重推 128GB 版本"
+  },
+  "https://www.ithome.com/1/039/578.htm": {
+    "pushed_at": "2026-12-09T23:13:56",
+    "source": "IT之家",
+    "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金"
+  },
+  "https://www.ithome.com/1/039/579.htm": {
+    "pushed_at": "2026-12-09T23:13:56",
+    "source": "IT之家",
+    "title": "OpenAI 公布 ChatGPT 单次查询能耗数据：耗电中位数约 0.33 瓦时"
+  },
   "https://www.qbitai.com/2026/11/507843.html": {
     "pushed_at": "2026-11-09T18:30:38",
     "source": "量子位",
@@ -5728,6 +5798,31 @@
     "pushed_at": "2026-12-08T20:08:02",
     "source": "量子位",
     "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜"
+  },
+  "https://www.qbitai.com/2026/12/516163.html": {
+    "pushed_at": "2026-12-09T23:13:54",
+    "source": "量子位",
+    "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕"
+  },
+  "https://www.qbitai.com/2026/12/516185.html": {
+    "pushed_at": "2026-12-09T23:13:54",
+    "source": "量子位",
+    "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体"
+  },
+  "https://www.qbitai.com/2026/12/516191.html": {
+    "pushed_at": "2026-12-09T23:13:54",
+    "source": "量子位",
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027"
+  },
+  "https://www.qbitai.com/2026/12/516214.html": {
+    "pushed_at": "2026-12-09T23:13:54",
+    "source": "量子位",
+    "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒"
+  },
+  "https://www.qbitai.com/2026/12/516225.html": {
+    "pushed_at": "2026-12-09T23:13:54",
+    "source": "量子位",
+    "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia": {
     "pushed_at": "2026-11-09T07:16:51",
