@@ -134,6 +134,11 @@
     "source": "Artificial Intelligence",
     "title": "Accelerating generative AI delivery with reusable assets"
   },
+  "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "Artificial Intelligence",
+    "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
+  },
   "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks": {
     "pushed_at": "2026-11-19T21:14:22",
     "source": "Artificial Intelligence",
@@ -539,6 +544,11 @@
     "source": "Cloudflare Blog",
     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)"
   },
+  "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "Cloudflare Blog",
+    "title": "What we learned from scaling Git to 40 million repos in 3 months"
+  },
   "https://blog.cloudflare.com/search-for-agents": {
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Cloudflare Blog",
@@ -568,6 +578,11 @@
     "pushed_at": "2026-12-08T02:50:09",
     "source": "The GitHub Blog",
     "title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+  },
+  "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "The GitHub Blog",
+    "title": "Creative coding from algoraves to quantum computing"
   },
   "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": {
     "pushed_at": "2026-12-04T01:32:37",
@@ -658,6 +673,11 @@
     "pushed_at": "2026-11-12T07:48:46",
     "source": "AI",
     "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together."
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "AI",
+    "title": "We’re co-designing an AI research assistant for policymakers."
   },
   "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices": {
     "pushed_at": "2026-11-18T21:10:54",
@@ -954,6 +974,11 @@
     "source": "NVIDIA Blog",
     "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material"
   },
+  "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "NVIDIA Blog",
+    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+  },
   "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": {
     "pushed_at": "2026-12-06T21:08:46",
     "source": "NVIDIA Blog",
@@ -1148,6 +1173,11 @@
     "pushed_at": "2026-12-04T21:24:56",
     "source": "Google DeepMind News",
     "title": "Agentic cheminformatics with Google Antigravity"
+  },
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "Google DeepMind News",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
   },
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease": {
     "pushed_at": "2026-11-11T20:04:02",
@@ -1514,6 +1544,11 @@
     "source": "ElevenLabs Blog",
     "title": "The AI retail assistant: from customer question to completed transaction"
   },
+  "https://elevenlabs.io/blog/san-francisco-giants": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "ElevenLabs Blog",
+    "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups"
+  },
   "https://elevenlabs.io/blog/scribe-v3": {
     "pushed_at": "2026-11-10T20:20:31",
     "source": "ElevenLabs Blog",
@@ -1613,6 +1648,11 @@
     "pushed_at": "2026-11-27T09:10:20",
     "source": "Spotify Engineering",
     "title": "Introducing: Spotify Technology. Proven at Spotify, now yours."
+  },
+  "https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "Spotify Engineering",
+    "title": "AI Product Management at Spotify: A View From Three Angles"
   },
   "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt": {
     "pushed_at": "2026-11-27T21:51:49",
@@ -1858,6 +1898,11 @@
     "pushed_at": "2026-11-23T08:20:37",
     "source": "Netflix TechBlog - Medium",
     "title": "Engineering AI Discover"
+  },
+  "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "Netflix TechBlog - Medium",
+    "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System"
   },
   "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -2168,6 +2213,11 @@
     "pushed_at": "2026-11-10T20:20:31",
     "source": "OpenAI News",
     "title": "Helping caregivers use AI in everyday life"
+  },
+  "https://openai.com/index/honoring-human-rights-defenders": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "OpenAI News",
+    "title": "Honoring human rights defenders"
   },
   "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
     "pushed_at": "2026-11-19T21:14:22",
@@ -3704,6 +3754,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
   },
+  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
+  },
   "https://techcrunch.com/podcast/how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave": {
     "pushed_at": "2026-11-11T20:04:02",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3748,6 +3803,11 @@
     "pushed_at": "2026-11-24T10:29:40",
     "source": "Vercel News",
     "title": "Kazunari Hanao joins Vercel as Country Manager, Japan"
+  },
+  "https://vercel.com/blog/the-state-of-production-ai-in-2026": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "Vercel News",
+    "title": "The State of Production AI in 2026"
   },
   "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification": {
     "pushed_at": "2026-11-21T07:46:34",
@@ -5858,6 +5918,11 @@
     "pushed_at": "2026-12-05T21:11:19",
     "source": "The Verge",
     "title": "Yo, one of the most pointless apps ever, is back"
+  },
+  "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info": {
+    "pushed_at": "2026-12-10T14:53:46",
+    "source": "The Verge",
+    "title": "You can now ask Gemini for Home to remember things you might forget"
   },
   "https://www.theverge.com/transportation/1033898/faa-ground-stop-sean-duffy-faa-copper-wire": {
     "pushed_at": "2026-11-14T18:40:45",
