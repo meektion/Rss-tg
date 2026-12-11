@@ -234,6 +234,11 @@
     "source": "Artificial Intelligence",
     "title": "How Duco transforms financial data automation with Amazon Bedrock AgentCore"
   },
+  "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "Artificial Intelligence",
+    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore"
+  },
   "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai": {
     "pushed_at": "2026-11-20T21:17:23",
     "source": "Artificial Intelligence",
@@ -469,6 +474,11 @@
     "source": "Cloudflare Blog",
     "title": "Internet traffic and attacks during the 2026 U.S. midterm elections"
   },
+  "https://blog.cloudflare.com/introducing-cloud-workload-security": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "Cloudflare Blog",
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes"
+  },
   "https://blog.cloudflare.com/java4shell-waf-protection": {
     "pushed_at": "2026-11-18T21:10:54",
     "source": "Cloudflare Blog",
@@ -624,6 +634,11 @@
     "source": "The GitHub Blog",
     "title": "Secure your repository in two minutes with gh secure"
   },
+  "https://blog.github.com/security/update-on-the-may-2026-github-security-incident": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "The GitHub Blog",
+    "title": "Update on the May 2026 GitHub security incident"
+  },
   "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
     "pushed_at": "2026-12-03T15:42:32",
     "source": "The GitHub Blog",
@@ -698,6 +713,11 @@
     "pushed_at": "2026-11-19T08:02:06",
     "source": "AI",
     "title": "The latest AI news we announced in September 2026"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "AI",
+    "title": "New updates to SynthID Detector"
   },
   "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform": {
     "pushed_at": "2026-11-18T07:59:53",
@@ -1134,6 +1154,11 @@
     "source": "Google DeepMind News",
     "title": "Accelerating the search for antimicrobial peptides with Google Antigravity"
   },
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "Google DeepMind News",
+    "title": "Accurate, robust transcription for real-world audio"
+  },
   "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity": {
     "pushed_at": "2026-12-04T21:24:56",
     "source": "Google DeepMind News",
@@ -1509,6 +1534,11 @@
     "source": "ElevenLabs Blog",
     "title": "Scribe v3 Live Medical helps conversational agents get clinical details right"
   },
+  "https://elevenlabs.io/blog/unicredit": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "ElevenLabs Blog",
+    "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target"
+  },
   "https://elevenlabs.io/blog/vector-database": {
     "pushed_at": "2026-11-19T08:02:06",
     "source": "ElevenLabs Blog",
@@ -1669,6 +1699,11 @@
     "source": "Engineering at Meta",
     "title": "Battery Life Engineering for AI Glasses"
   },
+  "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "Engineering at Meta",
+    "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta"
+  },
   "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills": {
     "pushed_at": "2026-11-13T20:23:41",
     "source": "The GitHub Blog",
@@ -1813,6 +1848,11 @@
     "pushed_at": "2026-12-03T16:04:49",
     "source": "Apple Machine Learning Research",
     "title": "TIDE: Every Layer Knows the Token Beneath the Context"
+  },
+  "https://machinelearning.apple.com/research/unified-framework-probability-estimation": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "Apple Machine Learning Research",
+    "title": "A Unified Framework for Probability Estimation of Data-Dependent Events"
   },
   "https://machinelearning.apple.com/research/weighted-state-souping": {
     "pushed_at": "2026-11-13T07:25:17",
@@ -2183,6 +2223,11 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "OpenAI News",
     "title": "OpenAI and Cisco introduce Shirudo"
+  },
+  "https://openai.com/index/investing-in-san-francisco-housing": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "OpenAI News",
+    "title": "Investing in San Francisco"
   },
   "https://openai.com/index/jiostar-vijay-seshadri": {
     "pushed_at": "2026-11-11T20:04:02",
@@ -3654,6 +3699,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
   },
+  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Nvidia’s stock gives back its Huang bump entirely"
+  },
   "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
     "pushed_at": "2026-12-10T14:53:46",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3803,6 +3853,11 @@
     "pushed_at": "2026-11-11T20:04:02",
     "source": "Vercel News",
     "title": "Gemini Decision 1 now available on AI Gateway"
+  },
+  "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel": {
+    "pushed_at": "2026-12-11T06:27:18",
+    "source": "Vercel News",
+    "title": "GitHub SHA-256 repositories are now supported on Vercel"
   },
   "https://vercel.com/changelog/gpt-live-1-1-now-available-on-ai-gateway": {
     "pushed_at": "2026-11-20T07:50:18",
