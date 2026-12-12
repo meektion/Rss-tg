@@ -104,6 +104,11 @@
     "source": "Ars Technica",
     "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch"
   },
+  "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "Ars Technica",
+    "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
+  },
   "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon": {
     "pushed_at": "2026-12-05T21:11:19",
     "source": "Ars Technica",
@@ -148,6 +153,11 @@
     "pushed_at": "2026-11-28T08:30:28",
     "source": "Artificial Intelligence",
     "title": "Amazon Polly launches voice cloning: A unique voice for your brand"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "Artificial Intelligence",
+    "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context"
   },
   "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints": {
     "pushed_at": "2026-11-27T09:10:20",
@@ -493,6 +503,11 @@
     "pushed_at": "2026-12-12T15:08:16",
     "source": "Cloudflare Blog",
     "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz"
+  },
+  "https://blog.cloudflare.com/freedom-on-the-net": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "Cloudflare Blog",
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net"
   },
   "https://blog.cloudflare.com/internet-traffic-2026-us-election": {
     "pushed_at": "2026-11-19T21:14:22",
@@ -1549,6 +1564,11 @@
     "source": "ElevenLabs Blog",
     "title": "McKinsey and ElevenLabs collaborate to take natural AI conversations to enterprise scale"
   },
+  "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "ElevenLabs Blog",
+    "title": "How to migrate a voice agent or speech to text provider"
+  },
   "https://elevenlabs.io/blog/nothing-ear-note": {
     "pushed_at": "2026-12-03T16:04:49",
     "source": "ElevenLabs Blog",
@@ -2298,6 +2318,11 @@
     "pushed_at": "2026-12-05T21:11:19",
     "source": "OpenAI News",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+  },
+  "https://openai.com/index/mazda-openai-automotive-design-astra": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "OpenAI News",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
   },
   "https://openai.com/index/openai-aws-reinvent-2026": {
     "pushed_at": "2026-12-02T11:39:13",
@@ -3774,6 +3799,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
   },
+  "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+  },
   "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": {
     "pushed_at": "2026-12-11T16:33:48",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3928,6 +3958,11 @@
     "pushed_at": "2026-12-11T06:27:18",
     "source": "Vercel News",
     "title": "GitHub SHA-256 repositories are now supported on Vercel"
+  },
+  "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "Vercel News",
+    "title": "GPT-6.3 Astra now available on AI Gateway"
   },
   "https://vercel.com/changelog/gpt-live-1-1-now-available-on-ai-gateway": {
     "pushed_at": "2026-11-20T07:50:18",
@@ -4098,6 +4133,11 @@
     "pushed_at": "2026-11-26T08:57:20",
     "source": "Vercel News",
     "title": "Workflow is 10x faster, again"
+  },
+  "https://wherewelive.bogachev.fr": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "Hacker News: Front Page",
+    "title": "Where We Live, and Where We Don't"
   },
   "https://www.firefox.com/en-US/blog": {
     "pushed_at": "2026-12-02T22:08:38",
@@ -5794,6 +5834,11 @@
     "source": "The Verge",
     "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero"
   },
+  "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "The Verge",
+    "title": "Boys Noize on his tech obsessions and investing in yourself"
+  },
   "https://www.theverge.com/gadgets/1033046/playstation-xbox-gift-card-gta-vi-6-preorder-deal-sale": {
     "pushed_at": "2026-11-13T20:23:41",
     "source": "The Verge",
@@ -6028,5 +6073,10 @@
     "pushed_at": "2026-12-06T21:08:46",
     "source": "WIRED",
     "title": "Tidal Is Building a Safe Haven From AI Music Slop"
+  },
+  "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion": {
+    "pushed_at": "2026-12-12T16:01:47",
+    "source": "WIRED",
+    "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion"
   }
 }
