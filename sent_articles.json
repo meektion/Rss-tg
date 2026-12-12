@@ -2799,6 +2799,11 @@
     "source": "Simon Willison's Weblog",
     "title": "datasette 1.0a48"
   },
+  "https://simonwillison.net/2026/Dec/9/datasette-llama-server": {
+    "pushed_at": "2026-12-12T23:51:12",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-llama-server 0.1a0"
+  },
   "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": {
     "pushed_at": "2026-12-12T01:18:36",
     "source": "Simon Willison's Weblog",
@@ -3499,6 +3504,11 @@
     "source": "少数派",
     "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等"
   },
+  "https://sspai.com/post/120297": {
+    "pushed_at": "2026-12-12T23:51:10",
+    "source": "少数派",
+    "title": "2026 全球主流 AI 大模型实测盘点"
+  },
   "https://sspai.com/post/120372": {
     "pushed_at": "2026-12-12T01:18:34",
     "source": "少数派",
@@ -3528,6 +3538,11 @@
     "pushed_at": "2026-12-11T01:17:46",
     "source": "少数派",
     "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
+  },
+  "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices": {
+    "pushed_at": "2026-12-12T23:51:10",
+    "source": "少数派",
+    "title": "如何看待可穿戴设备给出的健康建议？"
   },
   "https://sspai.com/prime/story/inside-release-notes-261205": {
     "pushed_at": "2026-12-05T16:54:50",
@@ -5019,6 +5034,31 @@
     "source": "IT之家",
     "title": "在与医疗无关的对话中，ChatGPT 识别用户中风前兆并成功预警"
   },
+  "https://www.ithome.com/1/041/068.htm": {
+    "pushed_at": "2026-12-12T23:51:08",
+    "source": "IT之家",
+    "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价"
+  },
+  "https://www.ithome.com/1/041/069.htm": {
+    "pushed_at": "2026-12-12T23:51:08",
+    "source": "IT之家",
+    "title": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机"
+  },
+  "https://www.ithome.com/1/041/070.htm": {
+    "pushed_at": "2026-12-12T23:51:08",
+    "source": "IT之家",
+    "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标"
+  },
+  "https://www.ithome.com/1/041/071.htm": {
+    "pushed_at": "2026-12-12T23:51:08",
+    "source": "IT之家",
+    "title": "CDPR 确认基努 · 里维斯将为《赛博朋克》全新动画《Cyberpunk：Night City Stories》强尼 · 银手配音"
+  },
+  "https://www.ithome.com/1/041/072.htm": {
+    "pushed_at": "2026-12-12T23:51:08",
+    "source": "IT之家",
+    "title": "离谱操作！玩家已在《GTA 6》游戏内手机成功运行《GTA：罪恶都市》"
+  },
   "https://www.qbitai.com/2026/11/509349.html": {
     "pushed_at": "2026-11-12T16:40:39",
     "source": "量子位",
@@ -5774,6 +5814,11 @@
     "source": "量子位",
     "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观"
   },
+  "https://www.qbitai.com/2026/12/516523.html": {
+    "pushed_at": "2026-12-12T23:51:06",
+    "source": "量子位",
+    "title": "刚刚，OpenAI被曝解散了数学团队"
+  },
   "https://www.qbitai.com/2026/12/516549.html": {
     "pushed_at": "2026-12-12T01:18:29",
     "source": "量子位",
@@ -5798,6 +5843,26 @@
     "pushed_at": "2026-12-12T01:18:29",
     "source": "量子位",
     "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的"
+  },
+  "https://www.qbitai.com/2026/12/516677.html": {
+    "pushed_at": "2026-12-12T23:51:06",
+    "source": "量子位",
+    "title": "京东这个Personal Agent，已经进化到替我尽孝了"
+  },
+  "https://www.qbitai.com/2026/12/516705.html": {
+    "pushed_at": "2026-12-12T23:51:06",
+    "source": "量子位",
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”"
+  },
+  "https://www.qbitai.com/2026/12/516713.html": {
+    "pushed_at": "2026-12-12T23:51:06",
+    "source": "量子位",
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027"
+  },
+  "https://www.qbitai.com/2026/12/516721.html": {
+    "pushed_at": "2026-12-12T23:51:06",
+    "source": "量子位",
+    "title": "Qwen-SVG离大谱，连声音都能Coding了"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china": {
     "pushed_at": "2026-11-15T19:17:55",
