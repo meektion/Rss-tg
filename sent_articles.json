@@ -49,6 +49,11 @@
     "source": "Ars Technica",
     "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms"
   },
+  "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "Ars Technica",
+    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report"
+  },
   "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent": {
     "pushed_at": "2026-12-01T03:39:04",
     "source": "Ars Technica",
@@ -228,6 +233,11 @@
     "pushed_at": "2026-12-08T11:22:54",
     "source": "Artificial Intelligence",
     "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "Artificial Intelligence",
+    "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory"
   },
   "https://aws.amazon.com/blogs/machine-learning/how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore": {
     "pushed_at": "2026-11-17T08:36:00",
@@ -454,6 +464,11 @@
     "source": "宝玉的分享",
     "title": "高效电商 AI 智能体解剖指南 | 选自 Anthropic 的 Claude 博客"
   },
+  "https://blog.cloudflare.com/1111-withdrawal-from-belgium": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "Cloudflare Blog",
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium"
+  },
   "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators": {
     "pushed_at": "2026-11-14T07:06:08",
     "source": "Cloudflare Blog",
@@ -663,6 +678,11 @@
     "pushed_at": "2026-11-13T07:25:17",
     "source": "AI",
     "title": "Experience the art and legacy of Dr. Esther Mahlangu"
+  },
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "AI",
+    "title": "Our work with the Farm Bureau to support U.S. farmers"
   },
   "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare": {
     "pushed_at": "2026-11-13T20:23:41",
@@ -1174,6 +1194,11 @@
     "source": "Google DeepMind News",
     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
   },
+  "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "Google DeepMind News",
+    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease"
+  },
   "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types": {
     "pushed_at": "2026-11-22T20:12:32",
     "source": "Google DeepMind News",
@@ -1488,6 +1513,11 @@
     "pushed_at": "2026-11-16T22:47:00",
     "source": "ElevenLabs Blog",
     "title": "Kotoba is joining ElevenLabs"
+  },
+  "https://elevenlabs.io/blog/llm-as-a-judge": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "ElevenLabs Blog",
+    "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale"
   },
   "https://elevenlabs.io/blog/matrixcloud-ai-contact-center": {
     "pushed_at": "2026-12-05T21:11:19",
@@ -1879,6 +1909,11 @@
     "source": "Netflix TechBlog - Medium",
     "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
   },
+  "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "Netflix TechBlog - Medium",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs"
+  },
   "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-11-15T19:17:55",
     "source": "Netflix TechBlog - Medium",
@@ -2204,6 +2239,11 @@
     "source": "OpenAI News",
     "title": "Introducing GPT-6.2 Astra and Sol"
   },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "OpenAI News",
+    "title": "Introducing GPT‑6.3 Astra"
+  },
   "https://openai.com/index/introducing-medchembench": {
     "pushed_at": "2026-11-21T19:59:11",
     "source": "OpenAI News",
@@ -2423,6 +2463,11 @@
     "pushed_at": "2026-11-12T20:41:55",
     "source": "Shopify Engineering",
     "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents"
+  },
+  "https://shopify.engineering/generative-discovery": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "Shopify Engineering",
+    "title": "Shopify’s generative discovery model"
   },
   "https://shopify.engineering/gisting": {
     "pushed_at": "2026-11-26T22:10:39",
@@ -3704,6 +3749,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
   },
+  "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -3918,6 +3968,11 @@
     "pushed_at": "2026-12-06T21:08:46",
     "source": "Vercel News",
     "title": "Tinsel Alpha is now available in stealth for free on AI Gateway"
+  },
+  "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "Vercel News",
+    "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027"
   },
   "https://vercel.com/changelog/vercel-billing-cli-is-now-available": {
     "pushed_at": "2026-11-19T21:14:22",
@@ -5678,6 +5733,11 @@
     "pushed_at": "2026-12-06T21:08:46",
     "source": "The Verge",
     "title": "Apple could build an App Store for AI agents"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+    "pushed_at": "2026-12-12T06:25:12",
+    "source": "The Verge",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now"
   },
   "https://www.theverge.com/column/1032243/peptides-american-manufacturing-maha": {
     "pushed_at": "2026-11-12T20:41:55",
