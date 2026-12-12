@@ -109,6 +109,11 @@
     "source": "Ars Technica",
     "title": "US official: China tested a new kind of space weapon nobody else has"
   },
+  "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "Ars Technica",
+    "title": "For sale: Custom space program, ready to launch"
+  },
   "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders": {
     "pushed_at": "2026-12-08T11:22:54",
     "source": "Ars Technica",
@@ -359,6 +364,11 @@
     "source": "Artificial Intelligence",
     "title": "Tokenomics at scale: Track and cap Amazon Bedrock spend per IAM principal with CUR 2.0 and AWS Budgets"
   },
+  "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "Artificial Intelligence",
+    "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore"
+  },
   "https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock": {
     "pushed_at": "2026-11-25T09:18:04",
     "source": "Artificial Intelligence",
@@ -478,6 +488,11 @@
     "pushed_at": "2026-12-08T23:57:48",
     "source": "Cloudflare Blog",
     "title": "Making sites using Cloudflare easier to find"
+  },
+  "https://blog.cloudflare.com/consent-aware-rum-zaraz": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "Cloudflare Blog",
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz"
   },
   "https://blog.cloudflare.com/internet-traffic-2026-us-election": {
     "pushed_at": "2026-11-19T21:14:22",
@@ -1269,6 +1284,11 @@
     "source": "Google DeepMind News",
     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity"
   },
+  "https://deepmind.google/blog/introducing-alphaproof-code": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "Google DeepMind News",
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth"
+  },
   "https://deepmind.google/blog/introducing-gemini-4-argon": {
     "pushed_at": "2026-11-19T21:14:22",
     "source": "Google DeepMind News",
@@ -1573,6 +1593,11 @@
     "pushed_at": "2026-11-23T08:20:37",
     "source": "ElevenLabs Blog",
     "title": "Scribe v3 Live Medical helps conversational agents get clinical details right"
+  },
+  "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "ElevenLabs Blog",
+    "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP"
   },
   "https://elevenlabs.io/blog/unicredit": {
     "pushed_at": "2026-12-11T06:27:18",
@@ -2103,6 +2128,11 @@
     "pushed_at": "2026-12-08T11:22:54",
     "source": "OpenAI News",
     "title": "Momentic builds software tests that adapt as products change"
+  },
+  "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "OpenAI News",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
   },
   "https://openai.com/business/customer-stories/netomi-2026": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -3749,6 +3779,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
   },
+  "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+  },
   "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": {
     "pushed_at": "2026-12-12T06:25:12",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3943,6 +3978,11 @@
     "pushed_at": "2026-11-16T07:22:42",
     "source": "Vercel News",
     "title": "Qwen4-Max now available on AI Gateway"
+  },
+  "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "Vercel News",
+    "title": "Request Vercel Connect connectors for approval"
   },
   "https://vercel.com/changelog/speed-insights-and-web-analytics-now-support-custom-environments": {
     "pushed_at": "2026-11-12T07:48:46",
@@ -5889,6 +5929,11 @@
     "source": "The Verge",
     "title": "You can now ask Gemini for Home to remember things you might forget"
   },
+  "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "The Verge",
+    "title": "Teenage Engineering’s KO-Amp is almost a knockout"
+  },
   "https://www.theverge.com/transportation/1033898/faa-ground-stop-sean-duffy-faa-copper-wire": {
     "pushed_at": "2026-11-14T18:40:45",
     "source": "The Verge",
@@ -5958,6 +6003,11 @@
     "pushed_at": "2026-11-29T08:00:27",
     "source": "WIRED",
     "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More"
+  },
+  "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security": {
+    "pushed_at": "2026-12-12T15:08:16",
+    "source": "WIRED",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’"
   },
   "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm": {
     "pushed_at": "2026-12-01T03:39:04",
