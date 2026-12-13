@@ -2664,6 +2664,21 @@
     "source": "Simon Willison's Weblog",
     "title": "Unpatched critical vulnerabilities in orjson"
   },
+  "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": {
+    "pushed_at": "2026-12-13T23:36:17",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-auth-atproto 0.1"
+  },
+  "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
+    "pushed_at": "2026-12-13T23:36:17",
+    "source": "Simon Willison's Weblog",
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+    "pushed_at": "2026-12-13T23:36:17",
+    "source": "Simon Willison's Weblog",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+  },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
@@ -3058,6 +3073,11 @@
     "pushed_at": "2026-11-13T16:00:10",
     "source": "少数派",
     "title": "研究生如何用 AI 辅助完成一篇综述：我的科研写作工具与实践经验"
+  },
+  "https://sspai.com/post/118271": {
+    "pushed_at": "2026-12-13T23:36:15",
+    "source": "少数派",
+    "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告"
   },
   "https://sspai.com/post/118276": {
     "pushed_at": "2026-11-14T14:53:06",
@@ -4989,6 +5009,31 @@
     "source": "IT之家",
     "title": "离谱操作！玩家已在《GTA 6》游戏内手机成功运行《GTA：罪恶都市》"
   },
+  "https://www.ithome.com/1/041/274.htm": {
+    "pushed_at": "2026-12-13T23:36:12",
+    "source": "IT之家",
+    "title": "新规实施后开机广告并未消失，央视披露“一键看电视”还有哪些门槛"
+  },
+  "https://www.ithome.com/1/041/275.htm": {
+    "pushed_at": "2026-12-13T23:36:12",
+    "source": "IT之家",
+    "title": "Anthropic 调查：用户担忧丧失独立思考能力"
+  },
+  "https://www.ithome.com/1/041/276.htm": {
+    "pushed_at": "2026-12-13T23:36:12",
+    "source": "IT之家",
+    "title": "美国部分城市执法部门开始启用新型“藤壶车锁”：吸附挡风玻璃上，可阻挡车辆驾驶员视线"
+  },
+  "https://www.ithome.com/1/041/277.htm": {
+    "pushed_at": "2026-12-13T23:36:12",
+    "source": "IT之家",
+    "title": "IT早报 1214：11 月国内手机出货同比降三成；国内多家大模型与华为昇腾达成合作；日本相机对华出货量同比接近腰斩；徐直军称明后年华为终端或遇暂时困难..."
+  },
+  "https://www.ithome.com/1/041/278.htm": {
+    "pushed_at": "2026-12-13T23:36:12",
+    "source": "IT之家",
+    "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐"
+  },
   "https://www.qbitai.com/2026/11/509613.html": {
     "pushed_at": "2026-11-13T21:53:19",
     "source": "量子位",
@@ -5768,6 +5813,31 @@
     "pushed_at": "2026-12-12T23:51:06",
     "source": "量子位",
     "title": "Qwen-SVG离大谱，连声音都能Coding了"
+  },
+  "https://www.qbitai.com/2026/12/516805.html": {
+    "pushed_at": "2026-12-13T23:36:11",
+    "source": "量子位",
+    "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027"
+  },
+  "https://www.qbitai.com/2026/12/516815.html": {
+    "pushed_at": "2026-12-13T23:36:11",
+    "source": "量子位",
+    "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027"
+  },
+  "https://www.qbitai.com/2026/12/516837.html": {
+    "pushed_at": "2026-12-13T23:36:11",
+    "source": "量子位",
+    "title": "OpenAI证明π与e代数独立，只用21页"
+  },
+  "https://www.qbitai.com/2026/12/516849.html": {
+    "pushed_at": "2026-12-13T23:36:11",
+    "source": "量子位",
+    "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027"
+  },
+  "https://www.qbitai.com/2026/12/516918.html": {
+    "pushed_at": "2026-12-13T23:36:11",
+    "source": "量子位",
+    "title": "2026年度AI十大趋势发布｜量子位智库"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china": {
     "pushed_at": "2026-11-15T19:17:55",
