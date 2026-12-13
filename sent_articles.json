@@ -74,6 +74,11 @@
     "source": "Ars Technica",
     "title": "James Webb telescope finds ice older than the star it orbits"
   },
+  "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "Ars Technica",
+    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?"
+  },
   "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science": {
     "pushed_at": "2026-12-01T16:43:58",
     "source": "Ars Technica",
@@ -228,6 +233,11 @@
     "pushed_at": "2026-12-10T03:59:33",
     "source": "Artificial Intelligence",
     "title": "Enable safe agentic payments through your agent with AgentCore payments"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "Artificial Intelligence",
+    "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore"
   },
   "https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league": {
     "pushed_at": "2026-11-29T08:00:27",
@@ -894,6 +904,11 @@
     "source": "The Mozilla Blog",
     "title": "What does the (Fire)fox say?"
   },
+  "https://blog.mozilla.org/en/firefox/set-firefox-default-mobile-browser": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "The Mozilla Blog",
+    "title": "An open letter to every family’s designated IT support"
+  },
   "https://blog.mozilla.org/en/firefox/skip-the-busywork-with-smart-window": {
     "pushed_at": "2026-11-29T08:00:27",
     "source": "The Mozilla Blog",
@@ -973,6 +988,11 @@
     "pushed_at": "2026-11-28T20:47:46",
     "source": "The Official Microsoft Blog",
     "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work"
+  },
+  "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "The Official Microsoft Blog",
+    "title": "From AI ambition to business impact"
   },
   "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms": {
     "pushed_at": "2026-11-13T07:25:17",
@@ -1268,6 +1288,11 @@
     "pushed_at": "2026-11-19T21:14:22",
     "source": "Google DeepMind News",
     "title": "Gemini 4 Argon: Built to solve your hardest problems"
+  },
+  "https://deepmind.google/blog/introducing-gemini-4-hydrogen": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "Google DeepMind News",
+    "title": "Introducing Gemini 4 Hydrogen"
   },
   "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate": {
     "pushed_at": "2026-12-03T15:42:32",
@@ -1573,6 +1598,11 @@
     "pushed_at": "2026-12-12T15:08:16",
     "source": "ElevenLabs Blog",
     "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP"
+  },
+  "https://elevenlabs.io/blog/spring-financial": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "ElevenLabs Blog",
+    "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account"
   },
   "https://elevenlabs.io/blog/unicredit": {
     "pushed_at": "2026-12-11T06:27:18",
@@ -2264,6 +2294,11 @@
     "source": "OpenAI News",
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
   },
+  "https://openai.com/index/millennium-expands-openai-access": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "OpenAI News",
+    "title": "Millennium expands access to OpenAI models and expertise"
+  },
   "https://openai.com/index/openai-aws-reinvent-2026": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "OpenAI News",
@@ -2453,6 +2488,11 @@
     "pushed_at": "2026-11-23T08:20:37",
     "source": "Shopify Engineering",
     "title": "Cross-store product clustering across millions of stores"
+  },
+  "https://shopify.engineering/cyber-chaos-monkey": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "Shopify Engineering",
+    "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents"
   },
   "https://shopify.engineering/generative-discovery": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -3739,6 +3779,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
   },
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+  },
   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor": {
     "pushed_at": "2026-12-13T05:06:33",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3788,6 +3833,11 @@
     "pushed_at": "2026-11-21T07:46:34",
     "source": "Vercel News",
     "title": "Vercel completes ISO/IEC 42001:2023 certification"
+  },
+  "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "Vercel News",
+    "title": "Add Vercel CI as a Deployment Check"
   },
   "https://vercel.com/changelog/agents-can-now-find-vercel-cli-commands-by-describing-the-task": {
     "pushed_at": "2026-11-21T19:59:11",
@@ -5744,6 +5794,11 @@
     "source": "The Verge",
     "title": "Researchers derailed AI cyberattacks with video games"
   },
+  "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "The Verge",
+    "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies"
+  },
   "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review": {
     "pushed_at": "2026-11-29T21:11:43",
     "source": "The Verge",
@@ -5913,6 +5968,11 @@
     "pushed_at": "2026-12-07T09:06:13",
     "source": "WIRED",
     "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
+  },
+  "https://www.wired.com/review/rocco-essential-fridge": {
+    "pushed_at": "2026-12-13T13:56:02",
+    "source": "WIRED",
+    "title": "Rocco Essential Fridge Review: Is the New Model Worth It?"
   },
   "https://www.wired.com/review/yoto-player-mini-4th-gen": {
     "pushed_at": "2026-12-08T11:22:54",
