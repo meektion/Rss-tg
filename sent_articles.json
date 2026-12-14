@@ -1,4 +1,9 @@
 {
+  "https://agentjam.com": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "Hacker News: Front Page",
+    "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+  },
   "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide": {
     "pushed_at": "2026-12-03T16:04:49",
     "source": "Ars Technica",
@@ -73,6 +78,11 @@
     "pushed_at": "2026-12-01T16:43:58",
     "source": "Ars Technica",
     "title": "Is accountability coming for Trump administration's war on science?"
+  },
+  "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "Ars Technica",
+    "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion"
   },
   "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026": {
     "pushed_at": "2026-11-30T09:08:17",
@@ -213,6 +223,11 @@
     "pushed_at": "2026-11-21T19:59:11",
     "source": "Artificial Intelligence",
     "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "Artificial Intelligence",
+    "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime"
   },
   "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments": {
     "pushed_at": "2026-11-25T22:12:28",
@@ -1388,6 +1403,11 @@
     "pushed_at": "2026-12-06T08:19:01",
     "source": "ElevenLabs Blog",
     "title": "The agentic contact center"
+  },
+  "https://elevenlabs.io/blog/ai-csm": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "ElevenLabs Blog",
+    "title": "How our AI customer success manager improved response time by 96%"
   },
   "https://elevenlabs.io/blog/ai-in-fintech": {
     "pushed_at": "2026-12-05T08:32:12",
@@ -3754,6 +3774,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "In 2027, Apple could launch smart glasses and so many iPhones"
   },
+  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "There’s more to the AI viking slop that’s circulating the internet"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -3983,6 +4008,11 @@
     "pushed_at": "2026-12-13T05:06:33",
     "source": "Vercel News",
     "title": "Use your AI Gateway credits in Factory"
+  },
+  "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "Vercel News",
+    "title": "Vercel Agent can now clean up Vercel Flags"
   },
   "https://vercel.com/changelog/vercel-billing-cli-is-now-available": {
     "pushed_at": "2026-11-19T21:14:22",
@@ -5784,6 +5814,11 @@
     "source": "The Verge",
     "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox"
   },
+  "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "The Verge",
+    "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)"
+  },
   "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale": {
     "pushed_at": "2026-12-11T15:53:43",
     "source": "The Verge",
@@ -5938,6 +5973,11 @@
     "pushed_at": "2026-11-29T08:00:27",
     "source": "WIRED",
     "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More"
+  },
+  "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you": {
+    "pushed_at": "2026-12-14T16:18:34",
+    "source": "WIRED",
+    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’"
   },
   "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security": {
     "pushed_at": "2026-12-12T15:08:16",
