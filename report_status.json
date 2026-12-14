@@ -299,6 +299,10 @@
     "evening": {
       "status": "success",
       "updated_at": "2026-12-14T12:12:59+00:00"
+    },
+    "morning": {
+      "status": "success",
+      "updated_at": "2026-12-14T22:57:58+00:00"
     }
   }
 }

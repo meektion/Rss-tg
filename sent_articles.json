@@ -129,6 +129,11 @@
     "source": "Ars Technica",
     "title": "Intel faced a choice: Give Trump 10% or face the consequences"
   },
+  "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "Ars Technica",
+    "title": "AI vultures devour remains of bankrupt companies and feast on employee data"
+  },
   "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts": {
     "pushed_at": "2026-12-06T08:19:01",
     "source": "Ars Technica",
@@ -243,6 +248,11 @@
     "pushed_at": "2026-12-08T11:22:54",
     "source": "Artificial Intelligence",
     "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "Artificial Intelligence",
+    "title": "How CentralSquare builds and tests software with AI-driven development"
   },
   "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -563,6 +573,11 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "Cloudflare Blog",
     "title": "Probing DNS at Cloudflare"
+  },
+  "https://blog.cloudflare.com/programmable-flow-protection-ga": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "Cloudflare Blog",
+    "title": "Programmable Flow Protection is now generally available"
   },
   "https://blog.cloudflare.com/project-quantum-leap": {
     "pushed_at": "2026-12-03T15:42:32",
@@ -969,6 +984,11 @@
     "source": "The Official Microsoft Blog",
     "title": "From AI ambition to business impact"
   },
+  "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "The Official Microsoft Blog",
+    "title": "Scaling AI value without losing control: Lessons from Frontier Firms"
+  },
   "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem": {
     "pushed_at": "2026-11-17T21:34:16",
     "source": "The Official Microsoft Blog",
@@ -1279,6 +1299,11 @@
     "source": "Google DeepMind News",
     "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection"
   },
+  "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "Google DeepMind News",
+    "title": "Opening the datasets behind our AI weather models"
+  },
   "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
     "pushed_at": "2026-12-02T22:08:38",
     "source": "Google DeepMind News",
@@ -1413,6 +1438,11 @@
     "pushed_at": "2026-11-18T21:10:54",
     "source": "ElevenLabs Blog",
     "title": "ElevenAgents for Healthcare: agents patients and medical teams trust in clinical settings"
+  },
+  "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "ElevenLabs Blog",
+    "title": "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka"
   },
   "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain": {
     "pushed_at": "2026-12-04T21:24:56",
@@ -1664,6 +1694,11 @@
     "source": "Engineering at Meta",
     "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale"
   },
+  "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "Engineering at Meta",
+    "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon"
+  },
   "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models": {
     "pushed_at": "2026-11-18T21:10:54",
     "source": "Engineering at Meta",
@@ -1743,6 +1778,11 @@
     "pushed_at": "2026-12-01T16:43:58",
     "source": "The GitHub Blog",
     "title": "Private vulnerability reporting is reshaping open source security on GitHub"
+  },
+  "https://github.com/RoelN/Font-Falsehoods": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "Hacker News: Front Page",
+    "title": "Falsehoods programmers believe about fonts (2018)"
   },
   "https://github.com/physiclaw/PhysiClaw": {
     "pushed_at": "2026-12-14T04:12:59",
@@ -3704,6 +3744,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Google may have paused its work with data labeling startup Mercor"
   },
+  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Claude users’ biggest request is AI safety"
+  },
   "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones": {
     "pushed_at": "2026-12-14T04:12:59",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -4008,6 +4053,11 @@
     "pushed_at": "2026-11-14T18:40:45",
     "source": "Vercel News",
     "title": "Token Pass now includes $150 in tokens for $30/month"
+  },
+  "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "Vercel News",
+    "title": "Vercel Toolbar now supports custom commands"
   },
   "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits": {
     "pushed_at": "2026-12-08T02:50:09",
@@ -5669,6 +5719,11 @@
     "source": "The Verge",
     "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk"
   },
+  "https://www.theverge.com/entertainment/1048609/best-games-2026": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "The Verge",
+    "title": "The best games of 2026"
+  },
   "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero": {
     "pushed_at": "2026-12-07T09:06:13",
     "source": "The Verge",
@@ -5918,6 +5973,11 @@
     "pushed_at": "2026-12-06T21:08:46",
     "source": "WIRED",
     "title": "Tidal Is Building a Safe Haven From AI Music Slop"
+  },
+  "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store": {
+    "pushed_at": "2026-12-14T14:57:58",
+    "source": "WIRED",
+    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store"
   },
   "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion": {
     "pushed_at": "2026-12-12T16:01:47",
