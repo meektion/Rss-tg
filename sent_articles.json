@@ -324,6 +324,11 @@
     "source": "Artificial Intelligence",
     "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm"
   },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "Artificial Intelligence",
+    "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
+  },
   "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls": {
     "pushed_at": "2026-11-24T10:29:40",
     "source": "Artificial Intelligence",
@@ -634,6 +639,11 @@
     "source": "The GitHub Blog",
     "title": "Creative coding from algoraves to quantum computing"
   },
+  "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "The GitHub Blog",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks"
+  },
   "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": {
     "pushed_at": "2026-12-04T01:32:37",
     "source": "The GitHub Blog",
@@ -718,6 +728,11 @@
     "pushed_at": "2026-11-17T08:36:00",
     "source": "AI",
     "title": "Gemini 4 Argon: Built to solve your hardest problems"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "AI",
+    "title": "A more helpful creative agent in Google Flow"
   },
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
     "pushed_at": "2026-12-10T14:53:46",
@@ -928,6 +943,11 @@
     "pushed_at": "2026-12-01T16:43:58",
     "source": "The Mozilla Blog",
     "title": "Why is the CMA asking us to choose the furniture before the house? The UK’s search choice screens need browser choice screens alongside them"
+  },
+  "https://blog.mozilla.org/en/mozilla/leadership/anil-dash-maelle-gavet-thunderbird": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "The Mozilla Blog",
+    "title": "Anil Dash and Maëlle Gavet join the Thunderbird Board of Directors"
   },
   "https://blog.mozilla.org/en/mozilla/over-the-edge-2-100-days-later": {
     "pushed_at": "2026-12-05T21:11:19",
@@ -1294,6 +1314,11 @@
     "source": "Google DeepMind News",
     "title": "Introducing Gemini 4 Neon"
   },
+  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "Google DeepMind News",
+    "title": "Lyria 4: Evolving music generation into co-production"
+  },
   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
     "pushed_at": "2026-12-08T23:57:48",
     "source": "Google DeepMind News",
@@ -1589,6 +1614,11 @@
     "source": "ElevenLabs Blog",
     "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP"
   },
+  "https://elevenlabs.io/blog/session-border-controller": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "ElevenLabs Blog",
+    "title": "Session border controller: How it secures voice networks"
+  },
   "https://elevenlabs.io/blog/spring-financial": {
     "pushed_at": "2026-12-13T13:56:02",
     "source": "ElevenLabs Blog",
@@ -1743,6 +1773,11 @@
     "pushed_at": "2026-12-11T06:27:18",
     "source": "Engineering at Meta",
     "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta"
+  },
+  "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "Engineering at Meta",
+    "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale"
   },
   "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery": {
     "pushed_at": "2026-12-15T10:39:06",
@@ -1928,6 +1963,11 @@
     "pushed_at": "2026-11-15T19:17:55",
     "source": "Netflix TechBlog - Medium",
     "title": "Integrating Netflix’s Foundation Model into Personalization applications"
+  },
+  "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "Netflix TechBlog - Medium",
+    "title": "Isolating, observing and controlling AI agents"
   },
   "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-11-26T22:10:39",
@@ -2318,6 +2358,11 @@
     "pushed_at": "2026-12-02T22:08:38",
     "source": "OpenAI News",
     "title": "The demand for frontier intelligence"
+  },
+  "https://openai.com/index/the-judgement-bubble": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "OpenAI News",
+    "title": "The judgement bubble"
   },
   "https://openai.com/index/the-silent-consensus": {
     "pushed_at": "2026-11-19T08:02:06",
@@ -3789,6 +3834,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out"
   },
+  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "AI agents are running into a busywork problem"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -4073,6 +4123,11 @@
     "pushed_at": "2026-12-02T22:08:38",
     "source": "Vercel News",
     "title": "Vercel MCP can now run AI Gateway models"
+  },
+  "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "Vercel News",
+    "title": "Vercel now supports Git repositories hosted on Entire"
   },
   "https://vercel.com/changelog/vercel-passport-python": {
     "pushed_at": "2026-12-11T15:53:43",
@@ -5803,6 +5858,11 @@
     "pushed_at": "2026-12-11T16:33:48",
     "source": "The Verge",
     "title": "Marvel’s Wolverine for PS5 is half off for the next several hours"
+  },
+  "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale": {
+    "pushed_at": "2026-12-15T19:53:04",
+    "source": "The Verge",
+    "title": "Grand Theft Auto VI on PS5 is discounted for the first time"
   },
   "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
     "pushed_at": "2026-12-08T11:22:54",
