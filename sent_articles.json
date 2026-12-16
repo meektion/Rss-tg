@@ -59,11 +59,6 @@
     "source": "Ars Technica",
     "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent"
   },
-  "https://arstechnica.com/science/2026/11/how-the-worlds-fires-changed-while-humanity-hit-pause": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "Ars Technica",
-    "title": "How the world’s fires changed while humanity hit pause"
-  },
   "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it": {
     "pushed_at": "2026-12-13T13:56:02",
     "source": "Ars Technica",
@@ -98,11 +93,6 @@
     "pushed_at": "2026-11-16T07:22:42",
     "source": "Ars Technica",
     "title": "Vulcan rocket fails during launch, dealing major blow to SpaceX competitors"
-  },
-  "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "Ars Technica",
-    "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch"
   },
   "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing": {
     "pushed_at": "2026-12-12T16:01:47",
@@ -188,11 +178,6 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "Artificial Intelligence",
     "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "Artificial Intelligence",
-    "title": "Architecture patterns for fast session startup on Amazon Bedrock AgentCore runtime"
   },
   "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": {
     "pushed_at": "2026-12-11T15:53:43",
@@ -374,11 +359,6 @@
     "source": "Artificial Intelligence",
     "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
   },
-  "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "Artificial Intelligence",
-    "title": "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures"
-  },
   "https://aws.amazon.com/blogs/machine-learning/optimize-ai-economics-on-amazon-bedrock-with-accentures-sequenced-approach": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Artificial Intelligence",
@@ -429,55 +409,10 @@
     "source": "宝玉的分享",
     "title": "为啥 Codex 还不推出类似 Codex Design 的产品？"
   },
-  "https://baoyu.io/blog/2026-07-06/claudedevs-2074208949205881033": {
-    "pushed_at": "2026-11-15T20:54:07",
-    "source": "宝玉的分享",
-    "title": "从零开始玩转循环 (Getting started with loops)"
-  },
-  "https://baoyu.io/blog/2026-07-12/caveman-token-saving-test": {
-    "pushed_at": "2026-11-15T20:54:07",
-    "source": "宝玉的分享",
-    "title": "“母病速归”式 AI：号称省 65% Token，实测只有 8.5%"
-  },
-  "https://baoyu.io/blog/2026-07-28/agent-judgments": {
-    "pushed_at": "2026-11-15T20:54:07",
-    "source": "宝玉的分享",
-    "title": "关于 Agent 的几个判断"
-  },
-  "https://baoyu.io/blog/2026-08-24/ai-native-dev-workflow": {
-    "pushed_at": "2026-11-15T15:29:17",
-    "source": "宝玉的分享",
-    "title": "我的 AI 原生开发流程：一个真实案例的完整复盘"
-  },
-  "https://baoyu.io/blog/2026-08-28/warp-self-improving-agents": {
-    "pushed_at": "2026-11-15T15:29:17",
-    "source": "宝玉的分享",
-    "title": "Warp 如何让 Agent 自我进化"
-  },
-  "https://baoyu.io/blog/2026-08-31/ai-native-thinking": {
-    "pushed_at": "2026-11-15T15:29:17",
-    "source": "宝玉的分享",
-    "title": "AI 原生思维——像训练大模型一样训练自己"
-  },
   "https://baoyu.io/blog/2026-10-20/notebooklm-video-overview-system-prompt": {
     "pushed_at": "2026-11-20T16:49:48",
     "source": "宝玉的分享",
     "title": "NotebookLM's Video Overview System Prompt: The Full Creation Workflow"
-  },
-  "https://baoyu.io/blog/chatgpt-work-codex-guide": {
-    "pushed_at": "2026-11-15T20:54:07",
-    "source": "宝玉的分享",
-    "title": "一文看懂ChatGPT、Codex、Work 的差别"
-  },
-  "https://baoyu.io/blog/coding-agent-em-shift": {
-    "pushed_at": "2026-11-15T20:54:07",
-    "source": "宝玉的分享",
-    "title": "从 TL 到 EM：我终于不再盯着 AI 写代码了"
-  },
-  "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land": {
-    "pushed_at": "2026-11-15T15:29:17",
-    "source": "宝玉的分享",
-    "title": "我用 GPT 6 Astra 做了一个 3D 版的《桃花源记》（文中含提示词）"
   },
   "https://baoyu.io/translations/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise": {
     "pushed_at": "2026-11-17T17:29:21",
@@ -493,11 +428,6 @@
     "pushed_at": "2026-11-16T18:08:25",
     "source": "宝玉的分享",
     "title": "为什么我不“凭感觉编程”"
-  },
-  "https://baoyu.io/translations/2026-09-02/the-anatomy-of-effective-commerce-agents": {
-    "pushed_at": "2026-11-15T15:29:17",
-    "source": "宝玉的分享",
-    "title": "高效电商 AI 智能体解剖指南 | 选自 Anthropic 的 Claude 博客"
   },
   "https://blog.cloudflare.com/1111-withdrawal-from-belgium": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -1554,11 +1484,6 @@
     "source": "ElevenLabs Blog",
     "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents"
   },
-  "https://elevenlabs.io/blog/mckinsey": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "ElevenLabs Blog",
-    "title": "McKinsey and ElevenLabs collaborate to take natural AI conversations to enterprise scale"
-  },
   "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider": {
     "pushed_at": "2026-12-12T16:01:47",
     "source": "ElevenLabs Blog",
@@ -1573,11 +1498,6 @@
     "pushed_at": "2026-12-03T16:04:49",
     "source": "ElevenLabs Blog",
     "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings"
-  },
-  "https://elevenlabs.io/blog/partner-program": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "ElevenLabs Blog",
-    "title": "ElevenLabs expands partner program to help enterprises adopt AI agents faster"
   },
   "https://elevenlabs.io/blog/pocket-fm": {
     "pushed_at": "2026-12-10T03:59:33",
@@ -1959,11 +1879,6 @@
     "source": "Netflix TechBlog - Medium",
     "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs"
   },
-  "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb?source=rss----2615bd06b42e---4": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "Netflix TechBlog - Medium",
-    "title": "Integrating Netflix’s Foundation Model into Personalization applications"
-  },
   "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-15T19:53:04",
     "source": "Netflix TechBlog - Medium",
@@ -2114,11 +2029,6 @@
     "source": "OpenAI News",
     "title": "Hebbia sees improvements in financial research with GPT-6 Astra"
   },
-  "https://openai.com/business/customer-stories/holidays-extras-codex": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "OpenAI News",
-    "title": "Holiday Extras is rethinking what it can build with Codex"
-  },
   "https://openai.com/business/customer-stories/ifood": {
     "pushed_at": "2026-11-26T08:57:20",
     "source": "OpenAI News",
@@ -2203,11 +2113,6 @@
     "pushed_at": "2026-11-23T08:20:37",
     "source": "OpenAI News",
     "title": "See PR scans in action"
-  },
-  "https://openai.com/index/children-first-declaration": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "OpenAI News",
-    "title": "Supporting research on AI and children’s safety"
   },
   "https://openai.com/index/combatting-adversarial-distillation": {
     "pushed_at": "2026-11-20T21:17:23",
@@ -2719,6 +2624,31 @@
     "source": "Simon Willison's Weblog",
     "title": "sqlite-utils 4.4"
   },
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": {
+    "pushed_at": "2026-12-16T03:34:09",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-agent-sandbox 0.1a0"
+  },
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": {
+    "pushed_at": "2026-12-16T03:34:09",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-agent-sandbox-sprites 0.1a0"
+  },
+  "https://simonwillison.net/2026/Dec/15/datasette-secrets": {
+    "pushed_at": "2026-12-16T03:34:09",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-secrets 0.3a1"
+  },
+  "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": {
+    "pushed_at": "2026-12-16T03:34:09",
+    "source": "Simon Willison's Weblog",
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
+  },
+  "https://simonwillison.net/2026/Dec/15/hn-50906511": {
+    "pushed_at": "2026-12-16T03:34:09",
+    "source": "Simon Willison's Weblog",
+    "title": "Ask HN: How do I stop getting dumber"
+  },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
@@ -2848,16 +2778,6 @@
     "pushed_at": "2026-12-11T01:17:48",
     "source": "Simon Willison's Weblog",
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-  },
-  "https://simonwillison.net/2026/Nov/14/datasette-llm": {
-    "pushed_at": "2026-11-15T15:29:14",
-    "source": "Simon Willison's Weblog",
-    "title": "datasette-llm 0.1a11"
-  },
-  "https://simonwillison.net/2026/Nov/14/datasette-vega": {
-    "pushed_at": "2026-11-15T15:29:14",
-    "source": "Simon Willison's Weblog",
-    "title": "datasette-vega 0.7"
   },
   "https://simonwillison.net/2026/Nov/15/datasette": {
     "pushed_at": "2026-11-16T18:08:23",
@@ -3098,11 +3018,6 @@
     "pushed_at": "2026-12-13T23:36:15",
     "source": "少数派",
     "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告"
-  },
-  "https://sspai.com/post/118392": {
-    "pushed_at": "2026-11-15T15:29:12",
-    "source": "少数派",
-    "title": "Aerial Switcher：给 Mac 的航拍壁纸排个时间表"
   },
   "https://sspai.com/post/118404": {
     "pushed_at": "2026-12-15T04:42:52",
@@ -3504,10 +3419,20 @@
     "source": "少数派",
     "title": "本周看什么 | 最近值得一看的 11 部作品"
   },
+  "https://sspai.com/post/120587": {
+    "pushed_at": "2026-12-16T03:34:07",
+    "source": "少数派",
+    "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性"
+  },
   "https://sspai.com/post/120610": {
     "pushed_at": "2026-12-15T04:42:52",
     "source": "少数派",
     "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感"
+  },
+  "https://sspai.com/post/120643": {
+    "pushed_at": "2026-12-16T03:34:07",
+    "source": "少数派",
+    "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班"
   },
   "https://sspai.com/post/120661": {
     "pushed_at": "2026-12-15T04:42:52",
@@ -3523,6 +3448,21 @@
     "pushed_at": "2026-12-15T04:42:52",
     "source": "少数派",
     "title": "派早报：vivo 发布 vivo S70 系列新机等"
+  },
+  "https://sspai.com/post/120727": {
+    "pushed_at": "2026-12-16T03:34:07",
+    "source": "少数派",
+    "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物"
+  },
+  "https://sspai.com/post/120730": {
+    "pushed_at": "2026-12-16T03:34:07",
+    "source": "少数派",
+    "title": "这个跨年夜，来贵阳和科技一起过节"
+  },
+  "https://sspai.com/post/120800": {
+    "pushed_at": "2026-12-16T03:34:07",
+    "source": "少数派",
+    "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -3563,16 +3503,6 @@
     "pushed_at": "2026-11-23T19:58:19",
     "source": "少数派",
     "title": "怪手机们要回来了吗？"
-  },
-  "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang"
-  },
-  "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "Where was Nvidia’s security team?"
   },
   "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health": {
     "pushed_at": "2026-11-16T07:22:42",
@@ -3939,11 +3869,6 @@
     "source": "Vercel News",
     "title": "Bring your own backend for Vercel Board"
   },
-  "https://vercel.com/changelog/build-cache-size-limit-on-vercel-increased-to-five-gb": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "Vercel News",
-    "title": "Build cache size limit on Vercel increased to 5 GB"
-  },
   "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster": {
     "pushed_at": "2026-12-03T15:42:32",
     "source": "Vercel News",
@@ -4134,11 +4059,6 @@
     "source": "Vercel News",
     "title": "Vercel Passport Python SDK is now available"
   },
-  "https://vercel.com/changelog/vercel-sandbox-starts-up-to-four-times-faster": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "Vercel News",
-    "title": "Vercel Sandbox starts up to 4x faster"
-  },
   "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange": {
     "pushed_at": "2026-12-15T10:39:06",
     "source": "Vercel News",
@@ -4168,56 +4088,6 @@
     "pushed_at": "2026-12-02T22:08:38",
     "source": "The Mozilla Blog",
     "title": "Firefox posts have moved to firefox.com"
-  },
-  "https://www.ithome.com/1/027/450.htm": {
-    "pushed_at": "2026-11-15T20:54:04",
-    "source": "IT之家",
-    "title": "开源盘古模型 openPangu-2.1-Pro 上线华为云，围绕 Agent 开发、AI 编码、推理优化方向能力升级"
-  },
-  "https://www.ithome.com/1/027/451.htm": {
-    "pushed_at": "2026-11-15T20:54:04",
-    "source": "IT之家",
-    "title": "研究警告：地球冰冻圈退化正突破安全环境极限，海平面上升与极端灾害风险加剧"
-  },
-  "https://www.ithome.com/1/027/452.htm": {
-    "pushed_at": "2026-11-15T20:54:04",
-    "source": "IT之家",
-    "title": "RGB 基础上引入第四基色 X，TCL 华星展出三款全球首款 10.95 英寸 OLED 平板屏幕"
-  },
-  "https://www.ithome.com/1/027/453.htm": {
-    "pushed_at": "2026-11-15T15:29:09",
-    "source": "IT之家",
-    "title": "韩国税务师考试头名 AI 作弊曝光后，政府全面调查今年国家资格考试"
-  },
-  "https://www.ithome.com/1/027/454.htm": {
-    "pushed_at": "2026-11-15T15:29:09",
-    "source": "IT之家",
-    "title": "鸿蒙智行尚界 Z7T 星野套装实车图曝光，新增行李架、跨界套件、黑色尾翼等"
-  },
-  "https://www.ithome.com/1/027/456.htm": {
-    "pushed_at": "2026-11-15T15:29:09",
-    "source": "IT之家",
-    "title": "TCL 华星展示蓝色磷光敏化荧光 OLED 成果，覆盖三大产品形态"
-  },
-  "https://www.ithome.com/1/027/457.htm": {
-    "pushed_at": "2026-11-15T15:29:09",
-    "source": "IT之家",
-    "title": "韦布望远镜发现迄今最古老类星体双星，现有黑洞成长理论难以解释"
-  },
-  "https://www.ithome.com/1/027/459.htm": {
-    "pushed_at": "2026-11-15T15:29:09",
-    "source": "IT之家",
-    "title": "《GTA 6》通关时长爆料：主线约 50 小时，白金全成就预计 200 小时"
-  },
-  "https://www.ithome.com/1/027/460.htm": {
-    "pushed_at": "2026-11-15T20:54:04",
-    "source": "IT之家",
-    "title": "微星推出 PRO CORELIQUID R13 360 液冷，399 / 419 元"
-  },
-  "https://www.ithome.com/1/027/461.htm": {
-    "pushed_at": "2026-11-15T20:54:04",
-    "source": "IT之家",
-    "title": "零刻 ME Pro 358H 四盘位 NAS 开售，32GB + 1TB 起价 11499 元"
   },
   "https://www.ithome.com/1/028/004.htm": {
     "pushed_at": "2026-11-16T18:08:19",
@@ -4994,6 +4864,31 @@
     "source": "IT之家",
     "title": "CDPR 揭秘 Lady Gaga 饰演的《巫师 4》反派角色：足智多谋，并非吸血鬼"
   },
+  "https://www.ithome.com/1/042/614.htm": {
+    "pushed_at": "2026-12-16T03:34:05",
+    "source": "IT之家",
+    "title": "微软高管：五年后，我们会嘲笑今天的 AI 提示词"
+  },
+  "https://www.ithome.com/1/042/615.htm": {
+    "pushed_at": "2026-12-16T03:34:05",
+    "source": "IT之家",
+    "title": "英伟达股价 49 个交易日自历史高位腰斩，市值蒸发 2.9 万亿美元"
+  },
+  "https://www.ithome.com/1/042/616.htm": {
+    "pushed_at": "2026-12-16T03:34:05",
+    "source": "IT之家",
+    "title": "百度文心智能体平台宣布 12 月 31 日停运，插件、工作流等将无法使用"
+  },
+  "https://www.ithome.com/1/042/617.htm": {
+    "pushed_at": "2026-12-16T03:34:05",
+    "source": "IT之家",
+    "title": "法拉第未来股东批准按 80 比 1 合股，贾跃亭已增持 116 万股并锁定两年"
+  },
+  "https://www.ithome.com/1/042/619.htm": {
+    "pushed_at": "2026-12-16T03:34:05",
+    "source": "IT之家",
+    "title": "重掌英伟达后第二次出席大型科技展会，曝黄仁勋明年 1 月将现身 CES 2027"
+  },
   "https://www.qbitai.com/2026/11/510486.html": {
     "pushed_at": "2026-11-16T18:08:17",
     "source": "量子位",
@@ -5744,10 +5639,30 @@
     "source": "量子位",
     "title": "2万+大学生涌入CANN开源社区搞开发"
   },
-  "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "The Verge",
-    "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal"
+  "https://www.qbitai.com/2026/12/517350.html": {
+    "pushed_at": "2026-12-16T03:34:03",
+    "source": "量子位",
+    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了"
+  },
+  "https://www.qbitai.com/2026/12/517377.html": {
+    "pushed_at": "2026-12-16T03:34:03",
+    "source": "量子位",
+    "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应"
+  },
+  "https://www.qbitai.com/2026/12/517388.html": {
+    "pushed_at": "2026-12-16T03:34:03",
+    "source": "量子位",
+    "title": "国产超节点，“旗舰”来了！"
+  },
+  "https://www.qbitai.com/2026/12/517395.html": {
+    "pushed_at": "2026-12-16T03:34:03",
+    "source": "量子位",
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车"
+  },
+  "https://www.qbitai.com/2026/12/517454.html": {
+    "pushed_at": "2026-12-16T03:34:03",
+    "source": "量子位",
+    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
@@ -5879,11 +5794,6 @@
     "source": "The Verge",
     "title": "State AGs sue to block federal rule governing sports betting on prediction markets"
   },
-  "https://www.theverge.com/science/1033930/spacex-chopstick-starship-catch": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "The Verge",
-    "title": "Watch SpaceX successfully execute the first ‘chopstick’ catch of Starship"
-  },
   "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube": {
     "pushed_at": "2026-12-08T23:57:48",
     "source": "The Verge",
@@ -5944,11 +5854,6 @@
     "source": "WIRED",
     "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models"
   },
-  "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens": {
-    "pushed_at": "2026-11-15T07:17:26",
-    "source": "WIRED",
-    "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)"
-  },
   "https://www.wired.com/gallery/the-best-space-heaters": {
     "pushed_at": "2026-12-07T09:06:13",
     "source": "WIRED",
@@ -5983,11 +5888,6 @@
     "pushed_at": "2026-11-30T09:08:17",
     "source": "WIRED",
     "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear"
-  },
-  "https://www.wired.com/story/best-paper-planners": {
-    "pushed_at": "2026-11-15T19:17:55",
-    "source": "WIRED",
-    "title": "The 4 Best Planners of 2027: Roterunner, Hobonichi, Cloth & Paper"
   },
   "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026": {
     "pushed_at": "2026-11-28T20:47:46",
