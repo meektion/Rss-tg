@@ -429,10 +429,30 @@
     "source": "宝玉的分享",
     "title": "为啥 Codex 还不推出类似 Codex Design 的产品？"
   },
+  "https://baoyu.io/blog/2026-08-24/ai-native-dev-workflow": {
+    "pushed_at": "2026-12-16T18:44:48",
+    "source": "宝玉的分享",
+    "title": "我的 AI 原生开发流程：一个真实案例的完整复盘"
+  },
+  "https://baoyu.io/blog/2026-08-28/warp-self-improving-agents": {
+    "pushed_at": "2026-12-16T18:44:48",
+    "source": "宝玉的分享",
+    "title": "Warp 如何让 Agent 自我进化"
+  },
+  "https://baoyu.io/blog/2026-08-31/ai-native-thinking": {
+    "pushed_at": "2026-12-16T18:44:48",
+    "source": "宝玉的分享",
+    "title": "AI 原生思维——像训练大模型一样训练自己"
+  },
   "https://baoyu.io/blog/2026-10-20/notebooklm-video-overview-system-prompt": {
     "pushed_at": "2026-11-20T16:49:48",
     "source": "宝玉的分享",
     "title": "NotebookLM's Video Overview System Prompt: The Full Creation Workflow"
+  },
+  "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land": {
+    "pushed_at": "2026-12-16T18:44:48",
+    "source": "宝玉的分享",
+    "title": "我用 GPT 6 Astra 做了一个 3D 版的《桃花源记》（文中含提示词）"
   },
   "https://baoyu.io/translations/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise": {
     "pushed_at": "2026-11-17T17:29:21",
@@ -448,6 +468,11 @@
     "pushed_at": "2026-11-16T18:08:25",
     "source": "宝玉的分享",
     "title": "为什么我不“凭感觉编程”"
+  },
+  "https://baoyu.io/translations/2026-09-02/the-anatomy-of-effective-commerce-agents": {
+    "pushed_at": "2026-12-16T18:44:48",
+    "source": "宝玉的分享",
+    "title": "高效电商 AI 智能体解剖指南 | 选自 Anthropic 的 Claude 博客"
   },
   "https://blog.cloudflare.com/1111-withdrawal-from-belgium": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -2714,6 +2739,11 @@
     "source": "Simon Willison's Weblog",
     "title": "Ask HN: How do I stop getting dumber"
   },
+  "https://simonwillison.net/2026/Dec/16/datasette": {
+    "pushed_at": "2026-12-16T18:44:45",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette 1.0a49"
+  },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
@@ -3083,6 +3113,11 @@
     "pushed_at": "2026-12-13T23:36:15",
     "source": "少数派",
     "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告"
+  },
+  "https://sspai.com/post/118379": {
+    "pushed_at": "2026-12-16T18:44:43",
+    "source": "少数派",
+    "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全"
   },
   "https://sspai.com/post/118404": {
     "pushed_at": "2026-12-15T04:42:52",
@@ -3544,6 +3579,11 @@
     "source": "少数派",
     "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南"
   },
+  "https://sspai.com/post/94969": {
+    "pushed_at": "2026-12-16T18:44:43",
+    "source": "少数派",
+    "title": "在寒冷的冬天，来一碗热乎乎的汤面吧"
+  },
   "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices": {
     "pushed_at": "2026-12-12T23:51:10",
     "source": "少数派",
@@ -3553,6 +3593,11 @@
     "pushed_at": "2026-12-05T16:54:50",
     "source": "少数派",
     "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证"
+  },
+  "https://sspai.com/prime/story/post-quantum-migration-under-the-hood": {
+    "pushed_at": "2026-12-16T18:44:43",
+    "source": "少数派",
+    "title": "有关后量子加密，你值得了解的这些事"
   },
   "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days": {
     "pushed_at": "2026-11-30T20:58:13",
@@ -4974,6 +5019,31 @@
     "source": "IT之家",
     "title": "重掌英伟达后第二次出席大型科技展会，曝黄仁勋明年 1 月将现身 CES 2027"
   },
+  "https://www.ithome.com/1/043/166.htm": {
+    "pushed_at": "2026-12-16T18:44:40",
+    "source": "IT之家",
+    "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能"
+  },
+  "https://www.ithome.com/1/043/167.htm": {
+    "pushed_at": "2026-12-16T18:44:40",
+    "source": "IT之家",
+    "title": "飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口"
+  },
+  "https://www.ithome.com/1/043/180.htm": {
+    "pushed_at": "2026-12-16T18:44:40",
+    "source": "IT之家",
+    "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制"
+  },
+  "https://www.ithome.com/1/043/181.htm": {
+    "pushed_at": "2026-12-16T18:44:40",
+    "source": "IT之家",
+    "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布"
+  },
+  "https://www.ithome.com/1/043/183.htm": {
+    "pushed_at": "2026-12-16T18:44:40",
+    "source": "IT之家",
+    "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入"
+  },
   "https://www.qbitai.com/2026/11/510486.html": {
     "pushed_at": "2026-11-16T18:08:17",
     "source": "量子位",
@@ -5748,6 +5818,31 @@
     "pushed_at": "2026-12-16T03:34:03",
     "source": "量子位",
     "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！"
+  },
+  "https://www.qbitai.com/2026/12/517527.html": {
+    "pushed_at": "2026-12-16T18:44:37",
+    "source": "量子位",
+    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案"
+  },
+  "https://www.qbitai.com/2026/12/517531.html": {
+    "pushed_at": "2026-12-16T18:44:37",
+    "source": "量子位",
+    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1"
+  },
+  "https://www.qbitai.com/2026/12/517538.html": {
+    "pushed_at": "2026-12-16T18:44:37",
+    "source": "量子位",
+    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA"
+  },
+  "https://www.qbitai.com/2026/12/517567.html": {
+    "pushed_at": "2026-12-16T18:44:37",
+    "source": "量子位",
+    "title": "李连杰，已经在用Seedance 2.6了！"
+  },
+  "https://www.qbitai.com/2026/12/517585.html": {
+    "pushed_at": "2026-12-16T18:44:37",
+    "source": "量子位",
+    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
