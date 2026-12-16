@@ -44,6 +44,11 @@
     "source": "Ars Technica",
     "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive"
   },
+  "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "Ars Technica",
+    "title": "FDA approves unproven blood test for multiple cancers; experts wary"
+  },
   "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms": {
     "pushed_at": "2026-12-09T12:05:06",
     "source": "Ars Technica",
@@ -253,6 +258,11 @@
     "pushed_at": "2026-12-14T14:57:58",
     "source": "Artificial Intelligence",
     "title": "How CentralSquare builds and tests software with AI-driven development"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "Artificial Intelligence",
+    "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock"
   },
   "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -658,6 +668,11 @@
     "pushed_at": "2026-11-17T08:36:00",
     "source": "AI",
     "title": "Gemini 4 Argon: Built to solve your hardest problems"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "AI",
+    "title": "How Gemini 4 is helping scientists accelerate their research"
   },
   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": {
     "pushed_at": "2026-12-15T19:53:04",
@@ -1214,6 +1229,11 @@
     "source": "Google DeepMind News",
     "title": "Genie 4 is now available"
   },
+  "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "Google DeepMind News",
+    "title": "How Gemini 4 is helping scientists accelerate their research"
+  },
   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Google DeepMind News",
@@ -1443,6 +1463,11 @@
     "pushed_at": "2026-11-21T19:59:11",
     "source": "ElevenLabs Blog",
     "title": "How Fundación Televisa interviewed more than 1,000 entrepreneurs with voice AI"
+  },
+  "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "ElevenLabs Blog",
+    "title": "How to get started with the ElevenLabs MCP"
   },
   "https://elevenlabs.io/blog/how-many-calls-can-an-ai-voice-agent-handle": {
     "pushed_at": "2026-11-20T07:50:18",
@@ -1869,6 +1894,11 @@
     "source": "Netflix TechBlog - Medium",
     "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System"
   },
+  "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "Netflix TechBlog - Medium",
+    "title": "How Netflix Sees Inside GenAI Requests"
+  },
   "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-01T03:39:04",
     "source": "Netflix TechBlog - Medium",
@@ -2118,6 +2148,11 @@
     "pushed_at": "2026-11-20T21:17:23",
     "source": "OpenAI News",
     "title": "Combatting adversarial distillation"
+  },
+  "https://openai.com/index/dynamic-weird-machine-programming": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "OpenAI News",
+    "title": "Dynamic Weird Machine Programming"
   },
   "https://openai.com/index/expanding-ai-access-california-government": {
     "pushed_at": "2026-12-04T21:24:56",
@@ -3769,6 +3804,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "AI agents are running into a busywork problem"
   },
+  "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -3783,6 +3823,11 @@
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Vercel News",
     "title": "How Cozey turns its operators into software builders on Vercel"
+  },
+  "https://vercel.com/blog/how-we-make-vercel-flags-fast": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "Vercel News",
+    "title": "How we make Vercel Flags fast"
   },
   "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway": {
     "pushed_at": "2026-11-29T21:11:43",
@@ -5843,6 +5888,11 @@
     "pushed_at": "2026-12-12T15:08:16",
     "source": "The Verge",
     "title": "Teenage Engineering’s KO-Amp is almost a knockout"
+  },
+  "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027": {
+    "pushed_at": "2026-12-16T06:23:23",
+    "source": "The Verge",
+    "title": "Sky blue is the future of LG’s RGB LED TVs"
   },
   "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
     "pushed_at": "2026-12-04T01:32:37",
