@@ -59,6 +59,11 @@
     "source": "Ars Technica",
     "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report"
   },
+  "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "Ars Technica",
+    "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge"
+  },
   "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent": {
     "pushed_at": "2026-12-01T03:39:04",
     "source": "Ars Technica",
@@ -353,6 +358,11 @@
     "pushed_at": "2026-12-04T21:24:56",
     "source": "Artificial Intelligence",
     "title": "Monitor AWS Quick and Kiro usage and adoption across your organization"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "Artificial Intelligence",
+    "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer"
   },
   "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -698,6 +708,11 @@
     "pushed_at": "2026-11-17T21:34:16",
     "source": "AI",
     "title": "Put Gemini to work for you"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "AI",
+    "title": "How scientists really use AI, according to new data"
   },
   "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson": {
     "pushed_at": "2026-11-20T07:50:18",
@@ -1209,6 +1224,11 @@
     "source": "Google DeepMind News",
     "title": "Gemini 4 Carbon: Our next frontier model"
   },
+  "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "Google DeepMind News",
+    "title": "Gemini Decision 2: A frontier decision model"
+  },
   "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips": {
     "pushed_at": "2026-12-06T21:08:46",
     "source": "Google DeepMind News",
@@ -1639,6 +1659,11 @@
     "source": "ElevenLabs Blog",
     "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas"
   },
+  "https://elevenlabs.io/blog/xqc-elevenlabs-mcp": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "ElevenLabs Blog",
+    "title": "How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games"
+  },
   "https://elevenlabs.io/blog/yahoo": {
     "pushed_at": "2026-11-25T09:18:04",
     "source": "ElevenLabs Blog",
@@ -2048,6 +2073,11 @@
     "pushed_at": "2026-11-26T22:10:39",
     "source": "OpenAI News",
     "title": "Clay helps sales teams win with Codex and ChatGPT"
+  },
+  "https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "OpenAI News",
+    "title": "How Deutsche Telekom turns conversation into connection"
   },
   "https://openai.com/business/customer-stories/godaddy": {
     "pushed_at": "2026-12-08T02:50:09",
@@ -3804,6 +3834,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "AI agents are running into a busywork problem"
   },
+  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+  },
   "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp": {
     "pushed_at": "2026-12-16T06:23:23",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3928,6 +3963,11 @@
     "pushed_at": "2026-12-09T12:05:06",
     "source": "Vercel News",
     "title": "Create custom monitors for Speed Insights and Web Analytics"
+  },
+  "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "Vercel News",
+    "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass"
   },
   "https://vercel.com/changelog/delete-run-data-workflow-sdk": {
     "pushed_at": "2026-11-28T08:30:28",
@@ -5729,6 +5769,11 @@
     "source": "The Verge",
     "title": "Researchers derailed AI cyberattacks with video games"
   },
+  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "The Verge",
+    "title": "Gemini’s computer use is now free on Mac"
+  },
   "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": {
     "pushed_at": "2026-12-13T13:56:02",
     "source": "The Verge",
@@ -5973,6 +6018,11 @@
     "pushed_at": "2026-12-01T16:43:58",
     "source": "WIRED",
     "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI"
+  },
+  "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets": {
+    "pushed_at": "2026-12-16T11:57:13",
+    "source": "WIRED",
+    "title": "Meta’s Big Data Center Push Is Off to a Rocky Start"
   },
   "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026": {
     "pushed_at": "2026-12-13T05:06:33",
