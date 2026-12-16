@@ -34,6 +34,11 @@
     "source": "Ars Technica",
     "title": "Discord is ditching Electron for a new Rust-based client"
   },
+  "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "Ars Technica",
+    "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content"
+  },
   "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "Ars Technica",
@@ -188,6 +193,11 @@
     "pushed_at": "2026-11-24T00:38:39",
     "source": "Artificial Intelligence",
     "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "Artificial Intelligence",
+    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs"
   },
   "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs": {
     "pushed_at": "2026-12-11T15:53:43",
@@ -569,6 +579,11 @@
     "source": "Cloudflare Blog",
     "title": "Quad9’s withdrawal from France: A canary in the coal mine"
   },
+  "https://blog.cloudflare.com/radar-2026-year-in-review": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "Cloudflare Blog",
+    "title": "A year in milliseconds: 2026 Radar Year in Review"
+  },
   "https://blog.cloudflare.com/ruby2shell-waf-protection": {
     "pushed_at": "2026-11-20T21:17:23",
     "source": "Cloudflare Blog",
@@ -623,6 +638,11 @@
     "pushed_at": "2026-12-04T01:32:37",
     "source": "The GitHub Blog",
     "title": "How to choose the next safe step in application modernization"
+  },
+  "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "The GitHub Blog",
+    "title": "How to use evals to make GitHub Copilot more effective"
   },
   "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
     "pushed_at": "2026-12-02T11:39:13",
@@ -698,6 +718,11 @@
     "pushed_at": "2026-12-12T06:25:12",
     "source": "AI",
     "title": "Our work with the Farm Bureau to support U.S. farmers"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "AI",
+    "title": "Advancing frontier cyber defense with Gemini Titanium"
   },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon": {
     "pushed_at": "2026-11-17T08:36:00",
@@ -923,6 +948,11 @@
     "pushed_at": "2026-11-27T21:51:49",
     "source": "The Mozilla Blog",
     "title": "Why there are still no non-WebKit browsers on iOS"
+  },
+  "https://blog.mozilla.org/en/mozilla/internet-policy/post-quantum-transition-policy-agenda": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "The Mozilla Blog",
+    "title": "Building collective resilience: A policy agenda for the post-quantum transition"
   },
   "https://blog.mozilla.org/en/mozilla/internet-policy/uk-cma-browser-choice-screens": {
     "pushed_at": "2026-12-01T16:43:58",
@@ -1309,6 +1339,11 @@
     "source": "Google DeepMind News",
     "title": "Introducing Gemini 4 Neon"
   },
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "Google DeepMind News",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
   "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
     "pushed_at": "2026-12-15T19:53:04",
     "source": "Google DeepMind News",
@@ -1473,6 +1508,11 @@
     "pushed_at": "2026-11-18T21:10:54",
     "source": "ElevenLabs Blog",
     "title": "ElevenAgents for Healthcare: agents patients and medical teams trust in clinical settings"
+  },
+  "https://elevenlabs.io/blog/elevenapi-wrapped": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "ElevenLabs Blog",
+    "title": "Introducing ElevenAPI Wrapped"
   },
   "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": {
     "pushed_at": "2026-12-14T14:57:58",
@@ -2093,6 +2133,11 @@
     "pushed_at": "2026-11-28T08:30:28",
     "source": "Ollama",
     "title": "Subagents and web search in Claude Code"
+  },
+  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "OpenAI News",
+    "title": "How Brex is testing Daybreak to speed up security reviews"
   },
   "https://openai.com/business/customer-stories/clay-plugins-openai": {
     "pushed_at": "2026-11-26T22:10:39",
@@ -3889,6 +3934,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp"
   },
+  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -3943,6 +3993,11 @@
     "pushed_at": "2026-12-13T13:56:02",
     "source": "Vercel News",
     "title": "Add Vercel CI as a Deployment Check"
+  },
+  "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "Vercel News",
+    "title": "Agent Plugins 1.1 brings portable hooks to agents"
   },
   "https://vercel.com/changelog/agents-can-now-find-vercel-cli-commands-by-describing-the-task": {
     "pushed_at": "2026-11-21T19:59:11",
@@ -5963,6 +6018,11 @@
     "pushed_at": "2026-12-15T19:53:04",
     "source": "The Verge",
     "title": "Grand Theft Auto VI on PS5 is discounted for the first time"
+  },
+  "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale": {
+    "pushed_at": "2026-12-16T21:34:26",
+    "source": "The Verge",
+    "title": "This compact 45W power bank with two built-in cables is down to $30"
   },
   "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
     "pushed_at": "2026-12-08T11:22:54",
