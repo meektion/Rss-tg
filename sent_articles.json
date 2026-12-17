@@ -419,6 +419,21 @@
     "source": "宝玉的分享",
     "title": "Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？"
   },
+  "https://baoyu.io/blog/2026-07-06/claudedevs-2074208949205881033": {
+    "pushed_at": "2026-12-17T14:57:02",
+    "source": "宝玉的分享",
+    "title": "从零开始玩转循环 (Getting started with loops)"
+  },
+  "https://baoyu.io/blog/2026-07-12/caveman-token-saving-test": {
+    "pushed_at": "2026-12-17T14:57:02",
+    "source": "宝玉的分享",
+    "title": "“母病速归”式 AI：号称省 65% Token，实测只有 8.5%"
+  },
+  "https://baoyu.io/blog/2026-07-28/agent-judgments": {
+    "pushed_at": "2026-12-17T14:57:02",
+    "source": "宝玉的分享",
+    "title": "关于 Agent 的几个判断"
+  },
   "https://baoyu.io/blog/2026-08-24/ai-native-dev-workflow": {
     "pushed_at": "2026-12-16T18:44:48",
     "source": "宝玉的分享",
@@ -438,6 +453,16 @@
     "pushed_at": "2026-11-20T16:49:48",
     "source": "宝玉的分享",
     "title": "NotebookLM's Video Overview System Prompt: The Full Creation Workflow"
+  },
+  "https://baoyu.io/blog/chatgpt-work-codex-guide": {
+    "pushed_at": "2026-12-17T14:57:02",
+    "source": "宝玉的分享",
+    "title": "一文看懂ChatGPT、Codex、Work 的差别"
+  },
+  "https://baoyu.io/blog/coding-agent-em-shift": {
+    "pushed_at": "2026-12-17T14:57:02",
+    "source": "宝玉的分享",
+    "title": "从 TL 到 EM：我终于不再盯着 AI 写代码了"
   },
   "https://baoyu.io/blog/gpt-6-astra-peach-blossom-land": {
     "pushed_at": "2026-12-16T18:44:48",
@@ -2739,6 +2764,21 @@
     "source": "Simon Willison's Weblog",
     "title": "datasette 1.0a49"
   },
+  "https://simonwillison.net/2026/Dec/16/datasette-enrichments": {
+    "pushed_at": "2026-12-17T14:57:00",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-enrichments 0.7a0"
+  },
+  "https://simonwillison.net/2026/Dec/16/sighting-420517649": {
+    "pushed_at": "2026-12-17T14:57:00",
+    "source": "Simon Willison's Weblog",
+    "title": "California Brown Pelican"
+  },
+  "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": {
+    "pushed_at": "2026-12-17T14:57:00",
+    "source": "Simon Willison's Weblog",
+    "title": "xkcd 3338: Internet Friends"
+  },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
@@ -3404,6 +3444,11 @@
     "source": "少数派",
     "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋"
   },
+  "https://sspai.com/post/120090": {
+    "pushed_at": "2026-12-17T14:56:58",
+    "source": "少数派",
+    "title": "淘宝开店两年多，我开始用 AI 打理自己的生意"
+  },
   "https://sspai.com/post/120108": {
     "pushed_at": "2026-12-07T21:33:36",
     "source": "少数派",
@@ -3469,6 +3514,11 @@
     "source": "少数派",
     "title": "本周看什么 | 最近值得一看的 11 部作品"
   },
+  "https://sspai.com/post/120537": {
+    "pushed_at": "2026-12-17T14:56:58",
+    "source": "少数派",
+    "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账"
+  },
   "https://sspai.com/post/120587": {
     "pushed_at": "2026-12-16T03:34:07",
     "source": "少数派",
@@ -3514,6 +3564,16 @@
     "source": "少数派",
     "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等"
   },
+  "https://sspai.com/post/120850": {
+    "pushed_at": "2026-12-17T14:56:58",
+    "source": "少数派",
+    "title": "趁着年底，我们把几款复古周边做成了盲盒"
+  },
+  "https://sspai.com/post/120876": {
+    "pushed_at": "2026-12-17T14:56:58",
+    "source": "少数派",
+    "title": "派早报：Google 发布决策模型 Gemini Decision 2 等"
+  },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
     "source": "少数派",
@@ -3533,6 +3593,11 @@
     "pushed_at": "2026-12-16T18:44:43",
     "source": "少数派",
     "title": "在寒冷的冬天，来一碗热乎乎的汤面吧"
+  },
+  "https://sspai.com/post/99910": {
+    "pushed_at": "2026-12-17T14:56:58",
+    "source": "少数派",
+    "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧"
   },
   "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices": {
     "pushed_at": "2026-12-12T23:51:10",
@@ -4974,6 +5039,31 @@
     "source": "IT之家",
     "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入"
   },
+  "https://www.ithome.com/1/043/747.htm": {
+    "pushed_at": "2026-12-17T14:56:55",
+    "source": "IT之家",
+    "title": "Galaxy S26 系列国行版推送 One UI 9.0，三星宣布更多机型将陆续获得更新"
+  },
+  "https://www.ithome.com/1/043/750.htm": {
+    "pushed_at": "2026-12-17T14:56:55",
+    "source": "IT之家",
+    "title": "Epic 喜加一：心理恐怖游戏《亡灵信使》免费领取"
+  },
+  "https://www.ithome.com/1/043/754.htm": {
+    "pushed_at": "2026-12-17T14:56:55",
+    "source": "IT之家",
+    "title": "小米米家旅行箱 Pro 全渠道开售：静音轮组、航空级材质拉杆，首发价 799 元起"
+  },
+  "https://www.ithome.com/1/043/766.htm": {
+    "pushed_at": "2026-12-17T14:56:55",
+    "source": "IT之家",
+    "title": "微软已确定 Microsoft 365 服务功能已完全恢复，原因调查中"
+  },
+  "https://www.ithome.com/1/043/767.htm": {
+    "pushed_at": "2026-12-17T14:56:55",
+    "source": "IT之家",
+    "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息"
+  },
   "https://www.qbitai.com/2026/11/510592.html": {
     "pushed_at": "2026-11-17T17:28:53",
     "source": "量子位",
@@ -5723,6 +5813,21 @@
     "pushed_at": "2026-12-16T03:34:03",
     "source": "量子位",
     "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！"
+  },
+  "https://www.qbitai.com/2026/12/517503.html": {
+    "pushed_at": "2026-12-17T14:56:53",
+    "source": "量子位",
+    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027"
+  },
+  "https://www.qbitai.com/2026/12/517511.html": {
+    "pushed_at": "2026-12-17T14:56:53",
+    "source": "量子位",
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发"
+  },
+  "https://www.qbitai.com/2026/12/517519.html": {
+    "pushed_at": "2026-12-17T14:56:53",
+    "source": "量子位",
+    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星"
   },
   "https://www.qbitai.com/2026/12/517527.html": {
     "pushed_at": "2026-12-16T18:44:37",
