@@ -429,6 +429,21 @@
     "source": "宝玉的分享",
     "title": "Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？"
   },
+  "https://baoyu.io/blog/2026-05-20/jxnlco-2057153744630890620": {
+    "pushed_at": "2026-12-17T20:24:08",
+    "source": "宝玉的分享",
+    "title": "来自 Codex 官方团队的分享：如何把 Codex 用到极致"
+  },
+  "https://baoyu.io/blog/2026-05-23/bookwormengr-status-2057909493250539891": {
+    "pushed_at": "2026-12-17T20:24:08",
+    "source": "宝玉的分享",
+    "title": "DeepSeek 的 10 万亿美元大战略"
+  },
+  "https://baoyu.io/blog/2026-06-13/codex-design-model-gap": {
+    "pushed_at": "2026-12-17T20:24:08",
+    "source": "宝玉的分享",
+    "title": "为啥 Codex 还不推出类似 Codex Design 的产品？"
+  },
   "https://baoyu.io/blog/2026-07-06/claudedevs-2074208949205881033": {
     "pushed_at": "2026-12-17T14:57:02",
     "source": "宝玉的分享",
@@ -483,6 +498,16 @@
     "pushed_at": "2026-11-17T17:29:21",
     "source": "宝玉的分享",
     "title": "为什么资深开发者讲不清自己的专业能力"
+  },
+  "https://baoyu.io/translations/2026-05-16/the-founders-playbook-building-an-ai-native-startup": {
+    "pushed_at": "2026-12-17T20:24:08",
+    "source": "宝玉的分享",
+    "title": "创始人手册：打造 AI 原生初创公司"
+  },
+  "https://baoyu.io/translations/2026-05-17/i-dont-vibe-code": {
+    "pushed_at": "2026-12-17T20:24:08",
+    "source": "宝玉的分享",
+    "title": "为什么我不“凭感觉编程”"
   },
   "https://baoyu.io/translations/2026-09-02/the-anatomy-of-effective-commerce-agents": {
     "pushed_at": "2026-12-16T18:44:48",
@@ -5109,6 +5134,31 @@
     "source": "IT之家",
     "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息"
   },
+  "https://www.ithome.com/1/043/782.htm": {
+    "pushed_at": "2026-12-17T20:24:06",
+    "source": "IT之家",
+    "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线"
+  },
+  "https://www.ithome.com/1/043/783.htm": {
+    "pushed_at": "2026-12-17T20:24:06",
+    "source": "IT之家",
+    "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线"
+  },
+  "https://www.ithome.com/1/043/784.htm": {
+    "pushed_at": "2026-12-17T20:24:06",
+    "source": "IT之家",
+    "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押"
+  },
+  "https://www.ithome.com/1/043/786.htm": {
+    "pushed_at": "2026-12-17T20:24:06",
+    "source": "IT之家",
+    "title": "PHP 8.6.1 等五大版本同步更新：修复多个高危漏洞"
+  },
+  "https://www.ithome.com/1/043/787.htm": {
+    "pushed_at": "2026-12-17T20:24:06",
+    "source": "IT之家",
+    "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁"
+  },
   "https://www.qbitai.com/2026/11/510592.html": {
     "pushed_at": "2026-11-17T17:28:53",
     "source": "量子位",
@@ -5898,6 +5948,31 @@
     "pushed_at": "2026-12-16T18:44:37",
     "source": "量子位",
     "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打"
+  },
+  "https://www.qbitai.com/2026/12/517780.html": {
+    "pushed_at": "2026-12-17T20:24:05",
+    "source": "量子位",
+    "title": "AIROB消费级四足机器人Brio首次公开亮相"
+  },
+  "https://www.qbitai.com/2026/12/517786.html": {
+    "pushed_at": "2026-12-17T20:24:05",
+    "source": "量子位",
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径"
+  },
+  "https://www.qbitai.com/2026/12/517805.html": {
+    "pushed_at": "2026-12-17T20:24:05",
+    "source": "量子位",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片"
+  },
+  "https://www.qbitai.com/2026/12/517821.html": {
+    "pushed_at": "2026-12-17T20:24:05",
+    "source": "量子位",
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理"
+  },
+  "https://www.qbitai.com/2026/12/517829.html": {
+    "pushed_at": "2026-12-17T20:24:05",
+    "source": "量子位",
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
