@@ -39,6 +39,11 @@
     "source": "Ars Technica",
     "title": "Discord is ditching Electron for a new Rust-based client"
   },
+  "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "Ars Technica",
+    "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3"
+  },
   "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content": {
     "pushed_at": "2026-12-16T21:34:26",
     "source": "Ars Technica",
@@ -289,6 +294,11 @@
     "source": "Artificial Intelligence",
     "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore"
   },
+  "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "Artificial Intelligence",
+    "title": "How operations teams use AWS Quick to achieve operational excellence"
+  },
   "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": {
     "pushed_at": "2026-12-17T06:42:35",
     "source": "Artificial Intelligence",
@@ -493,6 +503,11 @@
     "pushed_at": "2026-12-12T15:08:16",
     "source": "Cloudflare Blog",
     "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz"
+  },
+  "https://blog.cloudflare.com/crawler-waste-freshness": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "Cloudflare Blog",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter."
   },
   "https://blog.cloudflare.com/freedom-on-the-net": {
     "pushed_at": "2026-12-12T16:01:47",
@@ -838,6 +853,11 @@
     "pushed_at": "2026-12-08T02:50:09",
     "source": "AI",
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive"
+  },
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "AI",
+    "title": "Introducing EmbeddingGemma for Biomedicine"
   },
   "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks": {
     "pushed_at": "2026-11-26T22:10:39",
@@ -1498,6 +1518,11 @@
     "pushed_at": "2026-12-15T10:39:06",
     "source": "ElevenLabs Blog",
     "title": "The world's first dubbing model that can sing"
+  },
+  "https://elevenlabs.io/blog/eleven-lipsync": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "ElevenLabs Blog",
+    "title": "Introducing Eleven Lipsync, our first lip sync model"
   },
   "https://elevenlabs.io/blog/elevenagents-for-healthcare": {
     "pushed_at": "2026-11-18T21:10:54",
@@ -2254,6 +2279,11 @@
     "source": "OpenAI News",
     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
   },
+  "https://openai.com/index/global-post-election-report": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "OpenAI News",
+    "title": "Global post-election report"
+  },
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
     "pushed_at": "2026-11-24T22:56:48",
     "source": "OpenAI News",
@@ -2488,6 +2518,11 @@
     "pushed_at": "2026-11-20T21:17:23",
     "source": "Blog on Qwen",
     "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models"
+  },
+  "https://qwenlm.github.io/blog/qwen3guard": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "Blog on Qwen",
+    "title": "Qwen3Guard: Real-time Safety for Your Token Stream"
   },
   "https://qwenlm.github.io/blog/qwq-32b": {
     "pushed_at": "2026-11-23T08:20:37",
@@ -3909,6 +3944,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "State AGs say they don’t need new laws to rein in frontier AI"
   },
+  "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -3948,6 +3988,11 @@
     "pushed_at": "2026-11-24T10:29:40",
     "source": "Vercel News",
     "title": "Kazunari Hanao joins Vercel as Country Manager, Japan"
+  },
+  "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "Vercel News",
+    "title": "Mark Mildenberger joins Vercel as Chief Legal Officer"
   },
   "https://vercel.com/blog/the-state-of-production-ai-in-2026": {
     "pushed_at": "2026-12-10T14:53:46",
@@ -5878,6 +5923,11 @@
     "pushed_at": "2026-12-16T11:57:13",
     "source": "The Verge",
     "title": "Gemini’s computer use is now free on Mac"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
+    "pushed_at": "2026-12-17T18:14:43",
+    "source": "The Verge",
+    "title": "You can use Claude to dictate text in other apps and websites now"
   },
   "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": {
     "pushed_at": "2026-12-13T13:56:02",
