@@ -2849,6 +2849,11 @@
     "source": "Simon Willison's Weblog",
     "title": "xkcd 3338: Internet Friends"
   },
+  "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": {
+    "pushed_at": "2026-12-18T20:24:17",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-enrichments-re2 0.2a0"
+  },
   "https://simonwillison.net/2026/Dec/17/datasette-paper": {
     "pushed_at": "2026-12-18T14:47:48",
     "source": "Simon Willison's Weblog",
@@ -2858,6 +2863,11 @@
     "pushed_at": "2026-12-18T14:47:48",
     "source": "Simon Willison's Weblog",
     "title": "UK mountains in the Grand Canyon"
+  },
+  "https://simonwillison.net/2026/Dec/17/re2-pyodide": {
+    "pushed_at": "2026-12-18T20:24:17",
+    "source": "Simon Willison's Weblog",
+    "title": "re2-pyodide v1.1.20261208"
   },
   "https://simonwillison.net/2026/Dec/18/gilad-edelman": {
     "pushed_at": "2026-12-18T14:47:48",
@@ -5194,6 +5204,31 @@
     "source": "IT之家",
     "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实"
   },
+  "https://www.ithome.com/1/044/340.htm": {
+    "pushed_at": "2026-12-18T20:24:15",
+    "source": "IT之家",
+    "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度"
+  },
+  "https://www.ithome.com/1/044/341.htm": {
+    "pushed_at": "2026-12-18T20:24:15",
+    "source": "IT之家",
+    "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练"
+  },
+  "https://www.ithome.com/1/044/343.htm": {
+    "pushed_at": "2026-12-18T20:24:15",
+    "source": "IT之家",
+    "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%"
+  },
+  "https://www.ithome.com/1/044/344.htm": {
+    "pushed_at": "2026-12-18T20:24:15",
+    "source": "IT之家",
+    "title": "Epic 喜加一：《速速上菜！》游戏免费领取"
+  },
+  "https://www.ithome.com/1/044/345.htm": {
+    "pushed_at": "2026-12-18T20:24:15",
+    "source": "IT之家",
+    "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍"
+  },
   "https://www.qbitai.com/2026/11/510811.html": {
     "pushed_at": "2026-11-18T17:02:23",
     "source": "量子位",
@@ -6008,6 +6043,31 @@
     "pushed_at": "2026-12-17T20:24:05",
     "source": "量子位",
     "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API"
+  },
+  "https://www.qbitai.com/2026/12/517864.html": {
+    "pushed_at": "2026-12-18T20:24:13",
+    "source": "量子位",
+    "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权"
+  },
+  "https://www.qbitai.com/2026/12/517873.html": {
+    "pushed_at": "2026-12-18T20:24:13",
+    "source": "量子位",
+    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞"
+  },
+  "https://www.qbitai.com/2026/12/517876.html": {
+    "pushed_at": "2026-12-18T20:24:13",
+    "source": "量子位",
+    "title": "对话陈安妮：搞破产了都要做仿生Agent"
+  },
+  "https://www.qbitai.com/2026/12/517972.html": {
+    "pushed_at": "2026-12-18T20:24:13",
+    "source": "量子位",
+    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创"
+  },
+  "https://www.qbitai.com/2026/12/517984.html": {
+    "pushed_at": "2026-12-18T20:24:13",
+    "source": "量子位",
+    "title": "创造奇迹！腾势Z量产电车纽北圈速第一"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
