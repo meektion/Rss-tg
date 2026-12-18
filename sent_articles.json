@@ -4,6 +4,11 @@
     "source": "Hacker News: Front Page",
     "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
   },
+  "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "Ars Technica",
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs"
+  },
   "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war": {
     "pushed_at": "2026-12-17T06:42:35",
     "source": "Ars Technica",
@@ -168,6 +173,11 @@
     "pushed_at": "2026-12-13T05:06:33",
     "source": "Artificial Intelligence",
     "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "Artificial Intelligence",
+    "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2"
   },
   "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay": {
     "pushed_at": "2026-12-10T14:53:46",
@@ -524,6 +534,11 @@
     "source": "Cloudflare Blog",
     "title": "Making sites using Cloudflare easier to find"
   },
+  "https://blog.cloudflare.com/bgp-during-rpki-outage": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "Cloudflare Blog",
+    "title": "Observing BGP during an RPKI outage"
+  },
   "https://blog.cloudflare.com/consent-aware-rum-zaraz": {
     "pushed_at": "2026-12-12T15:08:16",
     "source": "Cloudflare Blog",
@@ -729,6 +744,11 @@
     "source": "The GitHub Blog",
     "title": "12 years of the GitHub Security Bug Bounty program"
   },
+  "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "The GitHub Blog",
+    "title": "Adding custom CodeQL queries to Code Scanning"
+  },
   "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
     "pushed_at": "2026-12-02T22:08:38",
     "source": "The GitHub Blog",
@@ -788,6 +808,11 @@
     "pushed_at": "2026-12-05T08:32:12",
     "source": "AI",
     "title": "3 Gemini holiday trends — and prompts to try"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "AI",
+    "title": "What artists taught us about creative tools in 2026"
   },
   "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": {
     "pushed_at": "2026-12-17T06:42:35",
@@ -1063,6 +1088,11 @@
     "pushed_at": "2026-12-14T14:57:58",
     "source": "The Official Microsoft Blog",
     "title": "Scaling AI value without losing control: Lessons from Frontier Firms"
+  },
+  "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "The Official Microsoft Blog",
+    "title": "Ignite 2026: Building the frontier ecosystem"
   },
   "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait": {
     "pushed_at": "2026-12-08T23:57:48",
@@ -1349,6 +1379,11 @@
     "source": "Google DeepMind News",
     "title": "Introducing Gemini 4 Neon"
   },
+  "https://deepmind.google/blog/introducing-gemini-helium": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "Google DeepMind News",
+    "title": "Introducing Gemini Helium"
+  },
   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
     "pushed_at": "2026-12-16T21:34:26",
     "source": "Google DeepMind News",
@@ -1618,6 +1653,11 @@
     "pushed_at": "2026-12-14T04:12:59",
     "source": "ElevenLabs Blog",
     "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents"
+  },
+  "https://elevenlabs.io/blog/myconnecting-mycoach-ia": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "ElevenLabs Blog",
+    "title": "Practice a new language out loud before the client call"
   },
   "https://elevenlabs.io/blog/nothing-ear-note": {
     "pushed_at": "2026-12-03T16:04:49",
@@ -1958,6 +1998,11 @@
     "pushed_at": "2026-12-08T02:50:09",
     "source": "Apple Machine Learning Research",
     "title": "Rubrics as Privileged Information for Open-Ended Generation"
+  },
+  "https://machinelearning.apple.com/research/scaling-laws-speech-models": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "Apple Machine Learning Research",
+    "title": "Scaling Laws for Speech-Only Language Models"
   },
   "https://machinelearning.apple.com/research/split-scale-latent-3d": {
     "pushed_at": "2026-11-18T07:59:53",
@@ -2304,6 +2349,11 @@
     "source": "OpenAI News",
     "title": "How OpenAI’s Performance Factory keeps ChatGPT fast"
   },
+  "https://openai.com/index/how-we-built-intelligent-ui": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "OpenAI News",
+    "title": "How we built Intelligent UI in ChatGPT"
+  },
   "https://openai.com/index/how-we-measure-alignment": {
     "pushed_at": "2026-12-04T01:32:37",
     "source": "OpenAI News",
@@ -2438,6 +2488,11 @@
     "pushed_at": "2026-11-21T19:59:11",
     "source": "Blog on Qwen",
     "title": "QVQ-Max: Think with Evidence"
+  },
+  "https://qwenlm.github.io/blog/qwen-image-edit": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "Blog on Qwen",
+    "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency"
   },
   "https://qwenlm.github.io/blog/qwen-mt": {
     "pushed_at": "2026-11-18T21:10:54",
@@ -3949,6 +4004,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
   },
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "OpenAI adds live video chat to ChatGPT"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -4158,6 +4218,11 @@
     "pushed_at": "2026-12-08T11:22:54",
     "source": "Vercel News",
     "title": "Stream a Vercel Sandbox desktop to your browser or chat client"
+  },
+  "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "Vercel News",
+    "title": "Timelines and audit logs for Vercel Alerts"
   },
   "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway": {
     "pushed_at": "2026-12-06T21:08:46",
@@ -6078,6 +6143,11 @@
     "pushed_at": "2026-12-16T21:34:26",
     "source": "The Verge",
     "title": "This compact 45W power bank with two built-in cables is down to $30"
+  },
+  "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale": {
+    "pushed_at": "2026-12-18T17:59:52",
+    "source": "The Verge",
+    "title": "Amazon’s latest streaming sticks are over 50 percent off right now"
   },
   "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
     "pushed_at": "2026-12-08T11:22:54",
