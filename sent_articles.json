@@ -414,6 +414,21 @@
     "source": "Artificial Intelligence",
     "title": "Use Kimi Code CLI with models on Amazon Bedrock"
   },
+  "https://baoyu.io/blog/2026-05-11/skill-next-codex": {
+    "pushed_at": "2026-12-18T14:47:50",
+    "source": "宝玉的分享",
+    "title": "Codex 的野心，MCP 和 Skill 的下一步"
+  },
+  "https://baoyu.io/blog/2026-05-12/running-an-ai-native-engineering-org": {
+    "pushed_at": "2026-12-18T14:47:50",
+    "source": "宝玉的分享",
+    "title": "AI 时代到底该怎么管一个工程团队"
+  },
+  "https://baoyu.io/blog/2026-05-15/forward-deployed-engineer": {
+    "pushed_at": "2026-12-18T14:47:50",
+    "source": "宝玉的分享",
+    "title": "Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？"
+  },
   "https://baoyu.io/blog/2026-05-20/jxnlco-2057153744630890620": {
     "pushed_at": "2026-12-17T20:24:08",
     "source": "宝玉的分享",
@@ -478,6 +493,11 @@
     "pushed_at": "2026-12-16T18:44:48",
     "source": "宝玉的分享",
     "title": "我用 GPT 6 Astra 做了一个 3D 版的《桃花源记》（文中含提示词）"
+  },
+  "https://baoyu.io/translations/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise": {
+    "pushed_at": "2026-12-18T14:47:50",
+    "source": "宝玉的分享",
+    "title": "为什么资深开发者讲不清自己的专业能力"
   },
   "https://baoyu.io/translations/2026-05-16/the-founders-playbook-building-an-ai-native-startup": {
     "pushed_at": "2026-12-17T20:24:08",
@@ -2774,6 +2794,31 @@
     "source": "Simon Willison's Weblog",
     "title": "xkcd 3338: Internet Friends"
   },
+  "https://simonwillison.net/2026/Dec/17/datasette-paper": {
+    "pushed_at": "2026-12-18T14:47:48",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
+  },
+  "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": {
+    "pushed_at": "2026-12-18T14:47:48",
+    "source": "Simon Willison's Weblog",
+    "title": "UK mountains in the Grand Canyon"
+  },
+  "https://simonwillison.net/2026/Dec/18/gilad-edelman": {
+    "pushed_at": "2026-12-18T14:47:48",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Gilad Edelman"
+  },
+  "https://simonwillison.net/2026/Dec/18/hang-xu": {
+    "pushed_at": "2026-12-18T14:47:48",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Hang Xu"
+  },
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
+    "pushed_at": "2026-12-18T14:47:48",
+    "source": "Simon Willison's Weblog",
+    "title": "llm-openai-via-codex 0.1a1"
+  },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
@@ -3319,6 +3364,11 @@
     "source": "少数派",
     "title": "派早报：Anthropic 否认 Claude 故意破坏行为"
   },
+  "https://sspai.com/post/119798": {
+    "pushed_at": "2026-12-18T14:47:46",
+    "source": "少数派",
+    "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey"
+  },
   "https://sspai.com/post/119811": {
     "pushed_at": "2026-11-30T20:58:13",
     "source": "少数派",
@@ -3534,6 +3584,21 @@
     "source": "少数派",
     "title": "派早报：Google 发布决策模型 Gemini Decision 2 等"
   },
+  "https://sspai.com/post/120946": {
+    "pushed_at": "2026-12-18T14:47:46",
+    "source": "少数派",
+    "title": "11月音乐精选：听这6张专辑，开启新的缘分"
+  },
+  "https://sspai.com/post/120954": {
+    "pushed_at": "2026-12-18T14:47:46",
+    "source": "少数派",
+    "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等"
+  },
+  "https://sspai.com/post/120995": {
+    "pushed_at": "2026-12-18T14:47:46",
+    "source": "少数派",
+    "title": "本周看什么 | 最近值得一看的 9 部作品"
+  },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
     "source": "少数派",
@@ -3568,6 +3633,11 @@
     "pushed_at": "2026-12-05T16:54:50",
     "source": "少数派",
     "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证"
+  },
+  "https://sspai.com/prime/story/inside-release-notes-261218": {
+    "pushed_at": "2026-12-18T14:47:46",
+    "source": "少数派",
+    "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设"
   },
   "https://sspai.com/prime/story/post-quantum-migration-under-the-hood": {
     "pushed_at": "2026-12-16T18:44:43",
@@ -5034,6 +5104,31 @@
     "source": "IT之家",
     "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁"
   },
+  "https://www.ithome.com/1/044/321.htm": {
+    "pushed_at": "2026-12-18T14:47:43",
+    "source": "IT之家",
+    "title": "张雪：明年欧洲多个赛车强国的优秀车队，都选择张雪机车作为赛车"
+  },
+  "https://www.ithome.com/1/044/322.htm": {
+    "pushed_at": "2026-12-18T14:47:43",
+    "source": "IT之家",
+    "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布"
+  },
+  "https://www.ithome.com/1/044/327.htm": {
+    "pushed_at": "2026-12-18T14:47:43",
+    "source": "IT之家",
+    "title": "Linux Mint 27 “Adrien”正式发布：提供三种桌面版本，将支持更新至 2031 年"
+  },
+  "https://www.ithome.com/1/044/328.htm": {
+    "pushed_at": "2026-12-18T14:47:43",
+    "source": "IT之家",
+    "title": "中核三门核电 3 号机组开始首次装料，规划建设 6 台百万千瓦级核电机组"
+  },
+  "https://www.ithome.com/1/044/330.htm": {
+    "pushed_at": "2026-12-18T14:47:43",
+    "source": "IT之家",
+    "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实"
+  },
   "https://www.qbitai.com/2026/11/510811.html": {
     "pushed_at": "2026-11-18T17:02:23",
     "source": "量子位",
@@ -5798,6 +5893,31 @@
     "pushed_at": "2026-12-16T18:44:37",
     "source": "量子位",
     "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打"
+  },
+  "https://www.qbitai.com/2026/12/517675.html": {
+    "pushed_at": "2026-12-18T14:47:41",
+    "source": "量子位",
+    "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流"
+  },
+  "https://www.qbitai.com/2026/12/517687.html": {
+    "pushed_at": "2026-12-18T14:47:41",
+    "source": "量子位",
+    "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力"
+  },
+  "https://www.qbitai.com/2026/12/517693.html": {
+    "pushed_at": "2026-12-18T14:47:41",
+    "source": "量子位",
+    "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！"
+  },
+  "https://www.qbitai.com/2026/12/517698.html": {
+    "pushed_at": "2026-12-18T14:47:41",
+    "source": "量子位",
+    "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？"
+  },
+  "https://www.qbitai.com/2026/12/517765.html": {
+    "pushed_at": "2026-12-18T14:47:41",
+    "source": "量子位",
+    "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人"
   },
   "https://www.qbitai.com/2026/12/517780.html": {
     "pushed_at": "2026-12-17T20:24:05",
