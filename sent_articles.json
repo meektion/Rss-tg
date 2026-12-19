@@ -94,6 +94,11 @@
     "source": "Ars Technica",
     "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent"
   },
+  "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "Ars Technica",
+    "title": "Chemists turn carbon dioxide from the air into recyclable plastic"
+  },
   "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it": {
     "pushed_at": "2026-12-13T13:56:02",
     "source": "Ars Technica",
@@ -344,6 +349,11 @@
     "source": "Artificial Intelligence",
     "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod"
   },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "Artificial Intelligence",
+    "title": "Introducing GLM 5.4 on Amazon Bedrock"
+  },
   "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm": {
     "pushed_at": "2026-11-22T20:12:32",
     "source": "Artificial Intelligence",
@@ -359,20 +369,10 @@
     "source": "Artificial Intelligence",
     "title": "Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls"
   },
-  "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "Artificial Intelligence",
-    "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard"
-  },
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": {
     "pushed_at": "2026-12-08T02:50:09",
     "source": "Artificial Intelligence",
     "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "Artificial Intelligence",
-    "title": "Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference"
   },
   "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick": {
     "pushed_at": "2026-11-22T07:33:18",
@@ -563,11 +563,6 @@
     "pushed_at": "2026-12-11T06:27:18",
     "source": "Cloudflare Blog",
     "title": "Introducing Cloud Workload Security: A policy check before cloud changes"
-  },
-  "https://blog.cloudflare.com/java4shell-waf-protection": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "Cloudflare Blog",
-    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)"
   },
   "https://blog.cloudflare.com/new-security-audit-skill": {
     "pushed_at": "2026-12-10T03:59:33",
@@ -799,15 +794,15 @@
     "source": "AI",
     "title": "We’re co-designing an AI research assistant for policymakers."
   },
-  "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "AI",
-    "title": "The Gemini app is now available on lower-memory Android devices."
-  },
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026": {
     "pushed_at": "2026-12-05T08:32:12",
     "source": "AI",
     "title": "3 Gemini holiday trends — and prompts to try"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "AI",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
   },
   "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": {
     "pushed_at": "2026-12-18T17:59:52",
@@ -853,11 +848,6 @@
     "pushed_at": "2026-12-11T15:53:43",
     "source": "AI",
     "title": "Playground is expanding to more countries and languages around the world."
-  },
-  "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "AI",
-    "title": "Introducing Playground: Create and play custom games"
   },
   "https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize": {
     "pushed_at": "2026-11-20T21:17:23",
@@ -1044,16 +1034,6 @@
     "source": "The Mozilla Blog",
     "title": "Accelerating our post-quantum transition"
   },
-  "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "The Official Microsoft Blog",
-    "title": "Microsoft 365 and LinkedIn leadership update"
-  },
-  "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "The Official Microsoft Blog",
-    "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments"
-  },
   "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider": {
     "pushed_at": "2026-11-19T21:14:22",
     "source": "The Official Microsoft Blog",
@@ -1199,11 +1179,6 @@
     "source": "NVIDIA Blog",
     "title": "What Should Companies Invest in When AI Models Keep Getting Better?"
   },
-  "https://blogs.nvidia.com/blog/lambda-photonics": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "NVIDIA Blog",
-    "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics"
-  },
   "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs": {
     "pushed_at": "2026-11-19T21:14:22",
     "source": "NVIDIA Blog",
@@ -1233,11 +1208,6 @@
     "pushed_at": "2026-12-08T02:50:09",
     "source": "NVIDIA Blog",
     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say"
-  },
-  "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "NVIDIA Blog",
-    "title": "NVIDIA RTX Spark Compact Desktops Out Now"
   },
   "https://blogs.nvidia.com/blog/rubin-hpc": {
     "pushed_at": "2026-11-22T20:12:32",
@@ -1304,11 +1274,6 @@
     "source": "Google DeepMind News",
     "title": "Finding faster quantum algorithms with agents and formal verification"
   },
-  "https://deepmind.google/blog/gemini-4-argon-for-robotics": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "Google DeepMind News",
-    "title": "Gemini 4 Argon for Robotics"
-  },
   "https://deepmind.google/blog/gemini-4-carbon-is-now-available": {
     "pushed_at": "2026-12-11T16:33:48",
     "source": "Google DeepMind News",
@@ -1338,11 +1303,6 @@
     "pushed_at": "2026-11-27T21:51:49",
     "source": "Google DeepMind News",
     "title": "Genie 4: A new generation of world simulation"
-  },
-  "https://deepmind.google/blog/genie-4-is-now-available": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "Google DeepMind News",
-    "title": "Genie 4 is now available"
   },
   "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
     "pushed_at": "2026-12-16T06:23:23",
@@ -1554,6 +1514,11 @@
     "source": "ElevenLabs Blog",
     "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic"
   },
+  "https://elevenlabs.io/blog/dubbing-translation": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "ElevenLabs Blog",
+    "title": "How a dub knows how long each line has to be"
+  },
   "https://elevenlabs.io/blog/eleven-dubbing-v2-5": {
     "pushed_at": "2026-12-15T10:39:06",
     "source": "ElevenLabs Blog",
@@ -1563,11 +1528,6 @@
     "pushed_at": "2026-12-17T18:14:43",
     "source": "ElevenLabs Blog",
     "title": "Introducing Eleven Lipsync, our first lip sync model"
-  },
-  "https://elevenlabs.io/blog/elevenagents-for-healthcare": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "ElevenLabs Blog",
-    "title": "ElevenAgents for Healthcare: agents patients and medical teams trust in clinical settings"
   },
   "https://elevenlabs.io/blog/elevenapi-wrapped": {
     "pushed_at": "2026-12-16T21:34:26",
@@ -1673,11 +1633,6 @@
     "pushed_at": "2026-12-11T15:53:43",
     "source": "ElevenLabs Blog",
     "title": "Accelerating protection against post-quantum attacks"
-  },
-  "https://elevenlabs.io/blog/retail-ai-assistant-webinar-recap": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "ElevenLabs Blog",
-    "title": "The AI retail assistant: from customer question to completed transaction"
   },
   "https://elevenlabs.io/blog/san-francisco-giants": {
     "pushed_at": "2026-12-10T14:53:46",
@@ -1819,11 +1774,6 @@
     "source": "Engineering at Meta",
     "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon"
   },
-  "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "Engineering at Meta",
-    "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models"
-  },
   "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem": {
     "pushed_at": "2026-11-19T08:02:06",
     "source": "Engineering at Meta",
@@ -1883,11 +1833,6 @@
     "pushed_at": "2026-12-01T03:39:04",
     "source": "The GitHub Blog",
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
-  },
-  "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "The GitHub Blog",
-    "title": "Building the Agent Host Protocol for sessions that continue across devices"
   },
   "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai": {
     "pushed_at": "2026-11-25T22:12:28",
@@ -1949,6 +1894,11 @@
     "source": "Apple Machine Learning Research",
     "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining"
   },
+  "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "Apple Machine Learning Research",
+    "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation"
+  },
   "https://machinelearning.apple.com/research/fastframes-video-generation": {
     "pushed_at": "2026-12-04T01:32:37",
     "source": "Apple Machine Learning Research",
@@ -2003,11 +1953,6 @@
     "pushed_at": "2026-12-18T17:59:52",
     "source": "Apple Machine Learning Research",
     "title": "Scaling Laws for Speech-Only Language Models"
-  },
-  "https://machinelearning.apple.com/research/split-scale-latent-3d": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "Apple Machine Learning Research",
-    "title": "Split-and-Scale Latent 3D Representations"
   },
   "https://machinelearning.apple.com/research/tide-token-embedding": {
     "pushed_at": "2026-12-03T16:04:49",
@@ -2359,15 +2304,10 @@
     "source": "OpenAI News",
     "title": "How we measure alignment"
   },
-  "https://openai.com/index/inside-the-codex-sandbox": {
-    "pushed_at": "2026-11-18T21:10:54",
+  "https://openai.com/index/human-oversight-of-ai-research": {
+    "pushed_at": "2026-12-19T05:47:52",
     "source": "OpenAI News",
-    "title": "Inside the Codex sandbox"
-  },
-  "https://openai.com/index/introducing-chatgpt-for-sales": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "OpenAI News",
-    "title": "Introducing ChatGPT for Sales"
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
   },
   "https://openai.com/index/introducing-gpt-6-3-astra": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -2479,25 +2419,20 @@
     "source": "Blog on Qwen",
     "title": "Global-batch load balance almost free lunch to improve your MoE LLM training"
   },
-  "https://qwenlm.github.io/blog/gspo": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "Blog on Qwen",
-    "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models"
-  },
   "https://qwenlm.github.io/blog/qvq-max-preview": {
     "pushed_at": "2026-11-21T19:59:11",
     "source": "Blog on Qwen",
     "title": "QVQ-Max: Think with Evidence"
   },
+  "https://qwenlm.github.io/blog/qwen-image": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "Blog on Qwen",
+    "title": "Qwen-Image: Crafting with Native Text Rendering"
+  },
   "https://qwenlm.github.io/blog/qwen-image-edit": {
     "pushed_at": "2026-12-18T17:59:52",
     "source": "Blog on Qwen",
     "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency"
-  },
-  "https://qwenlm.github.io/blog/qwen-mt": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "Blog on Qwen",
-    "title": "Qwen-MT: Where Speed Meets Smart Translation"
   },
   "https://qwenlm.github.io/blog/qwen-tts": {
     "pushed_at": "2026-11-19T21:14:22",
@@ -3014,21 +2949,6 @@
     "source": "Simon Willison's Weblog",
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
   },
-  "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
-    "pushed_at": "2026-11-18T17:02:31",
-    "source": "Simon Willison's Weblog",
-    "title": "External sandboxes for coding agents"
-  },
-  "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol": {
-    "pushed_at": "2026-11-18T17:02:31",
-    "source": "Simon Willison's Weblog",
-    "title": "GPT‑6.2 Astra and GPT‑6.2 Sol"
-  },
-  "https://simonwillison.net/2026/Nov/18/daniel-stenberg": {
-    "pushed_at": "2026-11-18T17:02:31",
-    "source": "Simon Willison's Weblog",
-    "title": "Quoting Daniel Stenberg"
-  },
   "https://simonwillison.net/2026/Nov/18/datasette-arrows": {
     "pushed_at": "2026-11-19T17:11:39",
     "source": "Simon Willison's Weblog",
@@ -3038,11 +2958,6 @@
     "pushed_at": "2026-11-19T17:11:39",
     "source": "Simon Willison's Weblog",
     "title": "llm-gemini 0.38"
-  },
-  "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser": {
-    "pushed_at": "2026-11-18T17:02:31",
-    "source": "Simon Willison's Weblog",
-    "title": "The PSF end-of-year fundraiser"
   },
   "https://simonwillison.net/2026/Nov/19/postgresql-19": {
     "pushed_at": "2026-11-20T16:49:46",
@@ -3229,11 +3144,6 @@
     "source": "少数派",
     "title": "新手问号 | 用智能插座为旧款 Apple 设备设置「充电上限」"
   },
-  "https://sspai.com/post/118732": {
-    "pushed_at": "2026-11-18T17:02:29",
-    "source": "少数派",
-    "title": "App+1｜NodLink：AirPods 变鼠标，动动脑就能操作电脑"
-  },
   "https://sspai.com/post/118791": {
     "pushed_at": "2026-11-25T18:32:06",
     "source": "少数派",
@@ -3243,16 +3153,6 @@
     "pushed_at": "2026-11-20T16:49:44",
     "source": "少数派",
     "title": "浮屏：截图即可「上岛」，还能帮你记录生活"
-  },
-  "https://sspai.com/post/118975": {
-    "pushed_at": "2026-11-18T17:02:29",
-    "source": "少数派",
-    "title": "兼顾随身阅读与自主开发的 4.7 英寸墨水屏设备：小纸 Pico 现货上架少数派"
-  },
-  "https://sspai.com/post/118985": {
-    "pushed_at": "2026-11-18T17:02:29",
-    "source": "少数派",
-    "title": "10 月音乐精选：音乐丰收季，必听这 7 张新专辑"
   },
   "https://sspai.com/post/119006": {
     "pushed_at": "2026-12-02T05:12:05",
@@ -3288,16 +3188,6 @@
     "pushed_at": "2026-11-19T17:11:37",
     "source": "少数派",
     "title": "给 Apple 的 2026 年打分，请你一起参与"
-  },
-  "https://sspai.com/post/119193": {
-    "pushed_at": "2026-11-18T17:02:29",
-    "source": "少数派",
-    "title": "跟着老板自驾去海南是种什么体验？明日公园 vlog 回顾"
-  },
-  "https://sspai.com/post/119210": {
-    "pushed_at": "2026-11-18T17:02:29",
-    "source": "少数派",
-    "title": "派早报：国区 App Store 将 AIGC 合规设为上架必填、OpenAI 发布 GPT-6.2 Astra 等"
   },
   "https://sspai.com/post/119239": {
     "pushed_at": "2026-11-19T17:11:37",
@@ -4014,6 +3904,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
   },
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+  },
   "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt": {
     "pushed_at": "2026-12-18T17:59:52",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -4184,6 +4079,11 @@
     "source": "Vercel News",
     "title": "HappyWan and HappyWan Prime now available on AI Gateway"
   },
+  "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "Vercel News",
+    "title": "Holiday bundle: $10 for Pro and Token Pass"
+  },
   "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Vercel News",
@@ -4198,11 +4098,6 @@
     "pushed_at": "2026-12-03T16:04:49",
     "source": "Vercel News",
     "title": "MiniMax M4 now available on AI Gateway"
-  },
-  "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31": {
-    "pushed_at": "2026-11-18T21:10:54",
-    "source": "Vercel News",
-    "title": "Parallel web search is free on AI Gateway and eve through January 31"
   },
   "https://vercel.com/changelog/priority-projects-now-in-public-beta": {
     "pushed_at": "2026-11-22T07:33:18",
@@ -4258,11 +4153,6 @@
     "pushed_at": "2026-11-19T21:14:22",
     "source": "Vercel News",
     "title": "Vercel Billing CLI is now available"
-  },
-  "https://vercel.com/changelog/vercel-blob-now-supports-ttls-for-automatic-deletion": {
-    "pushed_at": "2026-11-18T07:59:53",
-    "source": "Vercel News",
-    "title": "Vercel Blob now supports TTLs for automatic deletion"
   },
   "https://vercel.com/changelog/vercel-board-now-supports-mcp-events": {
     "pushed_at": "2026-12-10T03:59:33",
@@ -4353,31 +4243,6 @@
     "pushed_at": "2026-12-02T22:08:38",
     "source": "The Mozilla Blog",
     "title": "Firefox posts have moved to firefox.com"
-  },
-  "https://www.ithome.com/1/029/120.htm": {
-    "pushed_at": "2026-11-18T17:02:25",
-    "source": "IT之家",
-    "title": "小米 18 标准版手机预计 12 月发布，消息称起售价 5699 元"
-  },
-  "https://www.ithome.com/1/029/121.htm": {
-    "pushed_at": "2026-11-18T17:02:25",
-    "source": "IT之家",
-    "title": "消息称 Anthropic 考虑扩大 IPO 规模，散户认购意向接近千亿美元"
-  },
-  "https://www.ithome.com/1/029/123.htm": {
-    "pushed_at": "2026-11-18T17:02:25",
-    "source": "IT之家",
-    "title": "非洲加速向 5G-A 网络演进：华为 × Vodacom 联合发布 U6GHz“黄金频段”创新成果"
-  },
-  "https://www.ithome.com/1/029/124.htm": {
-    "pushed_at": "2026-11-18T17:02:25",
-    "source": "IT之家",
-    "title": "腾讯：更多企业转向国产芯片，将助推国内供应链建设提速"
-  },
-  "https://www.ithome.com/1/029/125.htm": {
-    "pushed_at": "2026-11-18T17:02:25",
-    "source": "IT之家",
-    "title": "华为 Mate 90 系列手机推 HarmonyOS 7.0.0.115 升级，“悄悄”上线完全体 3D 空间壁纸功能"
   },
   "https://www.ithome.com/1/029/705.htm": {
     "pushed_at": "2026-11-19T17:11:34",
@@ -5228,31 +5093,6 @@
     "pushed_at": "2026-12-18T20:24:15",
     "source": "IT之家",
     "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍"
-  },
-  "https://www.qbitai.com/2026/11/510811.html": {
-    "pushed_at": "2026-11-18T17:02:23",
-    "source": "量子位",
-    "title": "思维链一作Jason Wei离职！怎么去Meta待一年都跑路"
-  },
-  "https://www.qbitai.com/2026/11/510821.html": {
-    "pushed_at": "2026-11-18T17:02:23",
-    "source": "量子位",
-    "title": "英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿"
-  },
-  "https://www.qbitai.com/2026/11/510914.html": {
-    "pushed_at": "2026-11-18T17:02:23",
-    "source": "量子位",
-    "title": "GPT-6.2难产！OpenAI怕了"
-  },
-  "https://www.qbitai.com/2026/11/510916.html": {
-    "pushed_at": "2026-11-18T17:02:23",
-    "source": "量子位",
-    "title": "全球首个医疗健康AI独立评测与分析平台InclusionMed正式上线"
-  },
-  "https://www.qbitai.com/2026/11/510922.html": {
-    "pushed_at": "2026-11-18T17:02:23",
-    "source": "量子位",
-    "title": "Gemini新模型Neon箭在弦上，网友：遍历元素周期表？"
   },
   "https://www.qbitai.com/2026/11/511088.html": {
     "pushed_at": "2026-11-19T17:11:33",
@@ -6209,6 +6049,11 @@
     "source": "The Verge",
     "title": "Amazon’s latest streaming sticks are over 50 percent off right now"
   },
+  "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "The Verge",
+    "title": "Linux app support fixes one of the Googlebooks’ biggest problems"
+  },
   "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
     "pushed_at": "2026-12-08T11:22:54",
     "source": "The Verge",
@@ -6358,6 +6203,11 @@
     "pushed_at": "2026-12-16T11:57:13",
     "source": "WIRED",
     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start"
+  },
+  "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case": {
+    "pushed_at": "2026-12-19T05:47:52",
+    "source": "WIRED",
+    "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case"
   },
   "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026": {
     "pushed_at": "2026-12-13T05:06:33",
