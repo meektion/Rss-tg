@@ -2804,6 +2804,21 @@
     "source": "Simon Willison's Weblog",
     "title": "re2-pyodide v1.1.20261208"
   },
+  "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": {
+    "pushed_at": "2026-12-19T13:56:09",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-import-from-url 0.1a1"
+  },
+  "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": {
+    "pushed_at": "2026-12-19T13:56:09",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-open-data-search 0.1a0"
+  },
+  "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all": {
+    "pushed_at": "2026-12-19T13:56:09",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-unsafe-root-for-all 0.1a0"
+  },
   "https://simonwillison.net/2026/Dec/18/gilad-edelman": {
     "pushed_at": "2026-12-18T14:47:48",
     "source": "Simon Willison's Weblog",
@@ -2814,10 +2829,20 @@
     "source": "Simon Willison's Weblog",
     "title": "Quoting Hang Xu"
   },
+  "https://simonwillison.net/2026/Dec/18/ijson-pyodide": {
+    "pushed_at": "2026-12-19T13:56:09",
+    "source": "Simon Willison's Weblog",
+    "title": "ijson-pyodide 3.6.0.post1"
+  },
   "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
     "pushed_at": "2026-12-18T14:47:48",
     "source": "Simon Willison's Weblog",
     "title": "llm-openai-via-codex 0.1a1"
+  },
+  "https://simonwillison.net/2026/Dec/18/search-open-data-portals": {
+    "pushed_at": "2026-12-19T13:56:09",
+    "source": "Simon Willison's Weblog",
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)"
   },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "pushed_at": "2026-12-03T09:59:08",
@@ -3374,6 +3399,11 @@
     "source": "少数派",
     "title": "Oura Ring 5 体验：一枚替代不了手表的戒指"
   },
+  "https://sspai.com/post/119975": {
+    "pushed_at": "2026-12-19T13:56:06",
+    "source": "少数派",
+    "title": "中国古代寺庙认神指南"
+  },
   "https://sspai.com/post/119984": {
     "pushed_at": "2026-12-04T08:54:24",
     "source": "少数派",
@@ -3613,6 +3643,11 @@
     "pushed_at": "2026-11-23T19:58:19",
     "source": "少数派",
     "title": "怪手机们要回来了吗？"
+  },
+  "https://sspai.com/prime/story/zhuanglesha-261219": {
+    "pushed_at": "2026-12-19T13:56:06",
+    "source": "少数派",
+    "title": "装了啥：少数派编辑部的年度应用"
   },
   "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac": {
     "pushed_at": "2026-11-20T07:50:18",
@@ -5094,6 +5129,31 @@
     "source": "IT之家",
     "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍"
   },
+  "https://www.ithome.com/1/044/599.htm": {
+    "pushed_at": "2026-12-19T13:56:03",
+    "source": "IT之家",
+    "title": "荣耀平板 X10 Note 规格曝光：7.5 英寸 LCD 屏、骁龙 4 Gen4，12 月 25 日开售"
+  },
+  "https://www.ithome.com/1/044/600.htm": {
+    "pushed_at": "2026-12-19T13:56:03",
+    "source": "IT之家",
+    "title": "岸本齐史亲自执笔《火影忍者》新作公开：聚焦鸣人在《博人传》前的故事，预计 2027 年连载"
+  },
+  "https://www.ithome.com/1/044/601.htm": {
+    "pushed_at": "2026-12-19T13:56:03",
+    "source": "IT之家",
+    "title": "网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈"
+  },
+  "https://www.ithome.com/1/044/602.htm": {
+    "pushed_at": "2026-12-19T13:56:03",
+    "source": "IT之家",
+    "title": "全新蔚来 ET5T 正式发布：租电 17.08 万元、整车购买 27.88 万元起，2027 年 4 月交付"
+  },
+  "https://www.ithome.com/1/044/604.htm": {
+    "pushed_at": "2026-12-19T13:56:03",
+    "source": "IT之家",
+    "title": "泰坦军团 34 英寸 21:9 1440P 150Hz 显示器 C34A1Q Plus 开售，到手 999 元"
+  },
   "https://www.qbitai.com/2026/11/511088.html": {
     "pushed_at": "2026-11-19T17:11:33",
     "source": "量子位",
@@ -5883,6 +5943,11 @@
     "pushed_at": "2026-12-17T20:24:05",
     "source": "量子位",
     "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API"
+  },
+  "https://www.qbitai.com/2026/12/517852.html": {
+    "pushed_at": "2026-12-19T13:56:01",
+    "source": "量子位",
+    "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费"
   },
   "https://www.qbitai.com/2026/12/517864.html": {
     "pushed_at": "2026-12-18T20:24:13",
