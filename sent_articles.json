@@ -114,6 +114,11 @@
     "source": "Ars Technica",
     "title": "Is accountability coming for Trump administration's war on science?"
   },
+  "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "Ars Technica",
+    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer."
+  },
   "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion": {
     "pushed_at": "2026-12-14T16:18:34",
     "source": "Ars Technica",
@@ -433,6 +438,11 @@
     "pushed_at": "2026-11-25T09:18:04",
     "source": "Artificial Intelligence",
     "title": "Use Kimi Code CLI with models on Amazon Bedrock"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "Artificial Intelligence",
+    "title": "Where to split large models across GPU nodes, Part 1: Training"
   },
   "https://baoyu.io/blog/2026-05-11/skill-next-codex": {
     "pushed_at": "2026-12-18T14:47:50",
@@ -1029,6 +1039,11 @@
     "source": "The Official Microsoft Blog",
     "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments"
   },
+  "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "The Official Microsoft Blog",
+    "title": "Securing the agentic insider"
+  },
   "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice": {
     "pushed_at": "2026-11-20T21:17:23",
     "source": "The Official Microsoft Blog",
@@ -1313,6 +1328,11 @@
     "pushed_at": "2026-12-03T15:42:32",
     "source": "Google DeepMind News",
     "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate"
+  },
+  "https://deepmind.google/blog/introducing-gemini-4-neon": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "Google DeepMind News",
+    "title": "Introducing Gemini 4 Neon"
   },
   "https://deepmind.google/blog/introducing-gemini-helium": {
     "pushed_at": "2026-12-18T17:59:52",
@@ -1648,6 +1668,11 @@
     "pushed_at": "2026-12-19T17:29:25",
     "source": "ElevenLabs Blog",
     "title": "Voice agent downtime: Causes, fixes, and your response plan"
+  },
+  "https://elevenlabs.io/blog/voice-design-v4": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "ElevenLabs Blog",
+    "title": "Introducing Voice Design v4"
   },
   "https://elevenlabs.io/blog/webinar-recap-refresh-your-black-friday-ads-with-elevencreative": {
     "pushed_at": "2026-11-27T21:51:49",
@@ -2054,6 +2079,11 @@
     "source": "Ollama",
     "title": "Ollama now supports Jev-style decision models"
   },
+  "https://ollama.com/blog/open-models-long-horizon-agents": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "Ollama",
+    "title": "Making open models work for long-horizon agentic workloads"
+  },
   "https://ollama.com/blog/openclaw": {
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Ollama",
@@ -2163,6 +2193,11 @@
     "pushed_at": "2026-12-06T08:19:01",
     "source": "OpenAI News",
     "title": "Pillsbury is rethinking access to its collective legal knowledge"
+  },
+  "https://openai.com/business/customer-stories/qodo": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "OpenAI News",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
   },
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
     "pushed_at": "2026-11-27T09:10:20",
@@ -2438,6 +2473,11 @@
     "pushed_at": "2026-11-21T07:46:34",
     "source": "Blog on Qwen",
     "title": "Qwen3: Think Deeper, Act Faster"
+  },
+  "https://qwenlm.github.io/blog/qwen3-coder": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "Blog on Qwen",
+    "title": "Qwen3-Coder: Agentic Coding in the World"
   },
   "https://qwenlm.github.io/blog/qwen3-embedding": {
     "pushed_at": "2026-11-20T21:17:23",
@@ -3894,6 +3934,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
   },
+  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -4063,6 +4108,11 @@
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Vercel News",
     "title": "Inkling 2 Mini now available on AI Gateway"
+  },
+  "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "Vercel News",
+    "title": "Kling 4.5 Preview now available on AI Gateway"
   },
   "https://vercel.com/changelog/liquid-ais-d1-2-and-d1-2-ultra-are-now-available-on-ai-gateway": {
     "pushed_at": "2026-11-22T20:12:32",
@@ -6098,6 +6148,11 @@
     "pushed_at": "2026-12-18T17:59:52",
     "source": "The Verge",
     "title": "Amazon’s latest streaming sticks are over 50 percent off right now"
+  },
+  "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale": {
+    "pushed_at": "2026-12-20T17:38:22",
+    "source": "The Verge",
+    "title": "Sonos’ original Ace headphones are a great buy at $120 off"
   },
   "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab": {
     "pushed_at": "2026-12-19T05:47:52",
