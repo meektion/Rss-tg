@@ -2799,6 +2799,16 @@
     "source": "Simon Willison's Weblog",
     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)"
   },
+  "https://simonwillison.net/2026/Dec/19/datasette-io": {
+    "pushed_at": "2026-12-20T14:10:41",
+    "source": "Simon Willison's Weblog",
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+  },
+  "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": {
+    "pushed_at": "2026-12-20T14:10:41",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Maciej Cegłowski"
+  },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
@@ -5089,6 +5099,31 @@
     "source": "IT之家",
     "title": "Epic 喜加一：《1000xRESIST》游戏免费领取"
   },
+  "https://www.ithome.com/1/044/828.htm": {
+    "pushed_at": "2026-12-20T14:10:38",
+    "source": "IT之家",
+    "title": "消息称 LG 电子击败博通获得 Meta 视频编码转码 ASIC 芯片设计订单"
+  },
+  "https://www.ithome.com/1/044/829.htm": {
+    "pushed_at": "2026-12-20T14:10:38",
+    "source": "IT之家",
+    "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货"
+  },
+  "https://www.ithome.com/1/044/830.htm": {
+    "pushed_at": "2026-12-20T14:10:38",
+    "source": "IT之家",
+    "title": "CDPR 称《巫师 4》将为未来的《巫师》系列三部曲埋下伏笔"
+  },
+  "https://www.ithome.com/1/044/831.htm": {
+    "pushed_at": "2026-12-20T14:10:38",
+    "source": "IT之家",
+    "title": "神舟二十四乘组在轨满月，朱杨柱突破 200 天将挑战一年期驻留"
+  },
+  "https://www.ithome.com/1/044/832.htm": {
+    "pushed_at": "2026-12-20T14:10:38",
+    "source": "IT之家",
+    "title": "华擎推出全新 B760/B760M 主板：DDR4 内存、支持 PCIe 5.0 显卡"
+  },
   "https://www.qbitai.com/2026/11/511570.html": {
     "pushed_at": "2026-11-21T21:31:20",
     "source": "量子位",
@@ -5883,6 +5918,11 @@
     "pushed_at": "2026-12-18T20:24:13",
     "source": "量子位",
     "title": "创造奇迹！腾势Z量产电车纽北圈速第一"
+  },
+  "https://www.qbitai.com/2026/12/517989.html": {
+    "pushed_at": "2026-12-20T14:10:36",
+    "source": "量子位",
+    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生"
   },
   "https://www.qbitai.com/2026/12/517993.html": {
     "pushed_at": "2026-12-19T19:37:21",
