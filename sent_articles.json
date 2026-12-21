@@ -504,6 +504,11 @@
     "source": "宝玉的分享",
     "title": "AI 原生思维——像训练大模型一样训练自己"
   },
+  "https://baoyu.io/blog/2026-10-20/notebooklm-video-overview-system-prompt": {
+    "pushed_at": "2026-12-21T17:42:18",
+    "source": "宝玉的分享",
+    "title": "NotebookLM's Video Overview System Prompt: The Full Creation Workflow"
+  },
   "https://baoyu.io/blog/chatgpt-work-codex-guide": {
     "pushed_at": "2026-12-17T14:57:02",
     "source": "宝玉的分享",
@@ -2789,6 +2794,11 @@
     "source": "Simon Willison's Weblog",
     "title": "Datasette Charts: Datasette Advent Day 2"
   },
+  "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": {
+    "pushed_at": "2026-12-21T17:42:16",
+    "source": "Simon Willison's Weblog",
+    "title": "The Web Component (Datasette Advent Day 20)"
+  },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "pushed_at": "2026-12-04T08:54:27",
     "source": "Simon Willison's Weblog",
@@ -3424,6 +3434,11 @@
     "source": "少数派",
     "title": "这个跨年夜，来贵阳和科技一起过节"
   },
+  "https://sspai.com/post/120733": {
+    "pushed_at": "2026-12-21T17:42:14",
+    "source": "少数派",
+    "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家"
+  },
   "https://sspai.com/post/120800": {
     "pushed_at": "2026-12-16T03:34:07",
     "source": "少数派",
@@ -3458,6 +3473,21 @@
     "pushed_at": "2026-12-19T19:37:25",
     "source": "少数派",
     "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点"
+  },
+  "https://sspai.com/post/121117": {
+    "pushed_at": "2026-12-21T17:42:14",
+    "source": "少数派",
+    "title": "一起盘算盘算，2026 到底哪家盘划算？"
+  },
+  "https://sspai.com/post/121121": {
+    "pushed_at": "2026-12-21T17:42:14",
+    "source": "少数派",
+    "title": "派早报：Anthropic 宣布扩大 Claude 安全限制"
+  },
+  "https://sspai.com/post/121178": {
+    "pushed_at": "2026-12-21T17:42:14",
+    "source": "少数派",
+    "title": "派评 | 近期值得关注的 App"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -5064,6 +5094,31 @@
     "source": "IT之家",
     "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取"
   },
+  "https://www.ithome.com/1/045/412.htm": {
+    "pushed_at": "2026-12-21T17:42:11",
+    "source": "IT之家",
+    "title": "甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下"
+  },
+  "https://www.ithome.com/1/045/413.htm": {
+    "pushed_at": "2026-12-21T17:42:11",
+    "source": "IT之家",
+    "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通"
+  },
+  "https://www.ithome.com/1/045/414.htm": {
+    "pushed_at": "2026-12-21T17:42:11",
+    "source": "IT之家",
+    "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解"
+  },
+  "https://www.ithome.com/1/045/415.htm": {
+    "pushed_at": "2026-12-21T17:42:11",
+    "source": "IT之家",
+    "title": "今日冬至：岁首年近，寒冬交九之始"
+  },
+  "https://www.ithome.com/1/045/416.htm": {
+    "pushed_at": "2026-12-21T17:42:11",
+    "source": "IT之家",
+    "title": "Epic 喜加一：《我地麻》游戏免费领取"
+  },
   "https://www.qbitai.com/2026/11/511570.html": {
     "pushed_at": "2026-11-21T21:31:20",
     "source": "量子位",
@@ -5864,10 +5919,30 @@
     "source": "量子位",
     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈"
   },
+  "https://www.qbitai.com/2026/12/518015.html": {
+    "pushed_at": "2026-12-21T17:42:10",
+    "source": "量子位",
+    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式"
+  },
+  "https://www.qbitai.com/2026/12/518018.html": {
+    "pushed_at": "2026-12-21T17:42:10",
+    "source": "量子位",
+    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练"
+  },
+  "https://www.qbitai.com/2026/12/518022.html": {
+    "pushed_at": "2026-12-21T17:42:10",
+    "source": "量子位",
+    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得"
+  },
   "https://www.qbitai.com/2026/12/518024.html": {
     "pushed_at": "2026-12-20T19:51:39",
     "source": "量子位",
     "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速"
+  },
+  "https://www.qbitai.com/2026/12/518025.html": {
+    "pushed_at": "2026-12-21T17:42:10",
+    "source": "量子位",
+    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手"
   },
   "https://www.qbitai.com/2026/12/518027.html": {
     "pushed_at": "2026-12-20T19:51:39",
