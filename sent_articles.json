@@ -244,6 +244,11 @@
     "source": "Artificial Intelligence",
     "title": "Build conversational voice agents on WebRTC with Amazon IVS"
   },
+  "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "Artificial Intelligence",
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation"
+  },
   "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill": {
     "pushed_at": "2026-11-21T19:59:11",
     "source": "Artificial Intelligence",
@@ -574,6 +579,11 @@
     "source": "Cloudflare Blog",
     "title": "Why Cloudflare supports Freedom House's Freedom on the Net"
   },
+  "https://blog.cloudflare.com/global-rate-limiting": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "Cloudflare Blog",
+    "title": "Introducing global rate limiting"
+  },
   "https://blog.cloudflare.com/introducing-cloud-workload-security": {
     "pushed_at": "2026-12-11T06:27:18",
     "source": "Cloudflare Blog",
@@ -724,6 +734,11 @@
     "source": "The GitHub Blog",
     "title": "These are the gifts developers will actually want"
   },
+  "https://blog.github.com/open-source/git/highlights-from-git-2-98": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "The GitHub Blog",
+    "title": "Highlights from Git 2.98"
+  },
   "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes": {
     "pushed_at": "2026-12-05T21:11:19",
     "source": "The GitHub Blog",
@@ -818,6 +833,11 @@
     "pushed_at": "2026-12-16T11:57:13",
     "source": "AI",
     "title": "How scientists really use AI, according to new data"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "AI",
+    "title": "70 of our most helpful tips and prompts of 2026"
   },
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
     "pushed_at": "2026-12-04T21:24:56",
@@ -1024,6 +1044,11 @@
     "source": "The Official Microsoft Blog",
     "title": "Securing the agentic insider"
   },
+  "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "The Official Microsoft Blog",
+    "title": "Advancing digital sovereignty with greater control and choice"
+  },
   "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer": {
     "pushed_at": "2026-11-26T22:10:39",
     "source": "The Official Microsoft Blog",
@@ -1078,6 +1103,11 @@
     "pushed_at": "2026-11-21T19:59:11",
     "source": "NVIDIA Blog",
     "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery"
+  },
+  "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "NVIDIA Blog",
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
   },
   "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
     "pushed_at": "2026-12-03T15:42:32",
@@ -1489,6 +1519,11 @@
     "source": "ElevenLabs Blog",
     "title": "Introducing Apps in ElevenCreative"
   },
+  "https://elevenlabs.io/blog/elevenlabs-academy": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "ElevenLabs Blog",
+    "title": "ElevenLabs Academy is now open to everyone"
+  },
   "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": {
     "pushed_at": "2026-12-14T14:57:58",
     "source": "ElevenLabs Blog",
@@ -1774,6 +1809,11 @@
     "source": "Engineering at Meta",
     "title": "A Framework for Anonymizing Unstructured Data"
   },
+  "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "Engineering at Meta",
+    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography"
+  },
   "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": {
     "pushed_at": "2026-11-26T08:57:20",
     "source": "The GitHub Blog",
@@ -1904,6 +1944,11 @@
     "source": "Netflix TechBlog - Medium",
     "title": "Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes"
   },
+  "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "Netflix TechBlog - Medium",
+    "title": "Building a Real-Time Ads Entity Graph"
+  },
   "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-11-23T08:20:37",
     "source": "Netflix TechBlog - Medium",
@@ -1978,6 +2023,11 @@
     "pushed_at": "2026-11-22T07:33:18",
     "source": "Ollama",
     "title": "Claude Desktop support with Ollama"
+  },
+  "https://ollama.com/blog/clef": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "Ollama",
+    "title": "Clef is available on Ollama's cloud"
   },
   "https://ollama.com/blog/faster-gemma-4-mlx-mtp": {
     "pushed_at": "2026-11-24T10:29:40",
@@ -2334,6 +2384,11 @@
     "source": "OpenAI News",
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
   },
+  "https://openai.com/index/voyager": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "OpenAI News",
+    "title": "Introducing OpenAI Voyager"
+  },
   "https://openai.com/index/vulnerability-response-with-ai": {
     "pushed_at": "2026-12-08T23:57:48",
     "source": "OpenAI News",
@@ -2378,6 +2433,11 @@
     "pushed_at": "2026-12-21T06:31:42",
     "source": "Blog on Qwen",
     "title": "Time to Speak Some Dialects, Qwen-TTS!"
+  },
+  "https://qwenlm.github.io/blog/qwen-vlo": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "Blog on Qwen",
+    "title": "Qwen VLo: From \"Understanding\" the World to \"Depicting\" It"
   },
   "https://qwenlm.github.io/blog/qwen2.5-1m": {
     "pushed_at": "2026-11-24T22:56:48",
@@ -3864,6 +3924,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails"
   },
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -4123,6 +4188,11 @@
     "pushed_at": "2026-12-02T11:39:13",
     "source": "Vercel News",
     "title": "Vercel CI now supports public GitHub repositories"
+  },
+  "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "Vercel News",
+    "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC"
   },
   "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange": {
     "pushed_at": "2026-12-06T08:19:01",
@@ -6198,6 +6268,11 @@
     "pushed_at": "2026-12-17T06:42:35",
     "source": "The Verge",
     "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores"
+  },
+  "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended": {
+    "pushed_at": "2026-12-21T21:31:21",
+    "source": "The Verge",
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored"
   },
   "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
     "pushed_at": "2026-12-04T01:32:37",
