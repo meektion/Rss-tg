@@ -2849,6 +2849,31 @@
     "source": "Simon Willison's Weblog",
     "title": "Datasette Files (Datasette Advent Day 21)"
   },
+  "https://simonwillison.net/2026/Dec/22/asgi-gzip": {
+    "pushed_at": "2026-12-23T15:37:55",
+    "source": "Simon Willison's Weblog",
+    "title": "asgi-gzip 0.4"
+  },
+  "https://simonwillison.net/2026/Dec/22/datasette-export-database": {
+    "pushed_at": "2026-12-23T15:37:55",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-export-database 0.3a3"
+  },
+  "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+    "pushed_at": "2026-12-23T15:37:55",
+    "source": "Simon Willison's Weblog",
+    "title": "llm-anthropic 0.32"
+  },
+  "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": {
+    "pushed_at": "2026-12-23T15:37:55",
+    "source": "Simon Willison's Weblog",
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)"
+  },
+  "https://simonwillison.net/2026/Dec/23/boris-cherny": {
+    "pushed_at": "2026-12-23T15:37:55",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Boris Cherny"
+  },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "pushed_at": "2026-12-04T08:54:27",
     "source": "Simon Willison's Weblog",
@@ -3214,6 +3239,11 @@
     "source": "少数派",
     "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图"
   },
+  "https://sspai.com/post/119597": {
+    "pushed_at": "2026-12-23T15:37:45",
+    "source": "少数派",
+    "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」"
+  },
   "https://sspai.com/post/119601": {
     "pushed_at": "2026-11-27T17:56:58",
     "source": "少数派",
@@ -3409,6 +3439,11 @@
     "source": "少数派",
     "title": "派早报：小米推出多款新品等"
   },
+  "https://sspai.com/post/120381": {
+    "pushed_at": "2026-12-23T15:37:45",
+    "source": "少数派",
+    "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」"
+  },
   "https://sspai.com/post/120416": {
     "pushed_at": "2026-12-22T15:40:00",
     "source": "少数派",
@@ -3433,6 +3468,11 @@
     "pushed_at": "2026-12-15T04:42:52",
     "source": "少数派",
     "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感"
+  },
+  "https://sspai.com/post/120623": {
+    "pushed_at": "2026-12-23T15:37:45",
+    "source": "少数派",
+    "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad"
   },
   "https://sspai.com/post/120643": {
     "pushed_at": "2026-12-16T03:34:07",
@@ -3533,6 +3573,11 @@
     "pushed_at": "2026-12-22T15:40:00",
     "source": "少数派",
     "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据"
+  },
+  "https://sspai.com/post/121293": {
+    "pushed_at": "2026-12-23T15:37:45",
+    "source": "少数派",
+    "title": "派早报：《塞尔达传说》真人电影预告公布等"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -5139,6 +5184,31 @@
     "source": "IT之家",
     "title": "Epic 喜加一：《抓抓地牢》游戏免费领取"
   },
+  "https://www.ithome.com/1/046/593.htm": {
+    "pushed_at": "2026-12-23T15:37:40",
+    "source": "IT之家",
+    "title": "小米雷军拟入局芯片测试设备公司"
+  },
+  "https://www.ithome.com/1/046/594.htm": {
+    "pushed_at": "2026-12-23T15:37:40",
+    "source": "IT之家",
+    "title": "SE 开发者谈《最终幻想 7》重制版规划：我们一开始就规划了三部曲"
+  },
+  "https://www.ithome.com/1/046/595.htm": {
+    "pushed_at": "2026-12-23T15:37:40",
+    "source": "IT之家",
+    "title": "漫威《复仇者联盟 5》总票房超 8.78 亿，进入 2026 年度票房榜前十"
+  },
+  "https://www.ithome.com/1/046/596.htm": {
+    "pushed_at": "2026-12-23T15:37:40",
+    "source": "IT之家",
+    "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度"
+  },
+  "https://www.ithome.com/1/046/597.htm": {
+    "pushed_at": "2026-12-23T15:37:40",
+    "source": "IT之家",
+    "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛"
+  },
   "https://www.qbitai.com/2026/11/511998.html": {
     "pushed_at": "2026-11-23T19:58:14",
     "source": "量子位",
@@ -5983,6 +6053,31 @@
     "pushed_at": "2026-12-22T15:39:47",
     "source": "量子位",
     "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”"
+  },
+  "https://www.qbitai.com/2026/12/518985.html": {
+    "pushed_at": "2026-12-23T15:37:39",
+    "source": "量子位",
+    "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」"
+  },
+  "https://www.qbitai.com/2026/12/519021.html": {
+    "pushed_at": "2026-12-23T15:37:39",
+    "source": "量子位",
+    "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了"
+  },
+  "https://www.qbitai.com/2026/12/519046.html": {
+    "pushed_at": "2026-12-23T15:37:39",
+    "source": "量子位",
+    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点"
+  },
+  "https://www.qbitai.com/2026/12/519067.html": {
+    "pushed_at": "2026-12-23T15:37:39",
+    "source": "量子位",
+    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代"
+  },
+  "https://www.qbitai.com/2026/12/519073.html": {
+    "pushed_at": "2026-12-23T15:37:39",
+    "source": "量子位",
+    "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
