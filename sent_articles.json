@@ -159,6 +159,11 @@
     "source": "Ars Technica",
     "title": "US official: China tested a new kind of space weapon nobody else has"
   },
+  "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Ars Technica",
+    "title": "One of the most intricate planetary missions ever stung by its own complexity"
+  },
   "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch": {
     "pushed_at": "2026-12-12T15:08:16",
     "source": "Ars Technica",
@@ -263,6 +268,11 @@
     "pushed_at": "2026-12-21T21:31:21",
     "source": "Artificial Intelligence",
     "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Artificial Intelligence",
+    "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
   },
   "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime": {
     "pushed_at": "2026-12-14T16:18:34",
@@ -588,6 +598,11 @@
     "pushed_at": "2026-12-17T18:14:43",
     "source": "Cloudflare Blog",
     "title": "So much crawling goes to waste. We looked at how to make it smarter."
+  },
+  "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Cloudflare Blog",
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks"
   },
   "https://blog.cloudflare.com/dos-protection-stun-turn": {
     "pushed_at": "2026-12-22T19:50:27",
@@ -1384,6 +1399,11 @@
     "source": "Dropbox Tech Blog",
     "title": "Improving infrastructure efficiency for growing demand in the age of AI"
   },
+  "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Dropbox Tech Blog",
+    "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude"
+  },
   "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native": {
     "pushed_at": "2026-11-27T09:10:20",
     "source": "Dropbox Tech Blog",
@@ -1648,6 +1668,11 @@
     "pushed_at": "2026-12-13T13:56:02",
     "source": "ElevenLabs Blog",
     "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account"
+  },
+  "https://elevenlabs.io/blog/transcribe-long-audio-video-files": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "ElevenLabs Blog",
+    "title": "How to transcribe long audio and video files with an API"
   },
   "https://elevenlabs.io/blog/unicredit": {
     "pushed_at": "2026-12-11T06:27:18",
@@ -2019,6 +2044,11 @@
     "source": "Ollama",
     "title": "Ollama: all aboard open models"
   },
+  "https://ollama.com/blog/claude-desktop": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Ollama",
+    "title": "Claude Desktop support with Ollama"
+  },
   "https://ollama.com/blog/clef": {
     "pushed_at": "2026-12-21T21:31:21",
     "source": "Ollama",
@@ -2213,6 +2243,11 @@
     "pushed_at": "2026-11-23T08:20:37",
     "source": "OpenAI News",
     "title": "See PR scans in action"
+  },
+  "https://openai.com/index/animating-worlds": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "OpenAI News",
+    "title": "Animating worlds"
   },
   "https://openai.com/index/chatgpt-financial-services-updates": {
     "pushed_at": "2026-12-22T19:50:27",
@@ -2444,6 +2479,11 @@
     "source": "Blog on Qwen",
     "title": "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model"
   },
+  "https://qwenlm.github.io/blog/qwen2.5-omni": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Blog on Qwen",
+    "title": "Qwen2.5 Omni: See, Hear, Talk, Write, Do It All!"
+  },
   "https://qwenlm.github.io/blog/qwen2.5-vl": {
     "pushed_at": "2026-11-25T09:18:04",
     "source": "Blog on Qwen",
@@ -2548,6 +2588,11 @@
     "pushed_at": "2026-12-06T21:08:46",
     "source": "Shopify Engineering",
     "title": "Reflex: an architecture for building mobile apps with agents"
+  },
+  "https://shopify.engineering/remote-dev": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Shopify Engineering",
+    "title": "We gave AI agents a mobile dev environment"
   },
   "https://shopify.engineering/river-vulnerability-remediation": {
     "pushed_at": "2026-11-26T08:57:20",
@@ -3954,6 +3999,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month"
   },
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -4118,6 +4168,11 @@
     "pushed_at": "2026-12-20T17:38:22",
     "source": "Vercel News",
     "title": "Kling 4.5 Preview now available on AI Gateway"
+  },
+  "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "Vercel News",
+    "title": "MCP Observability now shows response sizes"
   },
   "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway": {
     "pushed_at": "2026-12-03T16:04:49",
@@ -6253,6 +6308,11 @@
     "pushed_at": "2026-12-19T05:47:52",
     "source": "The Verge",
     "title": "Linux app support fixes one of the Googlebooks’ biggest problems"
+  },
+  "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale": {
+    "pushed_at": "2026-12-23T19:29:26",
+    "source": "The Verge",
+    "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today"
   },
   "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
     "pushed_at": "2026-12-08T11:22:54",
