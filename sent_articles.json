@@ -2894,6 +2894,11 @@
     "source": "Simon Willison's Weblog",
     "title": "Datasette Files (Datasette Advent Day 21)"
   },
+  "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation": {
+    "pushed_at": "2026-12-23T21:08:47",
+    "source": "Simon Willison's Weblog",
+    "title": "Fetching and streaming user-provided URLs with safehttpx"
+  },
   "https://simonwillison.net/2026/Dec/22/asgi-gzip": {
     "pushed_at": "2026-12-23T15:37:55",
     "source": "Simon Willison's Weblog",
@@ -5264,6 +5269,31 @@
     "source": "IT之家",
     "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛"
   },
+  "https://www.ithome.com/1/046/603.htm": {
+    "pushed_at": "2026-12-23T21:08:43",
+    "source": "IT之家",
+    "title": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示"
+  },
+  "https://www.ithome.com/1/046/604.htm": {
+    "pushed_at": "2026-12-23T21:08:43",
+    "source": "IT之家",
+    "title": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源"
+  },
+  "https://www.ithome.com/1/046/605.htm": {
+    "pushed_at": "2026-12-23T21:08:43",
+    "source": "IT之家",
+    "title": "Epic 喜加一：《Fortune Seller》游戏免费领取"
+  },
+  "https://www.ithome.com/1/046/606.htm": {
+    "pushed_at": "2026-12-23T21:08:43",
+    "source": "IT之家",
+    "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情"
+  },
+  "https://www.ithome.com/1/046/607.htm": {
+    "pushed_at": "2026-12-23T21:08:43",
+    "source": "IT之家",
+    "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运"
+  },
   "https://www.qbitai.com/2026/11/511998.html": {
     "pushed_at": "2026-11-23T19:58:14",
     "source": "量子位",
@@ -6108,6 +6138,31 @@
     "pushed_at": "2026-12-22T15:39:47",
     "source": "量子位",
     "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”"
+  },
+  "https://www.qbitai.com/2026/12/518892.html": {
+    "pushed_at": "2026-12-23T21:08:41",
+    "source": "量子位",
+    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞"
+  },
+  "https://www.qbitai.com/2026/12/518900.html": {
+    "pushed_at": "2026-12-23T21:08:41",
+    "source": "量子位",
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力"
+  },
+  "https://www.qbitai.com/2026/12/518942.html": {
+    "pushed_at": "2026-12-23T21:08:41",
+    "source": "量子位",
+    "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存"
+  },
+  "https://www.qbitai.com/2026/12/518946.html": {
+    "pushed_at": "2026-12-23T21:08:41",
+    "source": "量子位",
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可"
+  },
+  "https://www.qbitai.com/2026/12/518952.html": {
+    "pushed_at": "2026-12-23T21:08:41",
+    "source": "量子位",
+    "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra"
   },
   "https://www.qbitai.com/2026/12/518985.html": {
     "pushed_at": "2026-12-23T15:37:39",
