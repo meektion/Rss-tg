@@ -2929,6 +2929,11 @@
     "source": "Simon Willison's Weblog",
     "title": "Quoting Boris Cherny"
   },
+  "https://simonwillison.net/2026/Dec/23/datasette-edit": {
+    "pushed_at": "2026-12-24T15:31:46",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette Edit (Datasette Advent Day 23)"
+  },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "pushed_at": "2026-12-04T08:54:27",
     "source": "Simon Willison's Weblog",
@@ -3569,6 +3574,11 @@
     "source": "少数派",
     "title": "本周看什么 | 最近值得一看的 9 部作品"
   },
+  "https://sspai.com/post/121024": {
+    "pushed_at": "2026-12-24T15:31:43",
+    "source": "少数派",
+    "title": "震惊瘫坐之余，我们如何思考 AI「神迹」"
+  },
   "https://sspai.com/post/121048": {
     "pushed_at": "2026-12-19T19:37:25",
     "source": "少数派",
@@ -3599,6 +3609,11 @@
     "source": "少数派",
     "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等"
   },
+  "https://sspai.com/post/121231": {
+    "pushed_at": "2026-12-24T15:31:43",
+    "source": "少数派",
+    "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎"
+  },
   "https://sspai.com/post/121233": {
     "pushed_at": "2026-12-22T15:40:00",
     "source": "少数派",
@@ -3608,6 +3623,16 @@
     "pushed_at": "2026-12-23T15:37:45",
     "source": "少数派",
     "title": "派早报：《塞尔达传说》真人电影预告公布等"
+  },
+  "https://sspai.com/post/121329": {
+    "pushed_at": "2026-12-24T15:31:43",
+    "source": "少数派",
+    "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？"
+  },
+  "https://sspai.com/post/121384": {
+    "pushed_at": "2026-12-24T15:31:43",
+    "source": "少数派",
+    "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -5244,6 +5269,31 @@
     "source": "IT之家",
     "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运"
   },
+  "https://www.ithome.com/1/047/229.htm": {
+    "pushed_at": "2026-12-24T15:31:41",
+    "source": "IT之家",
+    "title": "消息称小米 18 系列手机超大杯目前“没动作”，项目有可能从此开始停了"
+  },
+  "https://www.ithome.com/1/047/230.htm": {
+    "pushed_at": "2026-12-24T15:31:41",
+    "source": "IT之家",
+    "title": "中国空间站水资源闭合度达 96%，氧气已实现 100% 再生供应"
+  },
+  "https://www.ithome.com/1/047/231.htm": {
+    "pushed_at": "2026-12-24T15:31:41",
+    "source": "IT之家",
+    "title": "一箭三星：我国成功将遥感五十一号 01-03 星发射升空"
+  },
+  "https://www.ithome.com/1/047/232.htm": {
+    "pushed_at": "2026-12-24T15:31:41",
+    "source": "IT之家",
+    "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新"
+  },
+  "https://www.ithome.com/1/047/233.htm": {
+    "pushed_at": "2026-12-24T15:31:41",
+    "source": "IT之家",
+    "title": "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕"
+  },
   "https://www.qbitai.com/2026/11/512343.html": {
     "pushed_at": "2026-11-24T19:25:17",
     "source": "量子位",
@@ -6113,6 +6163,31 @@
     "pushed_at": "2026-12-23T15:37:39",
     "source": "量子位",
     "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来"
+  },
+  "https://www.qbitai.com/2026/12/519147.html": {
+    "pushed_at": "2026-12-24T15:31:39",
+    "source": "量子位",
+    "title": "Claude Code之父自曝已告别命令行"
+  },
+  "https://www.qbitai.com/2026/12/519293.html": {
+    "pushed_at": "2026-12-24T15:31:39",
+    "source": "量子位",
+    "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付"
+  },
+  "https://www.qbitai.com/2026/12/519301.html": {
+    "pushed_at": "2026-12-24T15:31:39",
+    "source": "量子位",
+    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台"
+  },
+  "https://www.qbitai.com/2026/12/519324.html": {
+    "pushed_at": "2026-12-24T15:31:39",
+    "source": "量子位",
+    "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%"
+  },
+  "https://www.qbitai.com/2026/12/519330.html": {
+    "pushed_at": "2026-12-24T15:31:39",
+    "source": "量子位",
+    "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
