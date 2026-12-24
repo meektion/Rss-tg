@@ -114,6 +114,11 @@
     "source": "Ars Technica",
     "title": "PBS station learned “important lessons” after losing access to 50TB of data"
   },
+  "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Ars Technica",
+    "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs"
+  },
   "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic": {
     "pushed_at": "2026-12-19T05:47:52",
     "source": "Ars Technica",
@@ -343,6 +348,11 @@
     "pushed_at": "2026-12-14T04:12:59",
     "source": "Artificial Intelligence",
     "title": "How GUESS builds shoppable looks with Amazon Bedrock"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Artificial Intelligence",
+    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
   },
   "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore": {
     "pushed_at": "2026-12-11T06:27:18",
@@ -1078,6 +1088,11 @@
     "pushed_at": "2026-12-03T15:42:32",
     "source": "The Mozilla Blog",
     "title": "Accelerating our post-quantum transition"
+  },
+  "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Hacker News: Front Page",
+    "title": "An Ode to Header Files"
   },
   "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments": {
     "pushed_at": "2026-12-19T17:29:25",
@@ -1984,6 +1999,11 @@
     "source": "Netflix TechBlog - Medium",
     "title": "Building a Real-Time Ads Entity Graph"
   },
+  "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Netflix TechBlog - Medium",
+    "title": "Engineering AI Discover"
+  },
   "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-10T14:53:46",
     "source": "Netflix TechBlog - Medium",
@@ -2083,6 +2103,11 @@
     "pushed_at": "2026-11-24T22:56:48",
     "source": "Ollama",
     "title": "Ollama's highest performance on Apple Silicon yet with MLX"
+  },
+  "https://ollama.com/blog/muse-glimmer": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Ollama",
+    "title": "Muse Glimmer from Meta Superintelligence Labs is now available"
   },
   "https://ollama.com/blog/nemotron-3-5-lightning": {
     "pushed_at": "2026-12-24T06:51:18",
@@ -2374,6 +2399,11 @@
     "source": "OpenAI News",
     "title": "An update on OpenAI’s approach to safety cases"
   },
+  "https://openai.com/index/opening-an-openai-office-in-canada": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "OpenAI News",
+    "title": "Opening an OpenAI Office in Canada"
+  },
   "https://openai.com/index/people-must-remain-in-control-of-the-future": {
     "pushed_at": "2026-12-01T16:43:58",
     "source": "OpenAI News",
@@ -2519,6 +2549,11 @@
     "source": "Blog on Qwen",
     "title": "Qwen3Guard: Real-time Safety for Your Token Stream"
   },
+  "https://qwenlm.github.io/blog/qwq-32b": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Blog on Qwen",
+    "title": "QwQ-32B: Embracing the Power of Reinforcement Learning"
+  },
   "https://qwenlm.github.io/blog/qwq-max-preview": {
     "pushed_at": "2026-11-24T00:38:39",
     "source": "Blog on Qwen",
@@ -2543,6 +2578,11 @@
     "pushed_at": "2026-11-28T08:30:28",
     "source": "Shopify Engineering",
     "title": "Building an agentic harness that outlasts the model"
+  },
+  "https://shopify.engineering/catalog-clustering-part-ii": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Shopify Engineering",
+    "title": "Cross-store product clustering across millions of stores"
   },
   "https://shopify.engineering/cyber-chaos-monkey": {
     "pushed_at": "2026-12-13T13:56:02",
@@ -4009,6 +4049,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
   },
+  "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Why tech made us feel insane this year"
+  },
   "https://unya.github.io/xl1200-emu": {
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
@@ -4048,6 +4093,11 @@
     "pushed_at": "2026-12-17T18:14:43",
     "source": "Vercel News",
     "title": "Mark Mildenberger joins Vercel as Chief Legal Officer"
+  },
+  "https://vercel.com/blog/nitro-v3-on-vercel": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "Vercel News",
+    "title": "Nitro v3 on Vercel"
   },
   "https://vercel.com/blog/the-state-of-production-ai-in-2026": {
     "pushed_at": "2026-12-10T14:53:46",
@@ -6239,6 +6289,11 @@
     "source": "The Verge",
     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
   },
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "The Verge",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+  },
   "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend": {
     "pushed_at": "2026-12-13T13:56:02",
     "source": "The Verge",
@@ -6463,6 +6518,11 @@
     "pushed_at": "2026-12-15T10:39:06",
     "source": "WIRED",
     "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models"
+  },
+  "https://www.wired.com/gallery/best-prepaid-phone-plans": {
+    "pushed_at": "2026-12-24T19:26:27",
+    "source": "WIRED",
+    "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More"
   },
   "https://www.wired.com/gallery/the-best-space-heaters": {
     "pushed_at": "2026-12-07T09:06:13",
