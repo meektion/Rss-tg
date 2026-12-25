@@ -69,6 +69,11 @@
     "source": "Ars Technica",
     "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content"
   },
+  "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "Ars Technica",
+    "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to"
+  },
   "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
     "pushed_at": "2026-12-18T05:58:37",
     "source": "Ars Technica",
@@ -308,6 +313,11 @@
     "pushed_at": "2026-12-13T13:56:02",
     "source": "Artificial Intelligence",
     "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "Artificial Intelligence",
+    "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
   },
   "https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league": {
     "pushed_at": "2026-11-29T08:00:27",
@@ -1269,6 +1279,11 @@
     "source": "Google DeepMind News",
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
   },
+  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "Google DeepMind News",
+    "title": "Finding faster quantum algorithms with agents and formal verification"
+  },
   "https://deepmind.google/blog/gemini-4-carbon-is-now-available": {
     "pushed_at": "2026-12-11T16:33:48",
     "source": "Google DeepMind News",
@@ -2014,6 +2029,11 @@
     "source": "Netflix TechBlog - Medium",
     "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix"
   },
+  "https://ollama.com/blog/all-aboard-open-models": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "Ollama",
+    "title": "Ollama: all aboard open models"
+  },
   "https://ollama.com/blog/claude-desktop": {
     "pushed_at": "2026-12-23T19:29:26",
     "source": "Ollama",
@@ -2123,6 +2143,11 @@
     "pushed_at": "2026-12-08T02:50:09",
     "source": "OpenAI News",
     "title": "How GoDaddy brings OpenAI Daybreak into everyday security work"
+  },
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "OpenAI News",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
   },
   "https://openai.com/business/customer-stories/ifood": {
     "pushed_at": "2026-11-26T08:57:20",
@@ -2469,6 +2494,11 @@
     "source": "Blog on Qwen",
     "title": "QwQ-32B: Embracing the Power of Reinforcement Learning"
   },
+  "https://qwenlm.github.io/blog/qwq-max-preview": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "Blog on Qwen",
+    "title": "... QwQ-Max-Preview"
+  },
   "https://shopify.engineering/back-to-native": {
     "pushed_at": "2026-11-25T22:12:28",
     "source": "Shopify Engineering",
@@ -2528,6 +2558,11 @@
     "pushed_at": "2026-12-05T08:32:12",
     "source": "Shopify Engineering",
     "title": "Product option standardization: Making product choices clear to AI"
+  },
+  "https://shopify.engineering/overexposed": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "Shopify Engineering",
+    "title": "Building Overexposed: understanding application exposure"
   },
   "https://shopify.engineering/reflex": {
     "pushed_at": "2026-12-06T21:08:46",
@@ -3919,6 +3954,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents"
   },
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude"
+  },
   "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": {
     "pushed_at": "2026-12-24T19:26:27",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3933,6 +3973,11 @@
     "pushed_at": "2026-11-30T09:08:17",
     "source": "Hacker News: Front Page",
     "title": "Emulator for Symbolics XL-1200 Lisp machine"
+  },
+  "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "Vercel News",
+    "title": "Building vgpu, a WebGPU library designed by and for agents"
   },
   "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future": {
     "pushed_at": "2026-12-08T23:57:48",
@@ -6424,6 +6469,11 @@
     "source": "The Verge",
     "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored"
   },
+  "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "The Verge",
+    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good"
+  },
   "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
     "pushed_at": "2026-12-04T01:32:37",
     "source": "The Verge",
@@ -6458,6 +6508,11 @@
     "pushed_at": "2026-12-08T11:22:54",
     "source": "WIRED",
     "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever"
+  },
+  "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro": {
+    "pushed_at": "2026-12-25T19:14:07",
+    "source": "WIRED",
+    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro"
   },
   "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic": {
     "pushed_at": "2026-12-06T08:19:01",
