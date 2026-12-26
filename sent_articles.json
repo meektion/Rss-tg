@@ -209,6 +209,11 @@
     "source": "Ars Technica",
     "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders"
   },
+  "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "Ars Technica",
+    "title": "We made some big predictions for 2026 in spaceflight. How did we do?"
+  },
   "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you": {
     "pushed_at": "2026-12-14T04:12:59",
     "source": "Ars Technica",
@@ -268,6 +273,11 @@
     "pushed_at": "2026-11-27T09:10:20",
     "source": "Artificial Intelligence",
     "title": "Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "Artificial Intelligence",
+    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore"
   },
   "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": {
     "pushed_at": "2026-12-24T06:51:18",
@@ -1319,6 +1329,11 @@
     "source": "Google DeepMind News",
     "title": "How Gemini 4 is helping scientists accelerate their research"
   },
+  "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "Google DeepMind News",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity"
+  },
   "https://deepmind.google/blog/introducing-alphaproof-code": {
     "pushed_at": "2026-12-12T15:08:16",
     "source": "Google DeepMind News",
@@ -2069,6 +2084,11 @@
     "source": "Ollama",
     "title": "Reflection's Beam is freely available on Ollama for a limited time"
   },
+  "https://ollama.com/blog/speech-models": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "Ollama",
+    "title": "Speech models in Ollama"
+  },
   "https://ollama.com/blog/transparent-pricing": {
     "pushed_at": "2026-12-23T06:39:32",
     "source": "Ollama",
@@ -2208,6 +2228,11 @@
     "pushed_at": "2026-12-06T21:08:46",
     "source": "OpenAI News",
     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+  },
+  "https://openai.com/index/faster-inference-with-etched": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "OpenAI News",
+    "title": "From better models to faster inference with Etched"
   },
   "https://openai.com/index/global-post-election-report": {
     "pushed_at": "2026-12-17T18:14:43",
@@ -2399,6 +2424,11 @@
     "source": "Blog on Qwen",
     "title": "Qwen VLo: From \"Understanding\" the World to \"Depicting\" It"
   },
+  "https://qwenlm.github.io/blog/qwen2.5-1m": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "Blog on Qwen",
+    "title": "Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens"
+  },
   "https://qwenlm.github.io/blog/qwen2.5-math-prm": {
     "pushed_at": "2026-11-26T08:57:20",
     "source": "Blog on Qwen",
@@ -2488,6 +2518,11 @@
     "pushed_at": "2026-11-29T08:00:27",
     "source": "Shopify Engineering",
     "title": "Inside Shopify Hack Days: Building a prototype for music-playing pages"
+  },
+  "https://shopify.engineering/helix": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "Shopify Engineering",
+    "title": "Helix: The internal tool powering our Shopify app's native migration"
   },
   "https://shopify.engineering/mobile-e2e-testing": {
     "pushed_at": "2026-11-27T09:10:20",
@@ -3869,6 +3904,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
   },
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+  },
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": {
     "pushed_at": "2026-12-24T06:51:18",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -4068,6 +4108,11 @@
     "pushed_at": "2026-12-03T16:04:49",
     "source": "Vercel News",
     "title": "MiniMax M4 now available on AI Gateway"
+  },
+  "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "Vercel News",
+    "title": "Monitor delivery health for Vercel Drains"
   },
   "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway": {
     "pushed_at": "2026-12-20T05:44:30",
@@ -6384,6 +6429,11 @@
     "source": "The Verge",
     "title": "Nvidia scandal propels Congress to crack down on chip exports"
   },
+  "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "The Verge",
+    "title": "One company says Congress just gave it a green light for deep-sea mining"
+  },
   "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube": {
     "pushed_at": "2026-12-08T23:57:48",
     "source": "The Verge",
@@ -6528,6 +6578,11 @@
     "pushed_at": "2026-12-24T06:51:18",
     "source": "WIRED",
     "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy"
+  },
+  "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo": {
+    "pushed_at": "2026-12-26T17:56:57",
+    "source": "WIRED",
+    "title": "Do You Need the Apple Pencil for Your iPhone Duo?"
   },
   "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter": {
     "pushed_at": "2026-12-09T12:05:06",
