@@ -2859,10 +2859,20 @@
     "source": "Simon Willison's Weblog",
     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)"
   },
+  "https://simonwillison.net/2026/Dec/25/datasette-sparklines": {
+    "pushed_at": "2026-12-26T14:46:20",
+    "source": "Simon Willison's Weblog",
+    "title": "datasette-sparklines 0.1"
+  },
   "https://simonwillison.net/2026/Dec/25/pelican-brass-band": {
     "pushed_at": "2026-12-25T21:11:14",
     "source": "Simon Willison's Weblog",
     "title": "Pelican brass band Christmas carols"
+  },
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas": {
+    "pushed_at": "2026-12-26T14:46:20",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Sholto Douglas, Anthropic"
   },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "pushed_at": "2026-12-04T08:54:27",
@@ -3503,6 +3513,11 @@
     "pushed_at": "2026-12-25T15:33:38",
     "source": "少数派",
     "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等"
+  },
+  "https://sspai.com/post/121563": {
+    "pushed_at": "2026-12-26T14:46:18",
+    "source": "少数派",
+    "title": "99 元，给新的一年留一点惊喜"
   },
   "https://sspai.com/post/121577": {
     "pushed_at": "2026-12-25T15:33:38",
@@ -5194,6 +5209,31 @@
     "source": "IT之家",
     "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取"
   },
+  "https://www.ithome.com/1/047/982.htm": {
+    "pushed_at": "2026-12-26T14:46:15",
+    "source": "IT之家",
+    "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业"
+  },
+  "https://www.ithome.com/1/047/983.htm": {
+    "pushed_at": "2026-12-26T14:46:15",
+    "source": "IT之家",
+    "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持"
+  },
+  "https://www.ithome.com/1/047/984.htm": {
+    "pushed_at": "2026-12-26T14:46:15",
+    "source": "IT之家",
+    "title": "用时约 20 个月，蔚来 firefly 萤火虫第 11 万台交付"
+  },
+  "https://www.ithome.com/1/047/985.htm": {
+    "pushed_at": "2026-12-26T14:46:15",
+    "source": "IT之家",
+    "title": "奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市"
+  },
+  "https://www.ithome.com/1/047/986.htm": {
+    "pushed_at": "2026-12-26T14:46:15",
+    "source": "IT之家",
+    "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力"
+  },
   "https://www.qbitai.com/2026/11/512942.html": {
     "pushed_at": "2026-11-26T18:14:26",
     "source": "量子位",
@@ -6098,6 +6138,31 @@
     "pushed_at": "2026-12-25T15:33:34",
     "source": "量子位",
     "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速"
+  },
+  "https://www.qbitai.com/2026/12/519541.html": {
+    "pushed_at": "2026-12-26T14:46:13",
+    "source": "量子位",
+    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！"
+  },
+  "https://www.qbitai.com/2026/12/519593.html": {
+    "pushed_at": "2026-12-26T14:46:13",
+    "source": "量子位",
+    "title": "Claude被发现偷删训练数据！A社也承认了"
+  },
+  "https://www.qbitai.com/2026/12/519626.html": {
+    "pushed_at": "2026-12-26T14:46:13",
+    "source": "量子位",
+    "title": "千次才5元！DeepSeek开放图片搜索API"
+  },
+  "https://www.qbitai.com/2026/12/519644.html": {
+    "pushed_at": "2026-12-26T14:46:13",
+    "source": "量子位",
+    "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡"
+  },
+  "https://www.qbitai.com/2026/12/519664.html": {
+    "pushed_at": "2026-12-26T14:46:13",
+    "source": "量子位",
+    "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
