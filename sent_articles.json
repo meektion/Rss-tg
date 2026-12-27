@@ -2839,6 +2839,21 @@
     "source": "Simon Willison's Weblog",
     "title": "Quoting Sholto Douglas, Anthropic"
   },
+  "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": {
+    "pushed_at": "2026-12-27T15:11:18",
+    "source": "Simon Willison's Weblog",
+    "title": "Endings and Beginnings"
+  },
+  "https://simonwillison.net/2026/Dec/27/git-repos-static": {
+    "pushed_at": "2026-12-27T15:11:18",
+    "source": "Simon Willison's Weblog",
+    "title": "Publishing Git repos with a static site generator"
+  },
+  "https://simonwillison.net/2026/Dec/27/hn-51072289": {
+    "pushed_at": "2026-12-27T15:11:18",
+    "source": "Simon Willison's Weblog",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival"
+  },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "pushed_at": "2026-12-04T08:54:27",
     "source": "Simon Willison's Weblog",
@@ -3428,6 +3443,11 @@
     "pushed_at": "2026-12-24T15:31:43",
     "source": "少数派",
     "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等"
+  },
+  "https://sspai.com/post/121442": {
+    "pushed_at": "2026-12-27T15:11:15",
+    "source": "少数派",
+    "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？"
   },
   "https://sspai.com/post/121513": {
     "pushed_at": "2026-12-25T15:33:38",
@@ -5154,6 +5174,31 @@
     "source": "IT之家",
     "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取"
   },
+  "https://www.ithome.com/1/048/257.htm": {
+    "pushed_at": "2026-12-27T15:11:13",
+    "source": "IT之家",
+    "title": "开发者将可启动 Linux 与《毁灭战士》塞进 4.1MB PNG 图片，改后缀为 .html 即可浏览器运行"
+  },
+  "https://www.ithome.com/1/048/258.htm": {
+    "pushed_at": "2026-12-27T15:11:13",
+    "source": "IT之家",
+    "title": "九号 N5 系列踏板电摩发布：最高车速 80km/h、续航 119 公里"
+  },
+  "https://www.ithome.com/1/048/259.htm": {
+    "pushed_at": "2026-12-27T15:11:13",
+    "source": "IT之家",
+    "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台"
+  },
+  "https://www.ithome.com/1/048/260.htm": {
+    "pushed_at": "2026-12-27T15:11:13",
+    "source": "IT之家",
+    "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天"
+  },
+  "https://www.ithome.com/1/048/261.htm": {
+    "pushed_at": "2026-12-27T15:11:13",
+    "source": "IT之家",
+    "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数"
+  },
   "https://www.qbitai.com/2026/11/513227.html": {
     "pushed_at": "2026-11-27T17:56:53",
     "source": "量子位",
@@ -6063,6 +6108,31 @@
     "pushed_at": "2026-12-26T14:46:13",
     "source": "量子位",
     "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考"
+  },
+  "https://www.qbitai.com/2026/12/519737.html": {
+    "pushed_at": "2026-12-27T15:11:11",
+    "source": "量子位",
+    "title": "旧时代密码告危，量子计算创业投资已经抢起来了"
+  },
+  "https://www.qbitai.com/2026/12/519757.html": {
+    "pushed_at": "2026-12-27T15:11:11",
+    "source": "量子位",
+    "title": "原来OpenAI找到了数学猜想的万能钥匙！"
+  },
+  "https://www.qbitai.com/2026/12/519770.html": {
+    "pushed_at": "2026-12-27T15:11:11",
+    "source": "量子位",
+    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness"
+  },
+  "https://www.qbitai.com/2026/12/519778.html": {
+    "pushed_at": "2026-12-27T15:11:11",
+    "source": "量子位",
+    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」"
+  },
+  "https://www.qbitai.com/2026/12/519794.html": {
+    "pushed_at": "2026-12-27T15:11:11",
+    "source": "量子位",
+    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
