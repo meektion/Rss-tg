@@ -4,6 +4,11 @@
     "source": "Hacker News: Front Page",
     "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
   },
+  "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Ars Technica",
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+  },
   "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs": {
     "pushed_at": "2026-12-18T17:59:52",
     "source": "Ars Technica",
@@ -428,6 +433,11 @@
     "pushed_at": "2026-12-19T05:47:52",
     "source": "Artificial Intelligence",
     "title": "Introducing GLM 5.4 on Amazon Bedrock"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Artificial Intelligence",
+    "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore"
   },
   "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring": {
     "pushed_at": "2026-12-15T19:53:04",
@@ -1099,6 +1109,11 @@
     "source": "The Official Microsoft Blog",
     "title": "Advancing digital sovereignty with greater control and choice"
   },
+  "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "The Official Microsoft Blog",
+    "title": "Introducing a Voluntary Exit Offer"
+  },
   "https://blogs.microsoft.com/blog/2026/10/27/the-platform-approach-to-becoming-frontier": {
     "pushed_at": "2026-11-27T21:51:49",
     "source": "The Official Microsoft Blog",
@@ -1268,6 +1283,11 @@
     "pushed_at": "2026-12-02T11:39:13",
     "source": "Google DeepMind News",
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+  },
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Google DeepMind News",
+    "title": "Dedicated cryptanalysis safeguards for Gemini"
   },
   "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
     "pushed_at": "2026-12-25T19:14:07",
@@ -1729,6 +1749,11 @@
     "source": "Spotify Engineering",
     "title": "September 29 Outage Incident Report: What we learnt"
   },
+  "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Spotify Engineering",
+    "title": "When Can You Ship on Offline Evals Alone?"
+  },
   "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale": {
     "pushed_at": "2026-11-29T21:11:43",
     "source": "Engineering at Meta",
@@ -1944,6 +1969,11 @@
     "source": "Netflix TechBlog - Medium",
     "title": "Isolating, observing and controlling AI agents"
   },
+  "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Netflix TechBlog - Medium",
+    "title": "Making Failure Diagnosis Reliable with Pensive AI"
+  },
   "https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-11-27T09:10:20",
     "source": "Netflix TechBlog - Medium",
@@ -1983,6 +2013,11 @@
     "pushed_at": "2026-12-22T07:06:32",
     "source": "Ollama",
     "title": "Run AI agents safely with Ollama and Fly.io"
+  },
+  "https://ollama.com/blog/improved-performance-and-model-support-with-gguf": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Ollama",
+    "title": "Improved performance and model support with GGUF"
   },
   "https://ollama.com/blog/mlx": {
     "pushed_at": "2026-11-27T09:10:20",
@@ -2324,6 +2359,11 @@
     "source": "OpenAI News",
     "title": "Additional privacy information for Australian users"
   },
+  "https://qwenlm.github.io/blog/global-load-balance": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Blog on Qwen",
+    "title": "Global-batch load balance almost free lunch to improve your MoE LLM training"
+  },
   "https://qwenlm.github.io/blog/gspo": {
     "pushed_at": "2026-12-19T17:29:25",
     "source": "Blog on Qwen",
@@ -2413,6 +2453,11 @@
     "pushed_at": "2026-12-25T19:14:07",
     "source": "Blog on Qwen",
     "title": "... QwQ-Max-Preview"
+  },
+  "https://shopify.engineering/back-to-native": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Shopify Engineering",
+    "title": "Native is now the future of mobile at Shopify"
   },
   "https://shopify.engineering/bfcm-skate-game": {
     "pushed_at": "2026-12-02T22:08:38",
@@ -3834,6 +3879,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
   },
+  "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Asia-Pacific ends 2026 on high cyber alert"
+  },
   "https://twitter.com/wufang40615703/status/2136311263143874671": {
     "pushed_at": "2026-12-25T07:07:39",
     "source": "Hacker News: Front Page",
@@ -3853,6 +3903,11 @@
     "pushed_at": "2026-12-08T23:57:48",
     "source": "Vercel News",
     "title": "Giving new grads tokens to build the future"
+  },
+  "https://vercel.com/blog/how-we-built-vercel-racing-club": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "Vercel News",
+    "title": "How we built Vercel Racing Club"
   },
   "https://vercel.com/blog/how-we-make-vercel-flags-fast": {
     "pushed_at": "2026-12-16T06:23:23",
@@ -6414,6 +6469,11 @@
     "source": "The Verge",
     "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores"
   },
+  "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "The Verge",
+    "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget"
+  },
   "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended": {
     "pushed_at": "2026-12-21T21:31:21",
     "source": "The Verge",
@@ -6468,6 +6528,11 @@
     "pushed_at": "2026-12-13T13:56:02",
     "source": "WIRED",
     "title": "Rocco Essential Fridge Review: Is the New Model Worth It?"
+  },
+  "https://www.wired.com/review/xgody-gimbal-n8-projector": {
+    "pushed_at": "2026-12-27T18:23:21",
+    "source": "WIRED",
+    "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition"
   },
   "https://www.wired.com/review/yoto-player-mini-4th-gen": {
     "pushed_at": "2026-12-08T11:22:54",
