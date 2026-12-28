@@ -159,6 +159,11 @@
     "source": "Ars Technica",
     "title": "Hundreds of papers include randomly generated data"
   },
+  "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Ars Technica",
+    "title": "Trump's attempts to prop up coal aren't working"
+  },
   "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer": {
     "pushed_at": "2026-12-20T17:38:22",
     "source": "Ars Technica",
@@ -413,6 +418,11 @@
     "pushed_at": "2026-12-17T06:42:35",
     "source": "Artificial Intelligence",
     "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Artificial Intelligence",
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore"
   },
   "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": {
     "pushed_at": "2026-12-11T16:33:48",
@@ -784,6 +794,11 @@
     "source": "The GitHub Blog",
     "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
   },
+  "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "The GitHub Blog",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
+  },
   "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices": {
     "pushed_at": "2026-12-06T08:19:01",
     "source": "The GitHub Blog",
@@ -969,6 +984,11 @@
     "source": "AI",
     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet."
   },
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "AI",
+    "title": "6 ways to stick to your 2027 resolutions with Search"
+  },
   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": {
     "pushed_at": "2026-12-11T16:33:48",
     "source": "AI",
@@ -998,6 +1018,11 @@
     "pushed_at": "2026-11-29T21:11:43",
     "source": "The Mozilla Blog",
     "title": "Firefox reunites meme royalty to remind you what the internet used to feel like"
+  },
+  "https://blog.mozilla.org/en/firefox/firefox-161-updates": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "The Mozilla Blog",
+    "title": "Lighten the holiday load with these four Firefox 161 updates"
   },
   "https://blog.mozilla.org/en/firefox/firefox-aeg-uber-arena-partnership": {
     "pushed_at": "2026-12-04T21:24:56",
@@ -1103,6 +1128,11 @@
     "pushed_at": "2026-12-27T18:23:21",
     "source": "The Official Microsoft Blog",
     "title": "Introducing a Voluntary Exit Offer"
+  },
+  "https://blogs.microsoft.com/blog/2026/10/27/the-platform-approach-to-becoming-frontier": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "The Official Microsoft Blog",
+    "title": "The platform approach to becoming Frontier"
   },
   "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work": {
     "pushed_at": "2026-11-28T20:47:46",
@@ -1398,6 +1428,11 @@
     "pushed_at": "2026-12-23T19:29:26",
     "source": "Dropbox Tech Blog",
     "title": "Shaping how AI tools save files: Building the MCP upload standard with Claude"
+  },
+  "https://dropbox.tech/machine-learning/evolving-calendar-assistant-reclaim-to-be-ai-native": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Dropbox Tech Blog",
+    "title": "Evolving our calendar assistant Reclaim to be AI-native without starting over"
   },
   "https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark": {
     "pushed_at": "2026-12-18T05:58:37",
@@ -1704,6 +1739,11 @@
     "source": "Spotify Engineering",
     "title": "AI Product Management at Spotify: A View From Three Angles"
   },
+  "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Spotify Engineering",
+    "title": "September 29 Outage Incident Report: What we learnt"
+  },
   "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone": {
     "pushed_at": "2026-12-27T18:23:21",
     "source": "Spotify Engineering",
@@ -1768,6 +1808,11 @@
     "pushed_at": "2026-12-21T21:31:21",
     "source": "Engineering at Meta",
     "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography"
+  },
+  "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Engineering at Meta",
+    "title": "Astryx: Building a Design System With the Community"
   },
   "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -1899,6 +1944,11 @@
     "source": "Netflix TechBlog - Medium",
     "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System"
   },
+  "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Netflix TechBlog - Medium",
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog"
+  },
   "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-19T17:29:25",
     "source": "Netflix TechBlog - Medium",
@@ -1998,6 +2048,11 @@
     "pushed_at": "2026-11-28T20:47:46",
     "source": "Ollama",
     "title": "OpenClaw"
+  },
+  "https://ollama.com/blog/openjarvis": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Ollama",
+    "title": "OpenJarvis: a local-first personal AI is now available to run with Ollama"
   },
   "https://ollama.com/blog/reflection-beam": {
     "pushed_at": "2026-12-21T06:31:42",
@@ -3809,6 +3864,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
   },
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch"
+  },
   "https://twitter.com/wufang40615703/status/2136311263143874671": {
     "pushed_at": "2026-12-25T07:07:39",
     "source": "Hacker News: Front Page",
@@ -4123,6 +4183,11 @@
     "pushed_at": "2026-12-14T14:57:58",
     "source": "Vercel News",
     "title": "Vercel Toolbar now supports custom commands"
+  },
+  "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "Vercel News",
+    "title": "Web Analytics custom events now support up to 64 properties"
   },
   "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits": {
     "pushed_at": "2026-12-08T02:50:09",
@@ -6339,6 +6404,11 @@
     "source": "The Verge",
     "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only"
   },
+  "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "The Verge",
+    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year"
+  },
   "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
     "pushed_at": "2026-12-08T11:22:54",
     "source": "The Verge",
@@ -6598,6 +6668,11 @@
     "pushed_at": "2026-12-13T05:06:33",
     "source": "WIRED",
     "title": "The Arctic Gets a Failing Report Card for 2026"
+  },
+  "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program": {
+    "pushed_at": "2026-12-28T23:14:02",
+    "source": "WIRED",
+    "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program"
   },
   "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report": {
     "pushed_at": "2026-12-23T06:39:32",
