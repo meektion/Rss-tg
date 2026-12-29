@@ -139,6 +139,11 @@
     "source": "Ars Technica",
     "title": "Chemists turn carbon dioxide from the air into recyclable plastic"
   },
+  "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "Ars Technica",
+    "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel"
+  },
   "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it": {
     "pushed_at": "2026-12-13T13:56:02",
     "source": "Ars Technica",
@@ -473,6 +478,11 @@
     "pushed_at": "2026-12-08T23:57:48",
     "source": "Artificial Intelligence",
     "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "Artificial Intelligence",
+    "title": "Reuse Layer: What compounds when AI engineers leave the room"
   },
   "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": {
     "pushed_at": "2026-12-25T07:07:39",
@@ -844,6 +854,11 @@
     "source": "The GitHub Blog",
     "title": "How do you build securely when AI is writing more of the code?"
   },
+  "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "The GitHub Blog",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+  },
   "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure": {
     "pushed_at": "2026-12-08T23:57:48",
     "source": "The GitHub Blog",
@@ -923,6 +938,11 @@
     "pushed_at": "2026-12-03T15:42:32",
     "source": "AI",
     "title": "The latest AI news we announced in October 2026"
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "AI",
+    "title": "60 of our biggest announcements in 2026"
   },
   "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
     "pushed_at": "2026-12-11T06:27:18",
@@ -1054,6 +1074,11 @@
     "source": "The Mozilla Blog",
     "title": "Memory should be sovereign, and measurable"
   },
+  "https://blog.mozilla.org/en/mozilla/has-microsoft-wronged-you": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "The Mozilla Blog",
+    "title": "Has Microsoft wronged you? Firefox opens a complaints line at Microsoft Ignite"
+  },
   "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules": {
     "pushed_at": "2026-12-29T07:45:57",
     "source": "The Mozilla Blog",
@@ -1118,6 +1143,11 @@
     "pushed_at": "2026-12-28T23:14:02",
     "source": "The Official Microsoft Blog",
     "title": "The platform approach to becoming Frontier"
+  },
+  "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "The Official Microsoft Blog",
+    "title": "Introducing the Microsoft Copilot harness: Unlocking the potential of truly multi-model agentic work"
   },
   "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact": {
     "pushed_at": "2026-12-13T13:56:02",
@@ -1389,6 +1419,11 @@
     "source": "Dropbox Tech Blog",
     "title": "Dropbox CTO Ali Dasdan on moving from AI adoption to transformation"
   },
+  "https://dropbox.tech/developers/new-dropbox-api-documentation": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "Dropbox Tech Blog",
+    "title": "Introducing our new Dropbox API documentation"
+  },
   "https://dropbox.tech/infrastructure/how-our-universal-content-processing-platform-riviera-evolved-for-ai-and-beyond": {
     "pushed_at": "2026-11-29T21:11:43",
     "source": "Dropbox Tech Blog",
@@ -1468,6 +1503,11 @@
     "pushed_at": "2026-12-14T16:18:34",
     "source": "ElevenLabs Blog",
     "title": "How our AI customer success manager improved response time by 96%"
+  },
+  "https://elevenlabs.io/blog/ai-human-handoff": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "ElevenLabs Blog",
+    "title": "How AI agent handoff to human works in ElevenAgents"
   },
   "https://elevenlabs.io/blog/ai-in-fintech": {
     "pushed_at": "2026-12-05T08:32:12",
@@ -2018,6 +2058,11 @@
     "pushed_at": "2026-12-20T17:38:22",
     "source": "Ollama",
     "title": "Making open models work for long-horizon agentic workloads"
+  },
+  "https://ollama.com/blog/openclaw-tutorial": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "Ollama",
+    "title": "The simplest and fastest way to setup OpenClaw"
   },
   "https://ollama.com/blog/openjarvis": {
     "pushed_at": "2026-12-28T23:14:02",
@@ -3809,6 +3854,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Can a word-guessing game keep AI under control?"
   },
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+  },
   "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
     "pushed_at": "2026-12-29T07:45:57",
     "source": "Hacker News: Front Page",
@@ -3993,6 +4043,11 @@
     "pushed_at": "2026-12-21T06:31:42",
     "source": "Vercel News",
     "title": "Run Android in Vercel Sandbox"
+  },
+  "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "Vercel News",
+    "title": "Seedance 2.6 Flash now available on AI Gateway"
   },
   "https://vercel.com/changelog/speed-insights-now-filters-bots-with-vercel-bot-management": {
     "pushed_at": "2026-12-14T04:12:59",
@@ -6339,6 +6394,11 @@
     "source": "The Verge",
     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year"
   },
+  "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "The Verge",
+    "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price"
+  },
   "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
     "pushed_at": "2026-12-08T11:22:54",
     "source": "The Verge",
@@ -6543,6 +6603,11 @@
     "pushed_at": "2026-12-24T06:51:18",
     "source": "WIRED",
     "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy"
+  },
+  "https://www.wired.com/story/dell-xps-13-vs-surface-laptop": {
+    "pushed_at": "2026-12-29T20:39:49",
+    "source": "WIRED",
+    "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared"
   },
   "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo": {
     "pushed_at": "2026-12-26T17:56:57",
