@@ -1,14 +1,4 @@
 {
-  "2026-11-28": {
-    "evening": {
-      "status": "success",
-      "updated_at": "2026-11-28T05:51:49+00:00"
-    },
-    "morning": {
-      "status": "success",
-      "updated_at": "2026-11-28T16:30:28+00:00"
-    }
-  },
   "2026-11-29": {
     "evening": {
       "status": "success",
@@ -309,6 +299,10 @@
     "evening": {
       "status": "success",
       "updated_at": "2026-12-29T07:14:02+00:00"
+    },
+    "morning": {
+      "status": "success",
+      "updated_at": "2026-12-29T15:45:57+00:00"
     }
   }
 }
