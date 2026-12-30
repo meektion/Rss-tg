@@ -74,6 +74,11 @@
     "source": "Ars Technica",
     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use"
   },
+  "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "Ars Technica",
+    "title": "Customers paid the price for smart gadget companies’ growing pains in 2026"
+  },
   "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "Ars Technica",
@@ -393,6 +398,11 @@
     "pushed_at": "2026-12-22T19:50:27",
     "source": "Artificial Intelligence",
     "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "Artificial Intelligence",
+    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
   },
   "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": {
     "pushed_at": "2026-12-17T06:42:35",
@@ -744,6 +754,11 @@
     "source": "The GitHub Blog",
     "title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
   },
+  "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "The GitHub Blog",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
+  },
   "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing": {
     "pushed_at": "2026-12-10T14:53:46",
     "source": "The GitHub Blog",
@@ -1053,6 +1068,11 @@
     "pushed_at": "2026-12-13T13:56:02",
     "source": "The Mozilla Blog",
     "title": "An open letter to every family’s designated IT support"
+  },
+  "https://blog.mozilla.org/en/firefox/skip-the-busywork-with-smart-window": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "The Mozilla Blog",
+    "title": "Skip the busywork with Smart Window"
   },
   "https://blog.mozilla.org/en/mozilla/ai/trustworthy-ai-map": {
     "pushed_at": "2026-12-02T11:39:13",
@@ -1413,6 +1433,11 @@
     "pushed_at": "2026-12-29T20:39:49",
     "source": "Dropbox Tech Blog",
     "title": "Introducing our new Dropbox API documentation"
+  },
+  "https://dropbox.tech/infrastructure/improving-infrastructure-efficiency-for-growing-demand-in-the-age-of-ai": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "Dropbox Tech Blog",
+    "title": "Improving infrastructure efficiency for growing demand in the age of AI"
   },
   "https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp": {
     "pushed_at": "2026-12-23T19:29:26",
@@ -1914,6 +1939,11 @@
     "source": "Apple Machine Learning Research",
     "title": "A Unified Framework for Probability Estimation of Data-Dependent Events"
   },
+  "https://massr.net/maths/two-synthetic-rh": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "Hacker News: Front Page",
+    "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean"
+  },
   "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-21T21:31:21",
     "source": "Netflix TechBlog - Medium",
@@ -2033,6 +2063,11 @@
     "pushed_at": "2026-12-20T17:38:22",
     "source": "Ollama",
     "title": "Making open models work for long-horizon agentic workloads"
+  },
+  "https://ollama.com/blog/openclaw": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "Ollama",
+    "title": "OpenClaw"
   },
   "https://ollama.com/blog/openclaw-tutorial": {
     "pushed_at": "2026-12-29T20:39:49",
@@ -3859,6 +3894,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
   },
+  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "How to get the AI pop-ups in your Google Docs to go away"
+  },
   "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
     "pushed_at": "2026-12-29T07:45:57",
     "source": "Hacker News: Front Page",
@@ -3948,6 +3988,11 @@
     "pushed_at": "2026-12-23T06:39:32",
     "source": "Vercel News",
     "title": "Batch processing now available in beta on AI Gateway"
+  },
+  "https://vercel.com/changelog/botid-checks-now-include-reason-categories": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "Vercel News",
+    "title": "BotID checks now include reason categories"
   },
   "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board": {
     "pushed_at": "2026-12-01T03:39:04",
@@ -6409,6 +6454,11 @@
     "source": "The Verge",
     "title": "Trump’s strikes on Cuba put key energy shipping routes at risk"
   },
+  "https://www.theverge.com/news/1063637/death-bets-prediction-market-law": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "The Verge",
+    "title": "Trump signs ban on prediction market gambling involving war and death"
+  },
   "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule": {
     "pushed_at": "2026-12-15T10:39:06",
     "source": "The Verge",
@@ -6578,6 +6628,11 @@
     "pushed_at": "2026-11-30T09:08:17",
     "source": "WIRED",
     "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear"
+  },
+  "https://www.wired.com/story/best-pet-hair-vacuums": {
+    "pushed_at": "2026-12-30T20:06:39",
+    "source": "WIRED",
+    "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot"
   },
   "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead": {
     "pushed_at": "2026-12-28T07:31:22",
