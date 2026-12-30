@@ -2849,6 +2849,11 @@
     "source": "Simon Willison's Weblog",
     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival"
   },
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+    "pushed_at": "2026-12-30T15:53:51",
+    "source": "Simon Willison's Weblog",
+    "title": "Datasette video advent calendar retrospective"
+  },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "pushed_at": "2026-12-04T08:54:27",
     "source": "Simon Willison's Weblog",
@@ -2863,6 +2868,21 @@
     "pushed_at": "2026-12-03T09:59:08",
     "source": "Simon Willison's Weblog",
     "title": "Quoting Matthew Prince"
+  },
+  "https://simonwillison.net/2026/Dec/30/amos-wenger": {
+    "pushed_at": "2026-12-30T15:53:51",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Amos Wenger"
+  },
+  "https://simonwillison.net/2026/Dec/30/helen-toner": {
+    "pushed_at": "2026-12-30T15:53:51",
+    "source": "Simon Willison's Weblog",
+    "title": "Quoting Helen Toner"
+  },
+  "https://simonwillison.net/2026/Dec/30/jarvis": {
+    "pushed_at": "2026-12-30T15:53:51",
+    "source": "Simon Willison's Weblog",
+    "title": "Jarvis"
   },
   "https://simonwillison.net/2026/Dec/4/datasette-lite": {
     "pushed_at": "2026-12-05T16:54:53",
@@ -3404,6 +3424,16 @@
     "source": "少数派",
     "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等"
   },
+  "https://sspai.com/post/121517": {
+    "pushed_at": "2026-12-30T15:53:50",
+    "source": "少数派",
+    "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道"
+  },
+  "https://sspai.com/post/121562": {
+    "pushed_at": "2026-12-30T15:53:50",
+    "source": "少数派",
+    "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标"
+  },
   "https://sspai.com/post/121563": {
     "pushed_at": "2026-12-26T14:46:18",
     "source": "少数派",
@@ -3424,6 +3454,11 @@
     "source": "少数派",
     "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制"
   },
+  "https://sspai.com/post/121770": {
+    "pushed_at": "2026-12-30T15:53:50",
+    "source": "少数派",
+    "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖"
+  },
   "https://sspai.com/post/121804": {
     "pushed_at": "2026-12-28T18:45:28",
     "source": "少数派",
@@ -3443,6 +3478,16 @@
     "pushed_at": "2026-12-29T16:19:09",
     "source": "少数派",
     "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单"
+  },
+  "https://sspai.com/post/121876": {
+    "pushed_at": "2026-12-30T15:53:50",
+    "source": "少数派",
+    "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅"
+  },
+  "https://sspai.com/post/121914": {
+    "pushed_at": "2026-12-30T15:53:50",
+    "source": "少数派",
+    "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等"
   },
   "https://sspai.com/post/84574": {
     "pushed_at": "2026-12-03T09:59:06",
@@ -5189,6 +5234,31 @@
     "source": "IT之家",
     "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片"
   },
+  "https://www.ithome.com/1/050/055.htm": {
+    "pushed_at": "2026-12-30T15:53:46",
+    "source": "IT之家",
+    "title": "Steam 公布 2026 年度最佳游戏榜单：仅一款今年新作跻身玩家人数前 12 名"
+  },
+  "https://www.ithome.com/1/050/056.htm": {
+    "pushed_at": "2026-12-30T15:53:46",
+    "source": "IT之家",
+    "title": "腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运"
+  },
+  "https://www.ithome.com/1/050/057.htm": {
+    "pushed_at": "2026-12-30T15:53:46",
+    "source": "IT之家",
+    "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能"
+  },
+  "https://www.ithome.com/1/050/058.htm": {
+    "pushed_at": "2026-12-30T15:53:46",
+    "source": "IT之家",
+    "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现"
+  },
+  "https://www.ithome.com/1/050/059.htm": {
+    "pushed_at": "2026-12-30T15:53:46",
+    "source": "IT之家",
+    "title": "拓竹 CEO 陶冶回应大疆前员工竞业纠纷，晒出自己与大疆签的竞业协议、名单涉 202 家企业"
+  },
   "https://www.qbitai.com/2026/11/513872.html": {
     "pushed_at": "2026-11-30T20:58:09",
     "source": "量子位",
@@ -6113,6 +6183,31 @@
     "pushed_at": "2026-12-29T16:19:04",
     "source": "量子位",
     "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重"
+  },
+  "https://www.qbitai.com/2026/12/520099.html": {
+    "pushed_at": "2026-12-30T15:53:41",
+    "source": "量子位",
+    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型"
+  },
+  "https://www.qbitai.com/2026/12/520106.html": {
+    "pushed_at": "2026-12-30T15:53:41",
+    "source": "量子位",
+    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%"
+  },
+  "https://www.qbitai.com/2026/12/520116.html": {
+    "pushed_at": "2026-12-30T15:53:41",
+    "source": "量子位",
+    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂"
+  },
+  "https://www.qbitai.com/2026/12/520127.html": {
+    "pushed_at": "2026-12-30T15:53:41",
+    "source": "量子位",
+    "title": "国产GPU高光时刻：这片晶圆，纯国产的！"
+  },
+  "https://www.qbitai.com/2026/12/520243.html": {
+    "pushed_at": "2026-12-30T15:53:41",
+    "source": "量子位",
+    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
   },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
