@@ -129,6 +129,11 @@
     "source": "Ars Technica",
     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets"
   },
+  "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "Ars Technica",
+    "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread"
+  },
   "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs": {
     "pushed_at": "2026-12-24T19:26:27",
     "source": "Ars Technica",
@@ -483,6 +488,11 @@
     "pushed_at": "2026-12-08T23:57:48",
     "source": "Artificial Intelligence",
     "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "Artificial Intelligence",
+    "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform"
   },
   "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": {
     "pushed_at": "2026-12-29T20:39:49",
@@ -1028,6 +1038,11 @@
     "pushed_at": "2026-12-09T12:05:06",
     "source": "AI",
     "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+  },
+  "https://blog.mozilla.org/en/firefox/5-reasons-to-choose-firefox": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "The Mozilla Blog",
+    "title": "Still here, still yours: 5 reasons to choose Firefox"
   },
   "https://blog.mozilla.org/en/firefox/built-in-vpn-unlimited-data": {
     "pushed_at": "2026-12-11T15:53:43",
@@ -3884,6 +3899,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "How to get the AI pop-ups in your Google Docs to go away"
   },
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "AI is coming up with math that even experts find strange"
+  },
   "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
     "pushed_at": "2026-12-29T07:45:57",
     "source": "Hacker News: Front Page",
@@ -3933,6 +3953,11 @@
     "pushed_at": "2026-12-10T14:53:46",
     "source": "Vercel News",
     "title": "The State of Production AI in 2026"
+  },
+  "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "Vercel News",
+    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography"
   },
   "https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check": {
     "pushed_at": "2026-12-13T13:56:02",
@@ -6269,6 +6294,11 @@
     "source": "量子位",
     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了"
   },
+  "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "Hacker News: Front Page",
+    "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
+  },
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": {
     "pushed_at": "2026-12-06T08:19:01",
     "source": "The Verge",
@@ -6469,6 +6499,11 @@
     "source": "The Verge",
     "title": "Trump signs ban on prediction market gambling involving war and death"
   },
+  "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "The Verge",
+    "title": "What made California storms bad enough to postpone the Rose Parade"
+  },
   "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule": {
     "pushed_at": "2026-12-15T10:39:06",
     "source": "The Verge",
@@ -6628,6 +6663,11 @@
     "pushed_at": "2026-12-25T19:14:07",
     "source": "WIRED",
     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro"
+  },
+  "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year": {
+    "pushed_at": "2026-12-31T20:26:45",
+    "source": "WIRED",
+    "title": "6 App Settings I Changed for a Better New Year"
   },
   "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic": {
     "pushed_at": "2026-12-06T08:19:01",
