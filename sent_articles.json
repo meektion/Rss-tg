@@ -24,6 +24,11 @@
     "source": "Ars Technica",
     "title": "Ford issues massive recall after exhaust leaks kill two"
   },
+  "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026": {
+    "pushed_at": "2027-01-01T07:43:41",
+    "source": "Ars Technica",
+    "title": "The best cars Ars Technica drove in 2026"
+  },
   "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood": {
     "pushed_at": "2026-12-24T06:51:18",
     "source": "Ars Technica",
@@ -114,11 +119,6 @@
     "source": "Ars Technica",
     "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge"
   },
-  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "Ars Technica",
-    "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent"
-  },
   "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data": {
     "pushed_at": "2026-12-21T06:31:42",
     "source": "Ars Technica",
@@ -158,11 +158,6 @@
     "pushed_at": "2026-12-13T13:56:02",
     "source": "Ars Technica",
     "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?"
-  },
-  "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "Ars Technica",
-    "title": "Is accountability coming for Trump administration's war on science?"
   },
   "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data": {
     "pushed_at": "2026-12-28T07:31:22",
@@ -339,6 +334,11 @@
     "source": "Artificial Intelligence",
     "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime"
   },
+  "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": {
+    "pushed_at": "2027-01-01T07:43:41",
+    "source": "Artificial Intelligence",
+    "title": "Dropbox transforms product launch process with AWS Quick"
+  },
   "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": {
     "pushed_at": "2026-12-10T03:59:33",
     "source": "Artificial Intelligence",
@@ -473,11 +473,6 @@
     "pushed_at": "2026-12-16T11:57:13",
     "source": "Artificial Intelligence",
     "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer"
-  },
-  "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "Artificial Intelligence",
-    "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
   },
   "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": {
     "pushed_at": "2026-12-30T07:25:14",
@@ -708,11 +703,6 @@
     "pushed_at": "2026-12-05T21:11:19",
     "source": "Cloudflare Blog",
     "title": "See the agents, set the terms: New visibility and control for personal agents"
-  },
-  "https://blog.cloudflare.com/pq-is-still-safe": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "Cloudflare Blog",
-    "title": "Post-quantum cryptography is still safe"
   },
   "https://blog.cloudflare.com/pq-your-domain": {
     "pushed_at": "2026-12-11T16:33:48",
@@ -989,11 +979,6 @@
     "source": "AI",
     "title": "Try your Google AI Ultra plan in eligible coding agents"
   },
-  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "AI",
-    "title": "How agents are reshaping software engineering"
-  },
   "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash": {
     "pushed_at": "2026-12-06T21:08:46",
     "source": "AI",
@@ -1028,11 +1013,6 @@
     "pushed_at": "2026-12-11T16:33:48",
     "source": "AI",
     "title": "Search Live adds new visual responses for your voice conversations."
-  },
-  "https://blog.google/products-and-platforms/products/search/search-services-history-controls": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "AI",
-    "title": "We're rolling out a new model training control for Search Services History."
   },
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics": {
     "pushed_at": "2026-12-09T12:05:06",
@@ -1099,11 +1079,6 @@
     "source": "The Mozilla Blog",
     "title": "This map shows the most important asset that VC-backed companies need right now"
   },
-  "https://blog.mozilla.org/en/mozilla/ams-card-template": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "The Mozilla Blog",
-    "title": "Memory should be sovereign, and measurable"
-  },
   "https://blog.mozilla.org/en/mozilla/has-microsoft-wronged-you": {
     "pushed_at": "2026-12-29T20:39:49",
     "source": "The Mozilla Blog",
@@ -1118,11 +1093,6 @@
     "pushed_at": "2026-12-16T21:34:26",
     "source": "The Mozilla Blog",
     "title": "Building collective resilience: A policy agenda for the post-quantum transition"
-  },
-  "https://blog.mozilla.org/en/mozilla/internet-policy/uk-cma-browser-choice-screens": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "The Mozilla Blog",
-    "title": "Why is the CMA asking us to choose the furniture before the house? The UK’s search choice screens need browser choice screens alongside them"
   },
   "https://blog.mozilla.org/en/mozilla/leadership/anil-dash-maelle-gavet-thunderbird": {
     "pushed_at": "2026-12-15T19:53:04",
@@ -1293,11 +1263,6 @@
     "pushed_at": "2026-12-08T02:50:09",
     "source": "NVIDIA Blog",
     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say"
-  },
-  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "NVIDIA Blog",
-    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
   },
   "https://declauding.org": {
     "pushed_at": "2026-12-31T07:29:11",
@@ -1494,11 +1459,6 @@
     "source": "Dropbox Tech Blog",
     "title": "How Nova helps Dropbox connect AI token spend to measurable engineering ROI"
   },
-  "https://dropbox.tech/security/dropbox-mcp-dash-design-code-security": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "Dropbox Tech Blog",
-    "title": "How Dropbox uses MCP and Dash to close the design-to-code security gap"
-  },
   "https://dropbox.tech/security/how-our-inhouse-auditor-tests-cookie-behavior-across-hundreds-of-web-surfaces": {
     "pushed_at": "2026-12-30T07:25:14",
     "source": "Dropbox Tech Blog",
@@ -1559,20 +1519,10 @@
     "source": "ElevenLabs Blog",
     "title": "What is code-switching? Transcribing mixed-language speech"
   },
-  "https://elevenlabs.io/blog/connect-an-ai-phone-agent": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "ElevenLabs Blog",
-    "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call"
-  },
   "https://elevenlabs.io/blog/cretan-language": {
     "pushed_at": "2026-12-03T15:42:32",
     "source": "ElevenLabs Blog",
     "title": "Making AI fluent in Cretan"
-  },
-  "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "ElevenLabs Blog",
-    "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic"
   },
   "https://elevenlabs.io/blog/dubbing-translation": {
     "pushed_at": "2026-12-19T05:47:52",
@@ -1844,16 +1794,6 @@
     "source": "Engineering at Meta",
     "title": "Astryx: Building a Design System With the Community"
   },
-  "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "The GitHub Blog",
-    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
-  },
-  "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "The GitHub Blog",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub"
-  },
   "https://github.com/RoelN/Font-Falsehoods": {
     "pushed_at": "2026-12-14T14:57:58",
     "source": "Hacker News: Front Page",
@@ -1868,6 +1808,11 @@
     "pushed_at": "2026-12-13T05:06:33",
     "source": "Hacker News: Front Page",
     "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection"
+  },
+  "https://henrygetz.github.io/PhotoBomb3D": {
+    "pushed_at": "2027-01-01T07:43:41",
+    "source": "Hacker News: Front Page",
+    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube"
   },
   "https://machinelearning.apple.com/research/astra-bench": {
     "pushed_at": "2026-12-11T16:33:48",
@@ -1913,11 +1858,6 @@
     "pushed_at": "2026-12-11T15:53:43",
     "source": "Apple Machine Learning Research",
     "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks"
-  },
-  "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "Apple Machine Learning Research",
-    "title": "Do Multimodal Models Imagine Electric Sheep?"
   },
   "https://machinelearning.apple.com/research/optimal-hypothesis-selection": {
     "pushed_at": "2026-12-04T21:24:56",
@@ -1993,11 +1933,6 @@
     "pushed_at": "2026-12-16T06:23:23",
     "source": "Netflix TechBlog - Medium",
     "title": "How Netflix Sees Inside GenAI Requests"
-  },
-  "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "Netflix TechBlog - Medium",
-    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
   },
   "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -2164,11 +2099,6 @@
     "source": "OpenAI News",
     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
   },
-  "https://openai.com/business/customer-stories/netomi-2026": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "OpenAI News",
-    "title": "Netomi unlocks the agentic web for the enterprise"
-  },
   "https://openai.com/business/customer-stories/perfectted": {
     "pushed_at": "2026-12-18T05:58:37",
     "source": "OpenAI News",
@@ -2333,11 +2263,6 @@
     "pushed_at": "2026-12-24T19:26:27",
     "source": "OpenAI News",
     "title": "Opening an OpenAI Office in Canada"
-  },
-  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "OpenAI News",
-    "title": "People must remain in control of the future"
   },
   "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
     "pushed_at": "2026-12-11T16:33:48",
@@ -3579,16 +3504,6 @@
     "source": "少数派",
     "title": "装了啥：少数派编辑部的年度应用"
   },
-  "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details"
-  },
-  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "AI News & Artificial Intelligence | TechCrunch",
-    "title": "Google expands its tools for publishers as search traffic dries up"
-  },
   "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "AI News & Artificial Intelligence | TechCrunch",
@@ -3904,6 +3819,11 @@
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "AI is coming up with math that even experts find strange"
   },
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": {
+    "pushed_at": "2027-01-01T07:43:41",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+  },
   "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
     "pushed_at": "2026-12-29T07:45:57",
     "source": "Hacker News: Front Page",
@@ -3969,11 +3889,6 @@
     "source": "Vercel News",
     "title": "Agent Plugins 1.1 brings portable hooks to agents"
   },
-  "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "Vercel News",
-    "title": "Agents can now investigate and manage Vercel Firewall from the CLI"
-  },
   "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass": {
     "pushed_at": "2026-12-05T08:32:12",
     "source": "Vercel News",
@@ -3993,11 +3908,6 @@
     "pushed_at": "2026-12-30T20:06:39",
     "source": "Vercel News",
     "title": "BotID checks now include reason categories"
-  },
-  "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "Vercel News",
-    "title": "Bring your own backend for Vercel Board"
   },
   "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster": {
     "pushed_at": "2026-12-03T15:42:32",
@@ -6384,11 +6294,6 @@
     "source": "The Verge",
     "title": "Justice made more music for GTA VI than the rest of their albums combined"
   },
-  "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "The Verge",
-    "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday"
-  },
   "https://www.theverge.com/gadgets/1049312/metroid-prime-4-switch-2-controller-eufy-security-cam-deal-sale": {
     "pushed_at": "2026-12-03T16:04:49",
     "source": "The Verge",
@@ -6534,11 +6439,6 @@
     "source": "The Verge",
     "title": "Skydance’s co-CEO thinks it could be as big as YouTube"
   },
-  "https://www.theverge.com/tech/1048128/threads-vote-new-communities": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "The Verge",
-    "title": "Threads will let you suggest and vote for new communities"
-  },
   "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor": {
     "pushed_at": "2026-12-02T11:39:13",
     "source": "The Verge",
@@ -6603,6 +6503,11 @@
     "pushed_at": "2026-12-29T07:45:57",
     "source": "The Verge",
     "title": "Springer Nature’s websites have been offline for days after a cyberattack"
+  },
+  "https://www.theverge.com/tech/1063368/art-2026-best": {
+    "pushed_at": "2027-01-01T07:43:41",
+    "source": "The Verge",
+    "title": "2026: a year in art on The Verge"
   },
   "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
     "pushed_at": "2026-12-04T01:32:37",
@@ -6709,6 +6614,11 @@
     "source": "WIRED",
     "title": "Do You Need the Apple Pencil for Your iPhone Duo?"
   },
+  "https://www.wired.com/story/doordash-promo-code": {
+    "pushed_at": "2027-01-01T07:43:41",
+    "source": "WIRED",
+    "title": "50% Off DoorDash Promo Code | January 2027"
+  },
   "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba": {
     "pushed_at": "2026-12-29T07:45:57",
     "source": "WIRED",
@@ -6738,16 +6648,6 @@
     "pushed_at": "2026-12-12T15:08:16",
     "source": "WIRED",
     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’"
-  },
-  "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm": {
-    "pushed_at": "2026-12-01T03:39:04",
-    "source": "WIRED",
-    "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm"
-  },
-  "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai": {
-    "pushed_at": "2026-12-01T16:43:58",
-    "source": "WIRED",
-    "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI"
   },
   "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets": {
     "pushed_at": "2026-12-16T11:57:13",
