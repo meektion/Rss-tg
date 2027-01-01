@@ -189,6 +189,11 @@
     "source": "Ars Technica",
     "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion"
   },
+  "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "Ars Technica",
+    "title": "Exotic quantum vortexes can be modeled with soap bubbles"
+  },
   "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered": {
     "pushed_at": "2026-12-15T10:39:06",
     "source": "Ars Technica",
@@ -348,6 +353,11 @@
     "pushed_at": "2026-12-13T13:56:02",
     "source": "Artificial Intelligence",
     "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "Artificial Intelligence",
+    "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru"
   },
   "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock": {
     "pushed_at": "2026-12-25T19:14:07",
@@ -1079,6 +1089,11 @@
     "source": "The Mozilla Blog",
     "title": "This map shows the most important asset that VC-backed companies need right now"
   },
+  "https://blog.mozilla.org/en/mozilla/ams-card-template": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "The Mozilla Blog",
+    "title": "Memory should be sovereign, and measurable"
+  },
   "https://blog.mozilla.org/en/mozilla/has-microsoft-wronged-you": {
     "pushed_at": "2026-12-29T20:39:49",
     "source": "The Mozilla Blog",
@@ -1263,6 +1278,11 @@
     "pushed_at": "2026-12-08T02:50:09",
     "source": "NVIDIA Blog",
     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say"
+  },
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "NVIDIA Blog",
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
   },
   "https://declauding.org": {
     "pushed_at": "2026-12-31T07:29:11",
@@ -1794,6 +1814,11 @@
     "source": "Engineering at Meta",
     "title": "Astryx: Building a Design System With the Community"
   },
+  "https://fil-c.org/legacy_capability_models": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "Hacker News: Front Page",
+    "title": "Fil-C's Legacy Capability Models"
+  },
   "https://github.com/RoelN/Font-Falsehoods": {
     "pushed_at": "2026-12-14T14:57:58",
     "source": "Hacker News: Front Page",
@@ -1933,6 +1958,11 @@
     "pushed_at": "2026-12-16T06:23:23",
     "source": "Netflix TechBlog - Medium",
     "title": "How Netflix Sees Inside GenAI Requests"
+  },
+  "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "Netflix TechBlog - Medium",
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
   },
   "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": {
     "pushed_at": "2026-12-12T06:25:12",
@@ -3843,6 +3873,11 @@
     "pushed_at": "2027-01-01T07:43:41",
     "source": "AI News & Artificial Intelligence | TechCrunch",
     "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+  },
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "AI News & Artificial Intelligence | TechCrunch",
+    "title": "How to regain control of your feed if you’re sticking with social media"
   },
   "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
     "pushed_at": "2026-12-29T07:45:57",
@@ -6579,6 +6614,11 @@
     "source": "The Verge",
     "title": "2026: a year in art on The Verge"
   },
+  "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "The Verge",
+    "title": "Google raises Pixel 11 prices by up to $350"
+  },
   "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
     "pushed_at": "2026-12-04T01:32:37",
     "source": "The Verge",
@@ -6618,6 +6658,11 @@
     "pushed_at": "2026-12-26T06:48:32",
     "source": "WIRED",
     "title": "Element Roku TV Smart Projector Review: Simply Budget"
+  },
+  "https://www.wired.com/review/hyte-y50": {
+    "pushed_at": "2027-01-01T20:42:32",
+    "source": "WIRED",
+    "title": "Hyte Y50 Review: A PC Case With Endless Aura"
   },
   "https://www.wired.com/review/rocco-essential-fridge": {
     "pushed_at": "2026-12-13T13:56:02",
