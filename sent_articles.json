@@ -2919,10 +2919,20 @@
     "source": "Simon Willison's Weblog",
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
   },
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms": {
+    "pushed_at": "2027-01-02T15:12:02",
+    "source": "Simon Willison's Weblog",
+    "title": "2026 in LLMs: The year of tools in a loop"
+  },
   "https://simonwillison.net/2027/Jan/1/ben-collins": {
     "pushed_at": "2027-01-01T16:28:43",
     "source": "Simon Willison's Weblog",
     "title": "Quoting Ben Collins"
+  },
+  "https://simonwillison.net/2027/Jan/2/trivial": {
+    "pushed_at": "2027-01-02T15:12:02",
+    "source": "Simon Willison's Weblog",
+    "title": "No more trivial problems"
   },
   "https://sspai.com/post/103701": {
     "pushed_at": "2026-12-07T21:33:36",
@@ -3283,6 +3293,11 @@
     "pushed_at": "2026-12-27T15:11:15",
     "source": "少数派",
     "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？"
+  },
+  "https://sspai.com/post/121503": {
+    "pushed_at": "2027-01-02T15:12:00",
+    "source": "少数派",
+    "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节"
   },
   "https://sspai.com/post/121513": {
     "pushed_at": "2026-12-25T15:33:38",
@@ -5134,6 +5149,31 @@
     "source": "IT之家",
     "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线"
   },
+  "https://www.ithome.com/1/051/000.htm": {
+    "pushed_at": "2027-01-02T15:11:58",
+    "source": "IT之家",
+    "title": "用户反馈 Win11“挖矿”木马潜伏 817 天、重装系统也没能清掉，微软社区早有同类报告"
+  },
+  "https://www.ithome.com/1/051/001.htm": {
+    "pushed_at": "2027-01-02T15:11:58",
+    "source": "IT之家",
+    "title": "我国第二款国产大飞机 C929 迎来国家评审转段，航程达 12000 公里"
+  },
+  "https://www.ithome.com/1/051/002.htm": {
+    "pushed_at": "2027-01-02T15:11:58",
+    "source": "IT之家",
+    "title": "结束两连跌并创历史新高：特斯拉 2026 年 Q4 全球交付 51.1 万辆汽车同比增长 22.2% 首次突破 50 万大关，全年 183.6 万辆同比增长约 12.2%"
+  },
+  "https://www.ithome.com/1/051/003.htm": {
+    "pushed_at": "2027-01-02T15:11:58",
+    "source": "IT之家",
+    "title": "2027 款郑州日产锋坦 Frontier Pro 皮卡上市：插混 / 柴油 / 汽油可选，17.49 万元起"
+  },
+  "https://www.ithome.com/1/051/004.htm": {
+    "pushed_at": "2027-01-02T15:11:58",
+    "source": "IT之家",
+    "title": "Steam Deck 玩家爱爬塔：《杀戮尖塔》登顶 2026 热玩游戏榜，《星露谷物语》《博德之门 3》《幻兽帕鲁》《赛博朋克 2077》紧随其后"
+  },
   "https://www.qbitai.com/2026/12/514400.html": {
     "pushed_at": "2026-12-04T08:54:19",
     "source": "量子位",
@@ -6068,6 +6108,31 @@
     "pushed_at": "2027-01-01T16:28:37",
     "source": "量子位",
     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞"
+  },
+  "https://www.qbitai.com/2027/01/520518.html": {
+    "pushed_at": "2027-01-02T15:11:56",
+    "source": "量子位",
+    "title": "OpenAI也在偷偷回传用户隐私数据……"
+  },
+  "https://www.qbitai.com/2027/01/520542.html": {
+    "pushed_at": "2027-01-02T15:11:56",
+    "source": "量子位",
+    "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器"
+  },
+  "https://www.qbitai.com/2027/01/520603.html": {
+    "pushed_at": "2027-01-02T15:11:56",
+    "source": "量子位",
+    "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了"
+  },
+  "https://www.qbitai.com/2027/01/520618.html": {
+    "pushed_at": "2027-01-02T15:11:56",
+    "source": "量子位",
+    "title": "把AI训疯的研究，顶会ICLR给全满分"
+  },
+  "https://www.qbitai.com/2027/01/520632.html": {
+    "pushed_at": "2027-01-02T15:11:56",
+    "source": "量子位",
+    "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力"
   },
   "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent": {
     "pushed_at": "2026-12-31T20:26:45",
